@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:02:07Z",
+ "generated": "2026-11-29T23:15:07Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-11-27T14:23:36Z",
    "error": null,
-   "ms": 346
+   "ms": 331
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-11-27T19:57:02Z",
    "error": null,
-   "ms": 142
+   "ms": 129
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-11-25T15:00:00Z",
    "error": null,
-   "ms": 555
+   "ms": 533
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-11-25T21:40:18Z",
    "error": null,
-   "ms": 275
+   "ms": 265
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-11-27T14:27:14Z",
    "error": null,
-   "ms": 187
+   "ms": 159
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-11-28T18:38:59Z",
    "error": null,
-   "ms": 377
+   "ms": 357
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-11-26T08:30:44Z",
    "error": null,
-   "ms": 400
+   "ms": 334
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 6,
    "latest": "2026-11-24T16:50:00Z",
    "error": null,
-   "ms": 336
+   "ms": 304
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-29T17:00:14Z",
+   "latest": "2026-11-29T21:00:49Z",
    "error": null,
-   "ms": 1479
+   "ms": 1041
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-11-28T20:56:28Z",
+   "latest": "2026-11-29T22:39:36Z",
    "error": null,
-   "ms": 137
+   "ms": 124
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-11-27T00:00:00Z",
    "error": null,
-   "ms": 292
+   "ms": 153
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-11-27T12:36:30Z",
    "error": null,
-   "ms": 243
+   "ms": 532
   },
   {
    "id": "savunmasanayist",
@@ -284,22 +284,27 @@
    "count": 10,
    "latest": "2026-11-29T13:09:18Z",
    "error": null,
-   "ms": 789
+   "ms": 781
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-28T18:13:45Z",
+   "latest": "2026-11-29T17:36:12Z",
    "error": null,
-   "ms": 2677
+   "ms": 2382
   }
  ],
  "trending": [
   {
    "term": "NATO",
+   "n": 7,
+   "sources": 6
+  },
+  {
+   "term": "Ukraine",
    "n": 6,
-   "sources": 5
+   "sources": 6
   },
   {
    "term": "KC-46",
@@ -315,14 +320,65 @@
    "term": "Russian",
    "n": 5,
    "sources": 4
-  },
-  {
-   "term": "Ukraine",
-   "n": 5,
-   "sources": 5
   }
  ],
  "items": [
+  {
+   "title": "Ukraine Provides First Look at Saab 340 AEW&C Aircraft",
+   "link": "https://theaviationist.com/2026/11/29/ukraine-provides-first-look-at-saab-340-aewc-aircraft/",
+   "date": "2026-11-29T22:39:36Z",
+   "desc": "The Ukrainian Air Force released the first official images of the Saab 340 Airborne Early Warning and Control aircraft donated by Sweden and flying in Ukraine since March 2026. The Ukrainian Air Force has provided the fi",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/11/Saav340AEW_Ukraine.jpg",
+   "source": "aviationist"
+  },
+  {
+   "title": "Scotland’s Royal Marines lay up historic Colours",
+   "link": "https://ukdefencejournal.org.uk/scotlands-royal-marines-lay-up-historic-colours/",
+   "date": "2026-11-29T21:00:49Z",
+   "desc": "Scotland’s two Royal Marines units have laid up their historic Colours in ceremonies at St Giles’ Cathedral in Edinburgh and Crathie Kirk near Balmoral, following the presentation of new standards by the King at Windsor ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "No date yet for design milestone on new drone warships",
+   "link": "https://ukdefencejournal.org.uk/no-date-yet-for-design-milestone-on-new-drone-warships/",
+   "date": "2026-11-29T20:26:39Z",
+   "desc": "The timing of the Preliminary Design Review for the Common Combat Vessel, the crewed drone command ship meant to replace the Royal Navy’s Type 45 destroyers, remains under consideration, according to an answer given in P",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Offset policy shaped by industry talks and economic study",
+   "link": "https://ukdefencejournal.org.uk/offset-policy-shaped-by-industry-talks-and-economic-study/",
+   "date": "2026-11-29T19:00:00Z",
+   "desc": "Britain’s new defence offset policy was shaped by extensive consultation with industry and international partners and an independent economic study of its likely benefits, costs and market impacts, according to an answer",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "No plans for Saab combat boats for Royal Navy",
+   "link": "https://ukdefencejournal.org.uk/no-plans-for-saab-combat-boats-for-royal-navy/",
+   "date": "2026-11-29T18:00:58Z",
+   "desc": "The government has no plans to buy Saab’s Combat Boat 90 Capability X family for the Royal Navy or to allocate funding for it, according to an answer given in Parliament . Conservative MP Ben Obese-Jecty asked what asses",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "ASELSAN Genel Müdürü Akyol, Özbekistan’daki Bilim Taşkent’i ziyaret etti",
+   "link": "https://defensehere.com/tr/aselsan-genel-muduru-akyol-ozbekistandaki-bilim-taskenti-ziyaret-etti/",
+   "date": "2026-11-29T17:36:12Z",
+   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, Özbekistan’da Türkiye Teknoloji Takımı Vakfı (T3 Vakfı) tarafından kurulan Bilim Taşkent’i ziyaret etti. Akyol, ziyarete ilişkin sosyal medya hesabından yaptığı paylaşımda, Türkiye’de ba",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/HYTQDuTXoAAlRZD.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "SKYDAGGER’ın TOYCA-05 kamikaze İHA’sı seri üretime geçti",
+   "link": "https://defensehere.com/tr/skydaggerin-toyca-05-kamikaze-ihasi-seri-uretime-gecti/",
+   "date": "2026-11-29T17:17:24Z",
+   "desc": "SKYDAGGER tarafından geliştirilen TOYCA-05 kamikaze insansız hava aracı (İHA) seri üretime geçti. SKYDAGGER yaptığı açıklamada, TOYCA-05’in resmen seri üretime alındığını duyurdu. Açıklamada, üretim kapasitesinin aylık 5",
+   "img": null,
+   "source": "defensehere"
+  },
   {
    "title": "No date set for HMS Protector repair decision",
    "link": "https://ukdefencejournal.org.uk/no-date-set-for-hms-protector-repair-decision/",
@@ -372,14 +428,6 @@
    "source": "ukdj"
   },
   {
-   "title": "Coeliac recruits granted waivers for Royal Marines roles",
-   "link": "https://ukdefencejournal.org.uk/coeliac-recruits-granted-waivers-for-royal-marines-roles/",
-   "date": "2026-11-29T14:00:48Z",
-   "desc": "The Royal Navy has received 15 medical waiver applications from candidates with coeliac disease since August 2023 and refused fewer than five, and has granted waivers for roles including Royal Marines Commando, according",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Rusya, Bingazi’yi Vuran Ukrayna Ana Gemisinin Peşinde",
    "link": "https://www.savunmasanayist.com/rusya-bingaziyi-vuran-ukrayna-ana-gemisinin-pesinde/",
    "date": "2026-11-29T13:09:18Z",
@@ -388,28 +436,28 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Counter-drone kit not fixed at every British base",
-   "link": "https://ukdefencejournal.org.uk/counter-drone-kit-not-fixed-at-every-british-base/",
-   "date": "2026-11-29T13:00:47Z",
-   "desc": "Britain’s counter-drone systems are deployed flexibly across defence locations according to the assessed threat and are not permanently assigned to every military base, Louise Sandher-Jones has said, according to an answ",
-   "img": null,
-   "source": "ukdj"
+   "title": "Mekke Ortak Savunma Anlaşması sonrası Pakistan, Suudi Arabistan’a asker konuşlandırdı",
+   "link": "https://defensehere.com/tr/mekke-ortak-savunma-anlasmasi-sonrasi-pakistan-suudi-arabistana-asker-konuslandirdi/",
+   "date": "2026-11-29T10:46:08Z",
+   "desc": "Pakistan, Suudi Arabistan’ın güvenliğini korumaya yönelik taahhütleri kapsamında ülkeye askeri birlik konuşlandırdığını duyurdu. Pakistan Ordusu Halkla İlişkiler Biriminden (ISPR) yapılan açıklamada, İslamabad yönetimini",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/1536x864_cmsv2_22fbd048-60db-566c-90ce-4f5a1c1b17f8-10012902.webp",
+   "source": "defensehere"
   },
   {
-   "title": "Ministers insist GCAP fighter will keep a pilot",
-   "link": "https://ukdefencejournal.org.uk/ministers-insist-gcap-fighter-will-keep-a-pilot/",
-   "date": "2026-11-29T12:00:45Z",
-   "desc": "A crewed platform remains necessary for Britain’s sixth-generation combat air system, Luke Pollard has said, after the head of the RAF wrote that fighter jets won’t need pilots for much longer, according to an answer giv",
-   "img": null,
-   "source": "ukdj"
+   "title": "NATO’nun bilim insanı havuzuna HAVELSAN’dan 2 uzman seçildi",
+   "link": "https://defensehere.com/tr/natonun-bilim-insani-havuzuna-havelsandan-2-uzman-secildi/",
+   "date": "2026-11-29T10:32:50Z",
+   "desc": "NATO Bilim ve Teknoloji Organizasyonu (STO), 2026 yılı çalışma gruplarında görev alacak uzmanları belirledi. HAVELSAN ‘dan yapılan açıklamaya göre, şirket bünyesinde görev yapan 2 uzman, NATO Baş Bilim İnsanı Steen Sonde",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/thumbs_b_c_ec1778cda07bb52801e9d12bc749ecb3.webp",
+   "source": "defensehere"
   },
   {
-   "title": "Arms chief to co-chair new defence financing taskforce",
-   "link": "https://ukdefencejournal.org.uk/arms-chief-to-co-chair-new-defence-financing-taskforce/",
-   "date": "2026-11-29T11:30:18Z",
-   "desc": "National Armaments Director Rupert Pearce will co-chair the government’s Innovative Defence Financing Taskforce alongside the Permanent Secretary of HM Treasury and an external expert to be announced shortly, according t",
-   "img": null,
-   "source": "ukdj"
+   "title": "Yunanistan’ın İsrail’den aldığı SPICE ve Rampage mühimmatlarının teslimatı başladı",
+   "link": "https://defensehere.com/tr/yunanistanin-israilden-aldigi-spice-ve-rampage-muhimmatlarinin-teslimati-basladi/",
+   "date": "2026-11-29T10:01:25Z",
+   "desc": "Yunanistan’ın, İsrail’den tedarik ettiği SPICE-1000 ve SPICE-2000 tipi hassas güdüm kitleri ile Rampage tipi havadan karaya balistik füzelerin teslimat sürecinin başladığı bildirildi. Yunan basınında yer alan haberlere g",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/thumbs_b_c_ca61e1ed1bb26f757029030119c6af06.webp",
+   "source": "defensehere"
   },
   {
    "title": "U.S. Forces ‘Repelled’ Drones at RAF Lakenheath While Personnel Sheltered",
@@ -508,36 +556,12 @@
    "source": "defensehere"
   },
   {
-   "title": "ASELSAN ANTIDOT 10 bin saatlik uçuş ve görev tecrübesine ulaştı",
-   "link": "https://defensehere.com/tr/aselsan-antidot-10-bin-saatlik-ucus-ve-gorev-tecrubesine-ulasti/",
-   "date": "2026-11-28T08:32:27Z",
-   "desc": "ASELSAN tarafından geliştirilen ANTIDOT 2ES 100 Elektronik Harp Sistemi, 10 bin saatten fazla uçuş ve görev tecrübesine ulaştı. ASELSAN, gelişmiş elektronik harp yetenekleriyle öne çıkan ANTIDOT sisteminin ulaştığı görev",
-   "img": "https://defensehere.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-12.12.17.jpeg",
-   "source": "defensehere"
-  },
-  {
    "title": "Peru’da Askeri Helikopter Düştü: 8 Ölü, Pilot Yaralı",
    "link": "https://www.savunmasanayist.com/peruda-askeri-helikopter-dustu-8-olu-pilot-yarali/",
    "date": "2026-11-28T08:11:22Z",
    "desc": "Peru’ya ait Mi-17 tipi askeri helikopter, görev uçuşu sırasında düştü. Kazada 8 asker hayatını kaybederken ağır yaralanan pilot kurtuldu. Peru Hava Kuvvetleri’ne ait Mi-17 tipi askeri helikopter, ülkenin güneydoğusunda b",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Peru-Mi-17-helikopter-dustu-2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Romanya, Rheinmetall’e 738 milyon avroluk Lynx siparişi verdi",
-   "link": "https://defensehere.com/tr/romanya-rheinmetalle-738-milyon-avroluk-lynx-siparisi-verdi/",
-   "date": "2026-11-28T00:20:36Z",
-   "desc": "Romanya Savunma Bakanlığı, 298 aracı kapsayan çerçeve sözleşme kapsamında Rheinmetall’e yaklaşık 738 milyon avro değerinde 66 adet daha Lynx muharebe aracı siparişi verdi. Araçların teslimatına 2028 yılında başlanacağı b",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "BAE Systems beş Avrupa ülkesinden 6 milyar dolarlık CV90 siparişi aldı",
-   "link": "https://defensehere.com/tr/bae-systems-bes-avrupa-ulkesinden-6-milyar-dolarlik-cv90-siparisi-aldi/",
-   "date": "2026-11-27T23:04:32Z",
-   "desc": "İngiliz savunma şirketi BAE Systems beş Avrupa ülkesi tarafından 6 milyar dolarlık muharebe aracı (CV9035 MkIV Nordic Edition) sipariş edildiğini bildirdi. Bu ülkelerin Finlandiya, Litvanya, Hollanda, Norveç ve İsveç old",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
@@ -562,22 +586,6 @@
    "desc": "U.S. Air Force F-35A Joint Strike Fighters in the Middle East have started carrying AIM-9X Sidewinders painted almost entirely white or light gray. This is a scheme that does not appear to have been previously seen on th",
    "img": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Mekke İttifakı’nda ortak savunma dönemi: Teknoloji ve askeri işbirliği güçleniyor",
-   "link": "https://defensehere.com/tr/mekke-ittifakinda-ortak-savunma-donemi-teknoloji-ve-askeri-isbirligi-gucleniyor/",
-   "date": "2026-11-27T20:13:34Z",
-   "desc": "Mekke İttifakı bünyesindeki Stratejik Siyasi ve Savunma Komitesi, Suudi Arabistan’a yönelik Husi saldırılarını güçlü şekilde kınadı. Türkiye, Pakistan ve Suudi Arabistan, savunma sanayisi, ortak teknoloji geliştirilmesi,",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Dışişleri Bakanı Hakan Fidan: Mekke İttifakı’nın en büyük amacı barış ve istikrara katkı sağlamak",
-   "link": "https://defensehere.com/tr/disisleri-bakani-hakan-fidan-mekke-ittifakinin-en-buyuk-amaci-baris-ve-istikrara-katki-saglamak/",
-   "date": "2026-11-27T19:58:14Z",
-   "desc": "Dışişleri Bakanı Hakan Fidan, Ortak Savunma için Mekke Anlaşması kapsamında oluşturulan Stratejik Siyasi ve Savunma Komitesi’nin İslamabad’da gerçekleştirilen ikinci olağan toplantısının ardından basın mensuplarına açıkl",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -1313,14 +1321,6 @@
    "date": "2026-11-23T14:38:50Z",
    "desc": "The seasonal ANTAR expeditions to King George Island, home to Peru’s Machu Picchu Base, will benefit from the Spartan’s STOL capability and the ability to operate from the nearby Teniente Marsh Aerodrome. Peru’s C-27J Sp",
    "img": "https://theaviationist.com/wp-content/uploads/2026/11/Peru-C-27J-Spartan-Antarctica-1.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "Retired Navy A-6 Intruder Transported by CH-53K to MCB Quantico",
-   "link": "https://theaviationist.com/2026/11/23/retired-navy-a-6-intruder-transported-by-ch-53k/",
-   "date": "2026-11-23T12:38:27Z",
-   "desc": "The A-6 Intruder was transported as an external load by a CH-53K from Naval Support Facility Dahlgren, Virginia, to Marine Corps Air Facility Quantico, a few dozen miles away. A U.S. Marine Corps CH-53K King Stallion lif",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/Marine-CH-53K-Lifts-Intruder-1.jpg",
    "source": "aviationist"
   },
   {
