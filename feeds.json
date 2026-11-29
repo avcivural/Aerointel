@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:01:17Z",
+ "generated": "2026-11-29T00:44:02Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-11-27T14:23:36Z",
    "error": null,
-   "ms": 296
+   "ms": 213
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-11-27T19:57:02Z",
    "error": null,
-   "ms": 131
+   "ms": 200
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-11-25T15:00:00Z",
    "error": null,
-   "ms": 554
+   "ms": 665
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-11-25T21:40:18Z",
    "error": null,
-   "ms": 247
+   "ms": 222
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-11-27T14:27:14Z",
    "error": null,
-   "ms": 148
+   "ms": 213
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-11-28T18:38:59Z",
    "error": null,
-   "ms": 396
+   "ms": 247
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-11-26T08:30:44Z",
    "error": null,
-   "ms": 334
+   "ms": 315
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 6,
    "latest": "2026-11-24T16:50:00Z",
    "error": null,
-   "ms": 350
+   "ms": 228
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-28T19:00:20Z",
+   "latest": "2026-11-28T21:00:39Z",
    "error": null,
-   "ms": 1125
+   "ms": 1047
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-11-27T21:28:00Z",
+   "latest": "2026-11-28T20:56:28Z",
    "error": null,
-   "ms": 127
+   "ms": 90
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-11-27T00:00:00Z",
    "error": null,
-   "ms": 162
+   "ms": 98
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-11-27T12:36:30Z",
    "error": null,
-   "ms": 542
+   "ms": 500
   },
   {
    "id": "savunmasanayist",
@@ -284,23 +284,17 @@
    "count": 10,
    "latest": "2026-11-28T14:37:48Z",
    "error": null,
-   "ms": 794
+   "ms": 882
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-11-28T00:20:36Z",
-   "error": null,
-   "ms": 2565
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 165"
   }
  ],
  "trending": [
-  {
-   "term": "NATO",
-   "n": 6,
-   "sources": 5
-  },
   {
    "term": "KC-46",
    "n": 5,
@@ -310,6 +304,11 @@
    "term": "Boeing",
    "n": 5,
    "sources": 5
+  },
+  {
+   "term": "NATO",
+   "n": 5,
+   "sources": 4
   },
   {
    "term": "Ukraine",
@@ -323,6 +322,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Key Sir Galahad inquiry witness tapes lost, MPs told",
+   "link": "https://ukdefencejournal.org.uk/key-sir-galahad-inquiry-witness-tapes-lost-mps-told/",
+   "date": "2026-11-28T21:00:39Z",
+   "desc": "Transcripts and tape recordings of key witnesses to the 1982 RFA Sir Galahad board of inquiry have been lost at an unknown point, a Labour MP has told Parliament, citing confirmation from defence minister Lord Coaker, ac",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "U.S. Forces ‘Repelled’ Drones at RAF Lakenheath While Personnel Sheltered",
+   "link": "https://theaviationist.com/2026/11/28/raf-lakenheath-drones-repelled/",
+   "date": "2026-11-28T20:56:28Z",
+   "desc": "The Financial Times reports that around six drones were identified in the vicinity of RAF Lakenheath on Nov. 13, 2026, leading to U.S. forces at the base deploying unspecified counter-UAS defences. Personnel at RAF Laken",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/11/lakenheath_drones_repelled_1.jpg",
+   "source": "aviationist"
+  },
+  {
+   "title": "MI5 state threat work bigger than in Cold War, ministers say",
+   "link": "https://ukdefencejournal.org.uk/mi5-state-threat-work-bigger-than-in-cold-war-ministers-say/",
+   "date": "2026-11-28T20:00:40Z",
+   "desc": "MI5’s work against state threats has quadrupled over the past decade and now requires greater resource than at any point during the Cold War, Louise Sandher-Jones has told Parliament, according to an answer given in Parl",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "First ROKAF C-390 Millennium Arrives in South Korea",
+   "link": "https://theaviationist.com/2026/11/28/first-rokaf-c-390-millennium-arrives-in-south-korea/",
+   "date": "2026-11-28T19:19:26Z",
+   "desc": "The first of three C-390 Millennium transport aircraft landed at Seoul Air Base ahead of the formal handover to the Republic of Korea Air Force. The first Embraer C-390 Millennium transport aircraft for the Republic of K",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/11/ROKAF_KC-390.jpg",
+   "source": "aviationist"
+  },
   {
    "title": "Royal Marines and Norwegian commandos board ships in fjords",
    "link": "https://ukdefencejournal.org.uk/royal-marines-and-norwegian-commandos-board-ships-in-fjords/",
@@ -412,22 +443,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "VALOUR veterans network passes forty centres",
-   "link": "https://ukdefencejournal.org.uk/valour-veterans-network-passes-forty-centres/",
-   "date": "2026-11-28T13:30:20Z",
-   "desc": "The VALOUR veterans support network now has more than 40 recognised centres across the UK backed by over £26 million, though data on how many veterans it has helped will not be available until early next year, according ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Sonardyne owner Kraken cuts forecast as defence awards slip",
-   "link": "https://ukdefencejournal.org.uk/sonardyne-owner-kraken-cuts-forecast-as-defence-awards-slip/",
-   "date": "2026-11-28T13:00:46Z",
-   "desc": "Kraken Robotics, which bought British Sonardyne owner Covelya Group in July, has cut its 2026 revenue guidance to C$250 million to C$260 million from up to C$320 million, largely because government procurement awards hav",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "ASELSAN’ın Radar Avcısı ANTIDOT 10 Bin Uçuş Saatini Aştı",
    "link": "https://www.savunmasanayist.com/aselsanin-radar-avcisi-antidot-10-bin-ucus-saatini-asti/",
    "date": "2026-11-28T10:57:43Z",
@@ -452,22 +467,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Romanya, Rheinmetall’e 738 milyon avroluk Lynx siparişi verdi",
-   "link": "https://defensehere.com/tr/romanya-rheinmetalle-738-milyon-avroluk-lynx-siparisi-verdi/",
-   "date": "2026-11-28T00:20:36Z",
-   "desc": "Romanya Savunma Bakanlığı, 298 aracı kapsayan çerçeve sözleşme kapsamında Rheinmetall’e yaklaşık 738 milyon avro değerinde 66 adet daha Lynx muharebe aracı siparişi verdi. Araçların teslimatına 2028 yılında başlanacağı b",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "BAE Systems beş Avrupa ülkesinden 6 milyar dolarlık CV90 siparişi aldı",
-   "link": "https://defensehere.com/tr/bae-systems-bes-avrupa-ulkesinden-6-milyar-dolarlik-cv90-siparisi-aldi/",
-   "date": "2026-11-27T23:04:32Z",
-   "desc": "İngiliz savunma şirketi BAE Systems beş Avrupa ülkesi tarafından 6 milyar dolarlık muharebe aracı (CV9035 MkIV Nordic Edition) sipariş edildiğini bildirdi. Bu ülkelerin Finlandiya, Litvanya, Hollanda, Norveç ve İsveç old",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
    "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-217",
    "date": "2026-11-27T22:31:00Z",
@@ -484,28 +483,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East",
+   "title": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East (Updated)",
    "link": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east",
    "date": "2026-11-27T20:28:44Z",
    "desc": "U.S. Air Force F-35A Joint Strike Fighters in the Middle East have started carrying AIM-9X Sidewinders painted almost entirely white or light gray. This is a scheme that does not appear to have been previously seen on th",
    "img": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Mekke İttifakı’nda ortak savunma dönemi: Teknoloji ve askeri işbirliği güçleniyor",
-   "link": "https://defensehere.com/tr/mekke-ittifakinda-ortak-savunma-donemi-teknoloji-ve-askeri-isbirligi-gucleniyor/",
-   "date": "2026-11-27T20:13:34Z",
-   "desc": "Mekke İttifakı bünyesindeki Stratejik Siyasi ve Savunma Komitesi, Suudi Arabistan’a yönelik Husi saldırılarını güçlü şekilde kınadı. Türkiye, Pakistan ve Suudi Arabistan, savunma sanayisi, ortak teknoloji geliştirilmesi,",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Dışişleri Bakanı Hakan Fidan: Mekke İttifakı’nın en büyük amacı barış ve istikrara katkı sağlamak",
-   "link": "https://defensehere.com/tr/disisleri-bakani-hakan-fidan-mekke-ittifakinin-en-buyuk-amaci-baris-ve-istikrara-katki-saglamak/",
-   "date": "2026-11-27T19:58:14Z",
-   "desc": "Dışişleri Bakanı Hakan Fidan, Ortak Savunma için Mekke Anlaşması kapsamında oluşturulan Stratejik Siyasi ve Savunma Komitesi’nin İslamabad’da gerçekleştirilen ikinci olağan toplantısının ardından basın mensuplarına açıkl",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -514,14 +497,6 @@
    "desc": "The joint procurement by Finland, Lithuania, the Netherlands, Norway and Sweden is expressly linked to the threat from Russia.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/cv90-jonas-1-good-scaled-e1795807504446-1024x577.jpeg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz: “SSB’nin 2027 yılı bütçesi için 2 milyar 159 milyon lira ödenek öngörülüyor”",
-   "link": "https://defensehere.com/tr/cumhurbaskani-yardimcisi-yilmaz-ssbnin-2027-yili-butcesi-icin-2-milyar-159-milyon-lira-odenek-ongoruluyor/",
-   "date": "2026-11-27T19:42:45Z",
-   "desc": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, “Cumhurbaşkanımızın liderliğinde, Türkiye’nin kendi kararlarını uygulayabilen, güvenliğini milli imkanlarıyla sağlayan ve savunma teknolojilerinde söz sahibi bir ülke olması için ç",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Europe Bets Big On CV90 Armored Fighting Vehicle",
@@ -538,38 +513,6 @@
    "desc": "It’s that time of year again! After Santa’s sleigh came out of depot maintenance for another hypersonic flight around the globe, the elves are calibrating its radar and replacing the bulb in Rudolph’s beacon. That’s righ",
    "img": "https://www.twz.com/wp-content/uploads/2026/11/Silent-Night-black12.jpg?quality=85&w=2048",
    "source": "twz"
-  },
-  {
-   "title": "Milli Savunma Bakan Yardımcısı Salih Ayhan, İspanya’da temaslarda bulundu",
-   "link": "https://defensehere.com/tr/milli-savunma-bakan-yardimcisi-salih-ayhan-ispanyada-temaslarda-bulundu/",
-   "date": "2026-11-27T18:50:51Z",
-   "desc": "Milli Savunma Bakan Yardımcısı Salih Ayhan ve beraberindeki heyet, Airbus’ın Sevilla ve Madrid’deki tesislerine teknik inceleme ziyaretleri gerçekleştirmek üzere İspanya’ya gitti. Türkiye’nin Madrid Büyükelçiliği, İspany",
-   "img": "https://defensehere.com/wp-content/uploads/2026/11/HYIXhzCW8AAmgtN.jpeg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Türk savunma sanayisinde amfibi harekât için güçler birleşti: ZAHA’dan açık deniz testi",
-   "link": "https://defensehere.com/tr/turk-savunma-sanayisinde-amfibi-harekat-icin-gucler-birlesti-zahadan-acik-deniz-testi/",
-   "date": "2026-11-27T18:36:56Z",
-   "desc": "Türk savunma sanayisinde kara ve deniz platformlarının ortak operasyonel kabiliyete dönüştürülmesine yönelik önemli bir aşama daha tamamlandı. FNSS üretimi Zırhlı Amfibi Hücum Aracı’nın (ZAHA), Yeni Tip Çıkarma Gemisi’nd",
-   "img": "https://defensehere.com/wp-content/uploads/2026/11/AA-20261127-43202721-43202720-TURK_SAVUNMA_SANAYISINDE_GUCLER_AMFIBI_HAREKAT_ICIN_BIRLESTI.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Empa Elektronik’in 9 aylık cirosu 4,33 milyar liraya ulaştı",
-   "link": "https://defensehere.com/tr/empa-elektronikin-9-aylik-cirosu-433-milyar-liraya-ulasti/",
-   "date": "2026-11-27T17:36:50Z",
-   "desc": "Empa Elektronik , 2026’nın ocak-eylül döneminde cirosunu yüzde 35 artırarak 4,33 milyar liraya, net karını ise yüzde 66 artışla 66 milyon liraya yükseltti. Şirketin 111 milyon dolarlık sipariş portföyü bulunurken, 2027 y",
-   "img": "https://defensehere.com/wp-content/uploads/2026/11/AA-20261127-43201782-43201779-EMPA_ELEKTRONIKIN_9_AYLIK_CIROSU_433_MILYAR_LIRAYA_NET_KARI_66_MILYON_LIRAYA_CIKTI.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Almanya Kara Kuvvetleri Komutanlığına Korgeneral Heico Hübner atanacak",
-   "link": "https://defensehere.com/tr/almanya-kara-kuvvetleri-komutanligina-korgeneral-heico-hubner-atanacak/",
-   "date": "2026-11-27T15:08:15Z",
-   "desc": "Almanya Savunma Bakanı Boris Pistorius’un, Kara Kuvvetleri Komutanlığı görevine Korgeneral Heico Hübner’i atayacağı bildirildi. Savunma Bakanlığından yapılan açıklamada, Pistorius’un, Korgeneral Hübner’i Kara Kuvvetlerin",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "GomSpace awarded $1.8m under EDF for space-based intelligence programme",
@@ -594,14 +537,6 @@
    "desc": "While Ukrainian innovators pioneer frontline aerial drone evacuation, DARPA develops AI-assisted robots to find and assess injured troops and civilians. The race to save lives is on.",
    "img": "https://cdn.jwplayer.com/videos/b8jqKJHE-5ZsksG4j.mp4",
    "source": "defensenews"
-  },
-  {
-   "title": "Polonya Savunma Bakan Yardımcısı Sobkowiak-Czarnecka, ASELSAN’ı ziyaret etti",
-   "link": "https://defensehere.com/tr/polonya-savunma-bakan-yardimcisi-sobkowiak-czarnecka-aselsani-ziyaret-etti/",
-   "date": "2026-11-27T13:56:39Z",
-   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, Polonya Milli Savunma Bakan Yardımcısı Magdalena Sobkowiak-Czarnecka’yı ASELSAN’da ağırladıklarını bildirdi. Görüşmede, Polonya’da yürütülen çalışmalar, mevcut projeler ve yeni iş birliğ",
-   "img": "https://defensehere.com/wp-content/uploads/2026/11/a2-1.jpg",
-   "source": "defensehere"
   },
   {
    "title": "CANİK’ten İngiltere’de Üretim Atağı: 4 Kat Büyüme",
@@ -1338,22 +1273,6 @@
    "desc": "Decisions remain as the UK debates a Bill on anti-money laundering supervision of lawyers, accountants and company formation agents to the Financial Conduct Authority.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Here’s How The E-4B Nightwatch Talks To Submarines: A Rare Look At The Doomsday Plane’s Trailing Wire Antenna",
-   "link": "https://theaviationist.com/2026/11/22/e-4b-nightwatch-trailing-wire-antenna/",
-   "date": "2026-11-22T19:44:30Z",
-   "desc": "Rare footage takes us to the tail section of the E-4B, where the 15,000-foot wire used to pass the President’s orders to the ballistic missile submarines is stored. THE WATCH: America’s Nuclear Mission, the six-part docu",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/E-4B-top-scaled.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "Belgian F-16s Are Defending the Baltic With Counter-Drone Guided Rockets",
-   "link": "https://theaviationist.com/2026/11/22/belgian-f16s-baltic-rockets/",
-   "date": "2026-11-22T03:36:25Z",
-   "desc": "Belgian Air Force F-16s, deployed to Šiauliai Air Base in Lithuania since late October, were seen carrying FZ275 laser guided rockets during a flypast over Riga, Latvia on Nov. 18, 2026. The presumably live loadout of la",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/BelgianF16sRockets_1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "Canada joins NATO innovation fund, promises ‘business as usual’ with US",
