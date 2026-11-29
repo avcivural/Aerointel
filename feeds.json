@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:44:02Z",
+ "generated": "2026-11-29T08:08:22Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-11-27T14:23:36Z",
    "error": null,
-   "ms": 213
+   "ms": 237
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-11-27T19:57:02Z",
    "error": null,
-   "ms": 200
+   "ms": 128
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-11-25T15:00:00Z",
    "error": null,
-   "ms": 665
+   "ms": 324
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-11-25T21:40:18Z",
    "error": null,
-   "ms": 222
+   "ms": 315
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-11-27T14:27:14Z",
    "error": null,
-   "ms": 213
+   "ms": 122
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-11-28T18:38:59Z",
    "error": null,
-   "ms": 247
+   "ms": 228
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-11-26T08:30:44Z",
    "error": null,
-   "ms": 315
+   "ms": 292
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 6,
    "latest": "2026-11-24T16:50:00Z",
    "error": null,
-   "ms": 228
+   "ms": 273
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-28T21:00:39Z",
+   "latest": "2026-11-29T08:00:07Z",
    "error": null,
-   "ms": 1047
+   "ms": 1022
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-11-28T20:56:28Z",
    "error": null,
-   "ms": 90
+   "ms": 137
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-11-27T00:00:00Z",
    "error": null,
-   "ms": 98
+   "ms": 232
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-11-27T12:36:30Z",
    "error": null,
-   "ms": 500
+   "ms": 432
   },
   {
    "id": "savunmasanayist",
@@ -284,17 +284,22 @@
    "count": 10,
    "latest": "2026-11-28T14:37:48Z",
    "error": null,
-   "ms": 882
+   "ms": 739
   },
   {
    "id": "defensehere",
    "status": "error",
    "count": 0,
    "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 165"
+   "error": "ParseError: mismatched tag: line 1, column 168"
   }
  ],
  "trending": [
+  {
+   "term": "NATO",
+   "n": 6,
+   "sources": 5
+  },
   {
    "term": "KC-46",
    "n": 5,
@@ -304,11 +309,6 @@
    "term": "Boeing",
    "n": 5,
    "sources": 5
-  },
-  {
-   "term": "NATO",
-   "n": 5,
-   "sources": 4
   },
   {
    "term": "Ukraine",
@@ -322,6 +322,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Ministers won’t say how many fleets met readiness targets",
+   "link": "https://ukdefencejournal.org.uk/ministers-wont-say-how-many-fleets-met-readiness-targets/",
+   "date": "2026-11-29T08:00:07Z",
+   "desc": "The Ministry of Defence will not say how many major equipment fleets met their readiness targets over the past year or how many targets were missed in the latest period, according to answers given in Parliament . Conserv",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Work on Chinook crash families’ questions nearly done",
+   "link": "https://ukdefencejournal.org.uk/work-on-chinook-crash-families-questions-nearly-done/",
+   "date": "2026-11-29T07:45:46Z",
+   "desc": "Ministry of Defence work reviewing questions raised by families of those killed in the 1994 Chinook crash on the Mull of Kintyre is nearing completion, according to an answer given in Parliament . Liberal Democrat MP Hel",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Pension costs counted towards NATO defence target",
+   "link": "https://ukdefencejournal.org.uk/pension-costs-counted-towards-nato-defence-target/",
+   "date": "2026-11-29T06:00:01Z",
+   "desc": "Britain counts spending on Armed Forces personnel and defence civil servants in its NATO figures in line with the alliance definition, ministers said when asked whether pensions count, according to an answer given in Par",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Royal Navy uses AI to spot helicopter faults before alerts",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-uses-ai-to-spot-helicopter-faults-before-alerts/",
+   "date": "2026-11-29T05:00:08Z",
+   "desc": "Artificial intelligence is helping Royal Navy engineers sift through large volumes of Wildcat and Merlin health data to spot abnormal behaviour that may emerge before conventional threshold alerts are generated, accordin",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Key Sir Galahad inquiry witness tapes lost, MPs told",
    "link": "https://ukdefencejournal.org.uk/key-sir-galahad-inquiry-witness-tapes-lost-mps-told/",
@@ -395,44 +427,12 @@
    "source": "ukdj"
   },
   {
-   "title": "Fast-track defence buying hits eight hundred and fifty deals",
-   "link": "https://ukdefencejournal.org.uk/fast-track-defence-buying-hits-eight-hundred-and-fifty-deals/",
-   "date": "2026-11-28T16:00:19Z",
-   "desc": "The Ministry of Defence’s Commercial X fast-track buying unit had delivered 850 contracts by March at an average of 31 days from requirement to contract, 47% faster than comparable procurements, according to an answer gi",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Ministers won’t say how much Ajax cash is due this year",
-   "link": "https://ukdefencejournal.org.uk/ministers-wont-say-how-much-ajax-cash-is-due-this-year/",
-   "date": "2026-11-28T15:30:16Z",
-   "desc": "Ministers have declined to say how much of the remaining £930 million in contractual payments to General Dynamics for the Ajax programme is forecast to be paid this financial year, or how much the next milestone payment ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Defence assets for sale not yet identified, auditors find",
-   "link": "https://ukdefencejournal.org.uk/defence-assets-for-sale-not-yet-identified-auditors-find/",
-   "date": "2026-11-28T15:00:57Z",
-   "desc": "The Ministry of Defence has not identified which assets it will sell to meet a £400 million asset sales target that formed part of the Defence Investment Plan settlement, according to the National Audit Office , which al",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Gökyüzünde Yeni Çağ: Bayraktar KIZILELMA’nın Bilinmeyenleri",
    "link": "https://www.savunmasanayist.com/gokyuzunde-yeni-cag-bayraktar-kizilelmanin-bilinmeyenleri/",
    "date": "2026-11-28T14:37:48Z",
    "desc": "Türkiye’nin ilk insansız savaş uçağı Bayraktar KIZILELMA, kabul testlerini tamamlayarak dünya havacılık tarihinde operasyonel olarak envantere giren ilk insansız savaş uçağı oldu. BAYKAR tarafından tamamen öz kaynaklarla",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/12/KIZILELMA-Kol-Ucusu.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Ministry placing six defence contracts a week, MPs told",
-   "link": "https://ukdefencejournal.org.uk/ministry-placing-six-defence-contracts-a-week-mps-told/",
-   "date": "2026-11-28T14:00:22Z",
-   "desc": "The Ministry of Defence has placed nearly 400 contracts worth about £3 billion since the Defence Investment Plan was published, around six a week, National Armaments Director Rupert Pearce told the Defence Committee. Res",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Bayraktar Anlattı: İlk İHA Denemelerinden Dünya Liderliğine",
