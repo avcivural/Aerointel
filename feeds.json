@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:08:22Z",
+ "generated": "2026-11-29T17:02:07Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-11-27T14:23:36Z",
    "error": null,
-   "ms": 237
+   "ms": 346
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-11-27T19:57:02Z",
    "error": null,
-   "ms": 128
+   "ms": 142
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-11-25T15:00:00Z",
    "error": null,
-   "ms": 324
+   "ms": 555
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-11-25T21:40:18Z",
    "error": null,
-   "ms": 315
+   "ms": 275
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-11-27T14:27:14Z",
    "error": null,
-   "ms": 122
+   "ms": 187
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-11-28T18:38:59Z",
    "error": null,
-   "ms": 228
+   "ms": 377
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-11-26T08:30:44Z",
    "error": null,
-   "ms": 292
+   "ms": 400
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 6,
    "latest": "2026-11-24T16:50:00Z",
    "error": null,
-   "ms": 273
+   "ms": 336
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-29T08:00:07Z",
+   "latest": "2026-11-29T17:00:14Z",
    "error": null,
-   "ms": 1022
+   "ms": 1479
   },
   {
    "id": "aviationist",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-11-27T00:00:00Z",
    "error": null,
-   "ms": 232
+   "ms": 292
   },
   {
    "id": "eurosd",
@@ -276,22 +276,23 @@
    "count": 6,
    "latest": "2026-11-27T12:36:30Z",
    "error": null,
-   "ms": 432
+   "ms": 243
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-11-28T14:37:48Z",
+   "latest": "2026-11-29T13:09:18Z",
    "error": null,
-   "ms": 739
+   "ms": 789
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 168"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-11-28T18:13:45Z",
+   "error": null,
+   "ms": 2677
   }
  ],
  "trending": [
@@ -311,54 +312,102 @@
    "sources": 5
   },
   {
+   "term": "Russian",
+   "n": 5,
+   "sources": 4
+  },
+  {
    "term": "Ukraine",
    "n": 5,
    "sources": 5
-  },
-  {
-   "term": "Pentagon",
-   "n": 4,
-   "sources": 3
   }
  ],
  "items": [
   {
-   "title": "Ministers won’t say how many fleets met readiness targets",
-   "link": "https://ukdefencejournal.org.uk/ministers-wont-say-how-many-fleets-met-readiness-targets/",
-   "date": "2026-11-29T08:00:07Z",
-   "desc": "The Ministry of Defence will not say how many major equipment fleets met their readiness targets over the past year or how many targets were missed in the latest period, according to answers given in Parliament . Conserv",
+   "title": "No date set for HMS Protector repair decision",
+   "link": "https://ukdefencejournal.org.uk/no-date-set-for-hms-protector-repair-decision/",
+   "date": "2026-11-29T17:00:14Z",
+   "desc": "The Ministry of Defence has set no date for completing its assessment of whether to repair and keep using the ice patrol ship HMS Protector, according to an answer given in Parliament . Conservative MP Ben Obese-Jecty, f",
    "img": null,
    "source": "ukdj"
   },
   {
-   "title": "Work on Chinook crash families’ questions nearly done",
-   "link": "https://ukdefencejournal.org.uk/work-on-chinook-crash-families-questions-nearly-done/",
-   "date": "2026-11-29T07:45:46Z",
-   "desc": "Ministry of Defence work reviewing questions raised by families of those killed in the 1994 Chinook crash on the Mull of Kintyre is nearing completion, according to an answer given in Parliament . Liberal Democrat MP Hel",
+   "title": "Poland ready to send troops against Russia without NATO",
+   "link": "https://ukdefencejournal.org.uk/poland-ready-to-send-troops-against-russia-without-nato/",
+   "date": "2026-11-29T16:52:15Z",
+   "desc": "Poland would send troops immediately to defend Estonia, Latvia or Lithuania against a Russian attack without waiting for NATO to formally invoke Article 5, two senior Polish government ministers have told the Polish news",
    "img": null,
    "source": "ukdj"
   },
   {
-   "title": "Pension costs counted towards NATO defence target",
-   "link": "https://ukdefencejournal.org.uk/pension-costs-counted-towards-nato-defence-target/",
-   "date": "2026-11-29T06:00:01Z",
-   "desc": "Britain counts spending on Armed Forces personnel and defence civil servants in its NATO figures in line with the alliance definition, ministers said when asked whether pensions count, according to an answer given in Par",
+   "title": "Government sees no need to redefine warship for drone era",
+   "link": "https://ukdefencejournal.org.uk/government-sees-no-need-to-redefine-warship-for-drone-era/",
+   "date": "2026-11-29T16:30:35Z",
+   "desc": "The government believes the existing legal definition of a warship can accommodate uncrewed vessels and sees no need to change it, according to an answer given in Parliament . Conservative MP Ben Obese-Jecty, following u",
    "img": null,
    "source": "ukdj"
   },
   {
-   "title": "Royal Navy uses AI to spot helicopter faults before alerts",
-   "link": "https://ukdefencejournal.org.uk/royal-navy-uses-ai-to-spot-helicopter-faults-before-alerts/",
-   "date": "2026-11-29T05:00:08Z",
-   "desc": "Artificial intelligence is helping Royal Navy engineers sift through large volumes of Wildcat and Merlin health data to spot abnormal behaviour that may emerge before conventional threshold alerts are generated, accordin",
+   "title": "Britain tests neuromorphic space sensors in three countries",
+   "link": "https://ukdefencejournal.org.uk/britain-tests-neuromorphic-space-sensors-in-three-countries/",
+   "date": "2026-11-29T16:00:13Z",
+   "desc": "UK Space Command is testing three neuromorphic space domain awareness sensors based in Britain, Australia and the Sovereign Base Areas in Cyprus in a trial due to complete in April 2027, according to an answer given in P",
    "img": null,
    "source": "ukdj"
   },
   {
-   "title": "Key Sir Galahad inquiry witness tapes lost, MPs told",
-   "link": "https://ukdefencejournal.org.uk/key-sir-galahad-inquiry-witness-tapes-lost-mps-told/",
-   "date": "2026-11-28T21:00:39Z",
-   "desc": "Transcripts and tape recordings of key witnesses to the 1982 RFA Sir Galahad board of inquiry have been lost at an unknown point, a Labour MP has told Parliament, citing confirmation from defence minister Lord Coaker, ac",
+   "title": "No estimate of cost of Britain quitting and rejoining Boxer",
+   "link": "https://ukdefencejournal.org.uk/no-estimate-of-cost-of-britain-quitting-and-rejoining-boxer/",
+   "date": "2026-11-29T15:30:34Z",
+   "desc": "The government has made no estimate of the cost of Britain leaving the Boxer armoured vehicle programme in 2003 and rejoining it in 2018, saying a single figure would require an unrealistic comparison across 15 years, ac",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Shadow fleet now needs Russian naval escorts, minister says",
+   "link": "https://ukdefencejournal.org.uk/shadow-fleet-now-needs-russian-naval-escorts-minister-says/",
+   "date": "2026-11-29T15:00:49Z",
+   "desc": "International pressure on Russia’s shadow fleet is changing how the tankers operate, driving up the cost of moving sanctioned oil and forcing Moscow to provide naval escorts that stretch its fleet, Louise Sandher-Jones h",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Coeliac recruits granted waivers for Royal Marines roles",
+   "link": "https://ukdefencejournal.org.uk/coeliac-recruits-granted-waivers-for-royal-marines-roles/",
+   "date": "2026-11-29T14:00:48Z",
+   "desc": "The Royal Navy has received 15 medical waiver applications from candidates with coeliac disease since August 2023 and refused fewer than five, and has granted waivers for roles including Royal Marines Commando, according",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Rusya, Bingazi’yi Vuran Ukrayna Ana Gemisinin Peşinde",
+   "link": "https://www.savunmasanayist.com/rusya-bingaziyi-vuran-ukrayna-ana-gemisinin-pesinde/",
+   "date": "2026-11-29T13:09:18Z",
+   "desc": "Libya’ya askeri araç taşıyan Rus gemilerinden oluşan bir konvoy, Ukrayna’nın 22 Kasım’da Bingazi Limanı’nda MERKURY korvetini batırmasının ardından Akdeniz’de geri döndü. Rusya’nın, saldırıda kullanılan Kamikaze İnsansız",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Merkury-Rus-Korvet.jpeg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Counter-drone kit not fixed at every British base",
+   "link": "https://ukdefencejournal.org.uk/counter-drone-kit-not-fixed-at-every-british-base/",
+   "date": "2026-11-29T13:00:47Z",
+   "desc": "Britain’s counter-drone systems are deployed flexibly across defence locations according to the assessed threat and are not permanently assigned to every military base, Louise Sandher-Jones has said, according to an answ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ministers insist GCAP fighter will keep a pilot",
+   "link": "https://ukdefencejournal.org.uk/ministers-insist-gcap-fighter-will-keep-a-pilot/",
+   "date": "2026-11-29T12:00:45Z",
+   "desc": "A crewed platform remains necessary for Britain’s sixth-generation combat air system, Luke Pollard has said, after the head of the RAF wrote that fighter jets won’t need pilots for much longer, according to an answer giv",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Arms chief to co-chair new defence financing taskforce",
+   "link": "https://ukdefencejournal.org.uk/arms-chief-to-co-chair-new-defence-financing-taskforce/",
+   "date": "2026-11-29T11:30:18Z",
+   "desc": "National Armaments Director Rupert Pearce will co-chair the government’s Innovative Defence Financing Taskforce alongside the Permanent Secretary of HM Treasury and an external expert to be announced shortly, according t",
    "img": null,
    "source": "ukdj"
   },
@@ -371,28 +420,12 @@
    "source": "aviationist"
   },
   {
-   "title": "MI5 state threat work bigger than in Cold War, ministers say",
-   "link": "https://ukdefencejournal.org.uk/mi5-state-threat-work-bigger-than-in-cold-war-ministers-say/",
-   "date": "2026-11-28T20:00:40Z",
-   "desc": "MI5’s work against state threats has quadrupled over the past decade and now requires greater resource than at any point during the Cold War, Louise Sandher-Jones has told Parliament, according to an answer given in Parl",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "First ROKAF C-390 Millennium Arrives in South Korea",
    "link": "https://theaviationist.com/2026/11/28/first-rokaf-c-390-millennium-arrives-in-south-korea/",
    "date": "2026-11-28T19:19:26Z",
    "desc": "The first of three C-390 Millennium transport aircraft landed at Seoul Air Base ahead of the formal handover to the Republic of Korea Air Force. The first Embraer C-390 Millennium transport aircraft for the Republic of K",
    "img": "https://theaviationist.com/wp-content/uploads/2026/11/ROKAF_KC-390.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Royal Marines and Norwegian commandos board ships in fjords",
-   "link": "https://ukdefencejournal.org.uk/royal-marines-and-norwegian-commandos-board-ships-in-fjords/",
-   "date": "2026-11-28T19:00:20Z",
-   "desc": "Around 40 Royal Marines have spent three weeks boarding civilian and military vessels around Harstad in northern Norway alongside Norway’s Coastal Ranger Commandos, ahead of a major Commando Force deployment to the Arcti",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
@@ -403,28 +436,20 @@
    "source": "twz"
   },
   {
-   "title": "Commonwealth troops’ families to get immigration fee waiver",
-   "link": "https://ukdefencejournal.org.uk/commonwealth-troops-families-to-get-immigration-fee-waiver/",
-   "date": "2026-11-28T18:00:03Z",
-   "desc": "Families of foreign and Commonwealth service personnel will be exempted from immigration fees before the end of September 2027 after the government accepted a Lords amendment to the Armed Forces Bill, according to procee",
-   "img": null,
-   "source": "ukdj"
+   "title": "Fransa, Rafale F5’in yeni teknolojilerini tanıttı: Daha güçlü motor, yapay zeka ve hayalet İHA",
+   "link": "https://defensehere.com/tr/fransa-rafale-f5in-yeni-teknolojilerini-tanitti-daha-guclu-motor-yapay-zeka-ve-hayalet-iha/",
+   "date": "2026-11-28T18:13:45Z",
+   "desc": "Fransız havacılık ve uzay şirketi Safran , Fransa’nın çok amaçlı savaş uçağı Rafale’in yeni F5 standardında kullanılacak teknolojileri tanıtan bir video yayımladı. Yeni standartta motor gücünün artırılması, GaN teknoloji",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/Dassault-Rafale-B-ASMP-A-fuzesi-ile-1794226400913-8021.webp",
+   "source": "defensehere"
   },
   {
-   "title": "Drone industry body wants five per cent of defence budget",
-   "link": "https://ukdefencejournal.org.uk/drone-industry-body-wants-five-per-cent-of-defence-budget/",
-   "date": "2026-11-28T17:00:49Z",
-   "desc": "British autonomy firms have launched Autonomous UK, a trade body calling for 5% of the defence budget to go on autonomous systems by 2030 and warning that the Ministry of Defence’s budget for new uncrewed systems is set ",
+   "title": "Selçuk Bayraktar: Avrupa’nın bir yılda yaptığı uçuş testini biz bir günde yapıyoruz",
+   "link": "https://defensehere.com/tr/selcuk-bayraktar-avrupanin-bir-yilda-yaptigi-ucus-testini-biz-bir-gunde-yapiyoruz/",
+   "date": "2026-11-28T17:32:02Z",
+   "desc": "Baykar Yönetim Kurulu Başkanı Selçuk Bayraktar, Türk Havacılık ve Uzay Sanayii AŞ’de (TUSAŞ) meslektaşlarıyla bir araya geldi. Milli Teknoloji Hamlesi’nin önemli merkezlerinden TUSAŞ’taki buluşmada konuşan Bayraktar, Tür",
    "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Arms chief concerned over clearance changes for small firms",
-   "link": "https://ukdefencejournal.org.uk/arms-chief-concerned-over-clearance-changes-for-small-firms/",
-   "date": "2026-11-28T16:00:32Z",
-   "desc": "Changes that stopped central government relying on intermediaries to sustain security clearances have had an adverse impact on smaller defence firms and need to be fixed, National Armaments Director Rupert Pearce told th",
-   "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
   },
   {
    "title": "Gökyüzünde Yeni Çağ: Bayraktar KIZILELMA’nın Bilinmeyenleri",
@@ -443,6 +468,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Belçika 10 adet REMUS 300 insansız su altı aracı satın alacak",
+   "link": "https://defensehere.com/tr/belcika-10-adet-remus-300-insansiz-su-alti-araci-satin-alacak/",
+   "date": "2026-11-28T11:55:28Z",
+   "desc": "Belçika Bakanlar Kurulu, Belçika Deniz Kuvvetleri için 10 adet REMUS 300 otonom su altı aracının tedarik sürecinin başlatılmasını onayladı. Yaklaşık 20 milyon avro değerindeki yatırımla mayın karşı tedbir kabiliyetlerini",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "ASELSAN’ın Radar Avcısı ANTIDOT 10 Bin Uçuş Saatini Aştı",
    "link": "https://www.savunmasanayist.com/aselsanin-radar-avcisi-antidot-10-bin-ucus-saatini-asti/",
    "date": "2026-11-28T10:57:43Z",
@@ -459,12 +492,52 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Altınay Savunma, yerli teleskopik mast sistemleriyle kara platformlarının kabiliyetlerini güçlendiriyor",
+   "link": "https://defensehere.com/tr/altinay-savunma-yerli-teleskopik-mast-sistemleriyle-kara-platformlarinin-kabiliyetlerini-guclendiriyor/",
+   "date": "2026-11-28T09:02:38Z",
+   "desc": "Altınay Savunma , yerli mühendislik ve üretim kabiliyetleriyle geliştirdiği teleskopik mast sistemleriyle kara platformlarının keşif, gözetleme ve haberleşme yeteneklerine katkı sağlıyor. Şirket tarafından yapılan açıkla",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/HYIvo3uX0AEJRM5.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "KKTC Güvenlik Kuvvetleri heyetinden MKE’nin Kırıkkale Silah Fabrikası’na ziyaret",
+   "link": "https://defensehere.com/tr/kktc-guvenlik-kuvvetleri-heyetinden-mkenin-kirikkale-silah-fabrikasina-ziyaret/",
+   "date": "2026-11-28T08:49:04Z",
+   "desc": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Güvenlik Kuvvetleri Komutan Yardımcısı Tuğgeneral Mehmet Ali Akbaş ve beraberindeki heyet, Makine ve Kimya Endüstrisi (MKE) Kırıkkale Silah Fabrikası’nı ziyaret etti. MKE’nin sosyal m",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/HYMMXM_XoAAPKEz.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "ASELSAN ANTIDOT 10 bin saatlik uçuş ve görev tecrübesine ulaştı",
+   "link": "https://defensehere.com/tr/aselsan-antidot-10-bin-saatlik-ucus-ve-gorev-tecrubesine-ulasti/",
+   "date": "2026-11-28T08:32:27Z",
+   "desc": "ASELSAN tarafından geliştirilen ANTIDOT 2ES 100 Elektronik Harp Sistemi, 10 bin saatten fazla uçuş ve görev tecrübesine ulaştı. ASELSAN, gelişmiş elektronik harp yetenekleriyle öne çıkan ANTIDOT sisteminin ulaştığı görev",
+   "img": "https://defensehere.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-12.12.17.jpeg",
+   "source": "defensehere"
+  },
+  {
    "title": "Peru’da Askeri Helikopter Düştü: 8 Ölü, Pilot Yaralı",
    "link": "https://www.savunmasanayist.com/peruda-askeri-helikopter-dustu-8-olu-pilot-yarali/",
    "date": "2026-11-28T08:11:22Z",
    "desc": "Peru’ya ait Mi-17 tipi askeri helikopter, görev uçuşu sırasında düştü. Kazada 8 asker hayatını kaybederken ağır yaralanan pilot kurtuldu. Peru Hava Kuvvetleri’ne ait Mi-17 tipi askeri helikopter, ülkenin güneydoğusunda b",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Peru-Mi-17-helikopter-dustu-2.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "Romanya, Rheinmetall’e 738 milyon avroluk Lynx siparişi verdi",
+   "link": "https://defensehere.com/tr/romanya-rheinmetalle-738-milyon-avroluk-lynx-siparisi-verdi/",
+   "date": "2026-11-28T00:20:36Z",
+   "desc": "Romanya Savunma Bakanlığı, 298 aracı kapsayan çerçeve sözleşme kapsamında Rheinmetall’e yaklaşık 738 milyon avro değerinde 66 adet daha Lynx muharebe aracı siparişi verdi. Araçların teslimatına 2028 yılında başlanacağı b",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "BAE Systems beş Avrupa ülkesinden 6 milyar dolarlık CV90 siparişi aldı",
+   "link": "https://defensehere.com/tr/bae-systems-bes-avrupa-ulkesinden-6-milyar-dolarlik-cv90-siparisi-aldi/",
+   "date": "2026-11-27T23:04:32Z",
+   "desc": "İngiliz savunma şirketi BAE Systems beş Avrupa ülkesi tarafından 6 milyar dolarlık muharebe aracı (CV9035 MkIV Nordic Edition) sipariş edildiğini bildirdi. Bu ülkelerin Finlandiya, Litvanya, Hollanda, Norveç ve İsveç old",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
@@ -489,6 +562,22 @@
    "desc": "U.S. Air Force F-35A Joint Strike Fighters in the Middle East have started carrying AIM-9X Sidewinders painted almost entirely white or light gray. This is a scheme that does not appear to have been previously seen on th",
    "img": "https://www.twz.com/wp-content/uploads/2026/11/f-35-light-colored-aim-9x-sidewinder-middle-east.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Mekke İttifakı’nda ortak savunma dönemi: Teknoloji ve askeri işbirliği güçleniyor",
+   "link": "https://defensehere.com/tr/mekke-ittifakinda-ortak-savunma-donemi-teknoloji-ve-askeri-isbirligi-gucleniyor/",
+   "date": "2026-11-27T20:13:34Z",
+   "desc": "Mekke İttifakı bünyesindeki Stratejik Siyasi ve Savunma Komitesi, Suudi Arabistan’a yönelik Husi saldırılarını güçlü şekilde kınadı. Türkiye, Pakistan ve Suudi Arabistan, savunma sanayisi, ortak teknoloji geliştirilmesi,",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Dışişleri Bakanı Hakan Fidan: Mekke İttifakı’nın en büyük amacı barış ve istikrara katkı sağlamak",
+   "link": "https://defensehere.com/tr/disisleri-bakani-hakan-fidan-mekke-ittifakinin-en-buyuk-amaci-baris-ve-istikrara-katki-saglamak/",
+   "date": "2026-11-27T19:58:14Z",
+   "desc": "Dışişleri Bakanı Hakan Fidan, Ortak Savunma için Mekke Anlaşması kapsamında oluşturulan Stratejik Siyasi ve Savunma Komitesi’nin İslamabad’da gerçekleştirilen ikinci olağan toplantısının ardından basın mensuplarına açıkl",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
@@ -664,14 +753,6 @@
    "date": "2026-11-26T11:14:33Z",
    "desc": "Milli Savunma Bakanlığı’nın haftalık basın bilgilendirme toplantısında, envantere giren unsurlara ilişkin detaylar paylaşıldı. Milli Savunma Bakanlığı Basın ve Halkla İlişkiler Müşaviri ve Bakanlık Sözcüsü Tuğamiral Zeki",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/07/kizilelma-2.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Savunma Sanayii Ağlarına Casusluk Girişimi: MİT Yakaladı",
-   "link": "https://www.savunmasanayist.com/savunma-sanayii-aglarina-casusluk-girisimi-mit-yakaladi/",
-   "date": "2026-11-26T10:23:39Z",
-   "desc": "MİT, savunma sanayii ve kamu kurumlarının internet ağlarına sızmayı hedefleyen casusluk şebekesine operasyon düzenledi, 2 kişi tutuklandı. Milli İstihbarat Teşkilatı (MİT), 2 kişinin kablosuz internet ağlarına sızmaya yö",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Adsiz-Tasarim-1.jpg",
    "source": "savunmasanayist"
   },
   {
