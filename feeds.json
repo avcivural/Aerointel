@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:15:07Z",
+ "generated": "2026-11-30T04:22:04Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,15 +188,15 @@
    "count": 10,
    "latest": "2026-11-27T14:23:36Z",
    "error": null,
-   "ms": 331
+   "ms": 89
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-11-27T19:57:02Z",
+   "latest": "2026-11-30T01:00:00Z",
    "error": null,
-   "ms": 129
+   "ms": 103
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-11-25T15:00:00Z",
    "error": null,
-   "ms": 533
+   "ms": 116
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-11-25T21:40:18Z",
    "error": null,
-   "ms": 265
+   "ms": 148
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-11-27T14:27:14Z",
    "error": null,
-   "ms": 159
+   "ms": 116
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-11-28T18:38:59Z",
    "error": null,
-   "ms": 357
+   "ms": 193
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-11-26T08:30:44Z",
    "error": null,
-   "ms": 334
+   "ms": 159
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 6,
    "latest": "2026-11-24T16:50:00Z",
    "error": null,
-   "ms": 304
+   "ms": 306
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-11-29T21:00:49Z",
    "error": null,
-   "ms": 1041
+   "ms": 852
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-11-29T22:39:36Z",
    "error": null,
-   "ms": 124
+   "ms": 115
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-11-27T00:00:00Z",
    "error": null,
-   "ms": 153
+   "ms": 861
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-11-27T12:36:30Z",
    "error": null,
-   "ms": 532
+   "ms": 182
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-11-29T13:09:18Z",
    "error": null,
-   "ms": 781
+   "ms": 589
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-11-29T17:36:12Z",
    "error": null,
-   "ms": 2382
+   "ms": 1892
   }
  ],
  "trending": [
@@ -323,6 +323,14 @@
   }
  ],
  "items": [
+  {
+   "title": "New regional alliances are forming, and how the GCC can expand its local industry",
+   "link": "https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/",
+   "date": "2026-11-30T01:00:00Z",
+   "desc": "Middle East Bureau Chief Agnes Helou breaks down new relationships that are forming in the region.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/MEDD-118-PB.00_05_30_02.Still006-1024x576.jpg",
+   "source": "breakingdefense"
+  },
   {
    "title": "Ukraine Provides First Look at Saab 340 AEW&C Aircraft",
    "link": "https://theaviationist.com/2026/11/29/ukraine-provides-first-look-at-saab-340-aewc-aircraft/",
@@ -1188,14 +1196,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
-   "link": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
-   "date": "2026-11-24T16:30:00Z",
-   "desc": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/12/251222_trump_battleship_announcement_GettyImages-2253189162-e1776806446429.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "A Look At The Dam Busters And Their Incredible Bouncing Bombs",
    "link": "https://theaviationist.com/2026/11/24/the-dam-busters-and-their-incredible-bouncing-bombs/",
    "date": "2026-11-24T16:13:27Z",
@@ -1266,14 +1266,6 @@
    "desc": "Ukraine’s destruction of the Kerch Road bridge has embarrassed Moscow, but Russia’s adapted southern supply chains mean the military impact will probably stay localised.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "3 Launches in 2 Weeks: Space Data Network ‘Backbone’ Takes Shape",
-   "link": "https://www.airandspaceforces.com/space-force-data-network-backbone-takes-shape/",
-   "date": "2026-11-23T22:24:47Z",
-   "desc": "The “backbone” of the Space Force’s new Space Data Network is coming on line as dozens of new communications satellites are on pace to provide an initial, “regional” capability by year end. The Space Force confirmed “thr",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/261104-X-F3250-1300-900x600.jpeg",
-   "source": "afmag"
   },
   {
    "title": "Frecce Tricolori’s New M-346 Seen During Rehearsal Ahead of Official Unveiling",
@@ -1426,6 +1418,14 @@
    "desc": "Some forecasters who closely track AI developments have drastically revised predictions this month, saying that “ artificial superintelligence ” may arrive years earlier than they thought. Sentinel , a forecasting group,",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/11/19/GettyImages_2223649020/large.jpg",
    "source": "defenseone"
+  },
+  {
+   "title": "‘Holy S—, That’s Tehran!’: B-2 Pilots Tell the Story of Operation Midnight Hammer",
+   "link": "https://www.airandspaceforces.com/inside-operation-midnight-hammer-b-2-pilots/",
+   "date": "2026-11-18T21:51:11Z",
+   "desc": "A sliver of moon hung low in the sky: blood red, eerie, and ominous. Already 18 hours into their mission, the two pilots were, for now, focused and alert. They checked their switches, eyed the moving map display, watched",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/9127323-900x600.jpg",
+   "source": "afmag"
   },
   {
    "title": "Will Teens Just Stay Up Later If School Starts Later? California Says No.",
