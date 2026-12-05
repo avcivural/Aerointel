@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:13:28Z",
+ "generated": "2026-12-05T12:21:22Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-04T23:58:22Z",
    "error": null,
-   "ms": 143
+   "ms": 105
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-05T01:27:28Z",
    "error": null,
-   "ms": 107
+   "ms": 76
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 140
+   "ms": 86
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-04T23:23:33Z",
    "error": null,
-   "ms": 199
+   "ms": 187
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 123
+   "ms": 99
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T22:40:00Z",
+   "latest": "2026-12-05T07:20:10Z",
    "error": null,
-   "ms": 181
+   "ms": 67
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-04T20:00:38Z",
    "error": null,
-   "ms": 110
+   "ms": 100
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 308
+   "ms": 294
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-04T22:00:41Z",
+   "latest": "2026-12-05T11:00:14Z",
    "error": null,
-   "ms": 465
+   "ms": 910
   },
   {
    "id": "aviationist",
@@ -260,15 +260,15 @@
    "count": 12,
    "latest": "2026-12-03T22:00:52Z",
    "error": null,
-   "ms": 121
+   "ms": 95
   },
   {
    "id": "rusi",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T00:00:00Z",
+   "latest": "2026-12-03T00:00:00Z",
    "error": null,
-   "ms": 318
+   "ms": 263
   },
   {
    "id": "eurosd",
@@ -276,23 +276,22 @@
    "count": 6,
    "latest": "2026-12-04T08:14:14Z",
    "error": null,
-   "ms": 199
+   "ms": 155
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-04T09:49:49Z",
+   "latest": "2026-12-05T10:20:42Z",
    "error": null,
-   "ms": 358
+   "ms": 605
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-04T16:22:49Z",
-   "error": null,
-   "ms": 1325
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 168"
   }
  ],
  "trending": [
@@ -300,11 +299,6 @@
    "term": "China",
    "n": 8,
    "sources": 5
-  },
-  {
-   "term": "Trump",
-   "n": 5,
-   "sources": 4
   },
   {
    "term": "NATO",
@@ -320,9 +314,46 @@
    "term": "Ukraine",
    "n": 4,
    "sources": 3
+  },
+  {
+   "term": "Trump",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Private cash to be tested for renewables on defence estate",
+   "link": "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
+   "date": "2026-12-05T11:00:14Z",
+   "desc": "The Ministry of Defence is running a power purchase agreement pilot to test whether private finance can speed up renewable energy generation across the defence estate, according to the Defence Finance and Investment Stra",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "HGK-82 ve LGK-82 Hedefleri ASELPOD Rehberliğinde Vurdu",
+   "link": "https://www.savunmasanayist.com/hgk-82-ve-lgk-82-hedefleri-aselpod-rehberliginde-vurdu/",
+   "date": "2026-12-05T10:20:42Z",
+   "desc": "Hava Kuvvetleri Komutanlığına bağlı 161’inci ve 162’nci Jet Filo Komutanlıklarının ortaklaşa gerçekleştirdiği atış görevinde, ASELSAN ASELPOD hedefleme podu rehberliğinde kullanılan HGK-82 ve LGK-82 mühimmatları hedefler",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2022/10/ASELPOD.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Hürmüz Çevresinde ABD’ye ait F-16 Düştü",
+   "link": "https://www.savunmasanayist.com/hurmuz-cevresinde-abdye-ait-f-16-dustu/",
+   "date": "2026-12-05T08:26:51Z",
+   "desc": "ABD’ye ait bir F-16 savaş uçağı, Hürmüz Boğazı yakınlarında düştü. Uçağın pilotu, ABD’ye ait insansız su üstü aracıyla kurtarıldı. ABD Başkanı Donald Trump pilotun sağlık durumunun iyi olduğunu açıklarken, uçağın düşme n",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/06/KF-16-savas-ucagi.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz",
+   "link": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+   "date": "2026-12-05T07:20:10Z",
+   "desc": "A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports . ",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/F-16CrashSoH.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "Trump uses Reagan forum speech to defend foreign policy record",
    "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
@@ -548,14 +579,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "ASELSAN, Vietnam Savunma Fuarı’nda geniş teknoloji portföyünü sergileyecek",
-   "link": "https://defensehere.com/tr/aselsan-vietnam-savunma-fuarinda-genis-teknoloji-portfoyunu-sergileyecek/",
-   "date": "2026-12-04T16:22:49Z",
-   "desc": "ASELSAN, 10-13 Aralık 2026 tarihlerinde Vietnam’ın başkenti Hanoi’de düzenlenecek Vietnam Uluslararası Savunma Fuarı’na katılacak. Şirket, hava savunmadan deniz sistemlerine, elektronik harpten elektro-optik teknolojiler",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Türkiye assumes Nato air defence mission in Romania",
    "link": "https://www.airforce-technology.com/news/turkey-nato-air-defence-romania/",
    "date": "2026-12-04T16:20:04Z",
@@ -572,44 +595,12 @@
    "source": "ukdj"
   },
   {
-   "title": "UK writes off Iranian debt dating back nearly fifty years",
-   "link": "https://ukdefencejournal.org.uk/uk-writes-off-iranian-debt-dating-back-nearly-fifty-years/",
-   "date": "2026-12-04T16:00:11Z",
-   "desc": "The Ministry of Defence has written off a historic debt owed by the Iranian government from transactions in the 1970s, made up of 963 invoices and five credit notes associated with the sale of assets, according to an ans",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "“Burası sadece HAVELSAN’ın değil, Endonezyalı kardeşlerimizin de yuvası”",
-   "link": "https://defensehere.com/tr/burasi-sadece-havelsan-in-degil-endonezyali-kardeslerimizin-de-yuvasi/",
-   "date": "2026-12-04T15:09:34Z",
-   "desc": "HAVELSAN’ın Endonezya Ofisi, düzenlenen törenle faaliyete geçti. HAVELSAN’ın sosyal medya hesabından yapılan paylaşımda, ofisin açılış törenine Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
    "link": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
    "date": "2026-12-04T15:04:14Z",
    "desc": "“This [project] kind of came together fast, and so we [have] got to work our way through the export process,” Tim Cahill, President of missiles and fire control at Lockheed Martin, told Breaking Defense. “We’ll be talkin",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261204_jassm_ace_gl_LOCKHEED_sized-1024x576.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Babcock, Avustralya ordusuna yer destek hizmeti sunmayı sürdürecek",
-   "link": "https://defensehere.com/tr/babcock-avustralya-ordusuna-yer-destek-hizmeti-sunmayi-surdurecek/",
-   "date": "2026-12-04T14:58:52Z",
-   "desc": "Babcock Australasia, 22 milyon Avustralya doları değerindeki sözleşmenin iki yıl uzatılmasıyla Avustralya’nın hava, kara ve deniz kuvvetlerine ait 11 binden fazla yer destek ekipmanına yönelik bakım ve idame hizmetlerini",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "ASELSAN Genel Müdürü Akyol: “SİPER 1-D, denizlerde Barbaroslarımıza güven sunacak”",
-   "link": "https://defensehere.com/tr/aselsan-genel-muduru-akyol-siper-1-d-denizlerde-barbaroslarimiza-guven-sunacak/",
-   "date": "2026-12-04T14:50:13Z",
-   "desc": "ROKETSAN, ASELSAN ve TÜBİTAK SAGE iş ortaklığıyla geliştirilip üretilen SİPER 1-D uzun menzilli hava savunma füzesinin test ve kalifikasyon atışı, TCG İstanbul’a entegre edilen Milli Dikey Atım Lançer Sistemi (MİDLAS) il",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Inside the changing submarine hunt and the MH-60R’s expanding mission",
@@ -620,52 +611,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Safran, THEON’u satın almaya hazırlanıyor",
-   "link": "https://defensehere.com/tr/safran-theonu-satin-almaya-hazirlaniyor/",
-   "date": "2026-12-04T14:41:21Z",
-   "desc": "Safran, gece görüş teknolojileri alanında uzmanlaşan Yunan şirketi THEON’un yüzde 70,1 hissesini, hisse başına 47 avro bedelle satın almak üzere bir mutabakat zaptı imzaladı. Safran, şirketin tamamını bünyesine katmak am",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "İGA Akademi, ICAO’nun eğitim komitesi başkanlığına seçildi",
-   "link": "https://defensehere.com/tr/iga-akademi-icaonun-egitim-komitesi-baskanligina-secildi/",
-   "date": "2026-12-04T14:28:39Z",
-   "desc": "İstanbul Havalimanı’nın eğitim merkezi İGA Akademi, Uluslararası Sivil Havacılık Örgütünün (ICAO) TRAINAIR PLUS Yönlendirme Komitesi (TPSC) Başkanlığına seçildi. İstanbul Havalimanı’nın işletmecisi olan İGA’dan yapılan a",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "China to display wide array of weapons at air show",
    "link": "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
    "date": "2026-12-04T14:27:15Z",
    "desc": "China promised to debut new systems at the biennial exhibition, from tanks to drones and helicopters.",
    "img": "https://cdn.jwplayer.com/videos/rEo1nCwO-5ZsksG4j.mp4",
    "source": "defensenews"
-  },
-  {
-   "title": "Airbus, Skyjets’in Hindistan’daki H160 filosuna destek sağlayacak",
-   "link": "https://defensehere.com/tr/airbus-skyjetsin-hindistandaki-h160-filosuna-destek-saglayacak/",
-   "date": "2026-12-04T14:22:05Z",
-   "desc": "Airbus Helicopters, Aviaman Aerotek’in (Aviaman) tamamına sahip olduğu Skyjets International Private Limited ile şirketin Hindistan’da iki H160 helikopterinden oluşan yeni filosuna destek sağlamak üzere çeşitli hizmetler",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Sanayi ve Teknoloji Bakanı Kacır: “Türkiye askeri insansız hava aracı pazarında yüzde 65 payla dünya lideri”",
-   "link": "https://defensehere.com/tr/sanayi-ve-teknoloji-bakani-kacir-turkiye-askeri-insansiz-hava-araci-pazarinda-yuzde-65-payla-dunya-lideri/",
-   "date": "2026-12-04T14:20:52Z",
-   "desc": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2027’de reel sektöre yönelik finansman odaklı destek ve imkanları fazlasıyla genişletmeye hazırlandıklarını belirterek, “Türkiye’nin sanayi gücünü kaybetmesine asla izin ver",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Bayraktar TB3, 10 bin uçuş saatini aştı",
-   "link": "https://defensehere.com/tr/bayraktar-tb3-10-bin-ucus-saatini-asti/",
-   "date": "2026-12-04T14:14:33Z",
-   "desc": "Baykar tarafından milli ve özgün olarak geliştirilen Bayraktar TB3 Silahlı İnsansız Hava Aracı (SİHA), ilk uçuşundan bu yana 3 bin 275’ten fazla sorti gerçekleştirerek toplam 10 bin uçuş saatini geride bıraktı. Baykar’da",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Going CAMPing: Air Force shares timeline for ‘low cost’ containerized missile program",
@@ -682,14 +633,6 @@
    "desc": "PARIS — Edgerun Industries, a startup working on a hip-mounted exoskeleton for military use, expects to sell its first units to Ukrainian forces in a matter of weeks and is in talks with the United States military that m",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-04-at-14.42.30.png",
    "source": "defensenews"
-  },
-  {
-   "title": "Yeniden kullanılabilir anti-drone sistemi ArcSpear tanıtıldı",
-   "link": "https://defensehere.com/tr/yeniden-kullanilabilir-anti-drone-sistemi-arcspear-tanitildi/",
-   "date": "2026-12-04T12:43:04Z",
-   "desc": "ABD merkezli Arrive AI ve Electric Jet Aircraft (EJA), yeniden kullanılabilir olarak tasarlanan ArcSpear önleyici İHA’nın Arrive Point akıllı kutusundan fırlatıldığı bir gösterim gerçekleştirdi. Sistem, düşman dronlarını",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch",
@@ -778,14 +721,6 @@
    "desc": "Lockheed Martin has announced a version of its Joint Air-to-Surface Standoff Missile (JASSM) cruise missile that could cost up to 50 percent less than existing variants. The plan is for the new JASSM ACE to be available ",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/new-low-cost-jassm-ace-cruise-missile-unveiled.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Unchartered Waters: The Regulatory Gap in Nuclear-Powered Commercial Shipping",
-   "link": "https://www.rusi.org/networks/uk-poni/nuclear-reactions/unchartered-waters-regulatory-gap-nuclear-powered-commercial-shipping",
-   "date": "2026-12-04T00:00:00Z",
-   "desc": "Nuclear-powered commercial ships could be at sea by the early 2030s, yet no framework governs their security. Regulators must act now to give vendors certainty.",
-   "img": null,
-   "source": "rusi"
   },
   {
    "title": "Congressional Watchdog Warns Pentagon Acquisition Reforms Moving Too Slow",
@@ -906,14 +841,6 @@
    "desc": "The American public’s trust in the U.S. military and confidence in its ability to win wars overseas have dropped in the past year as the Trump administration’s war with Iran has dragged on, according to a survey released",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/261107-F-ES095-1003-900x600.jpg",
    "source": "afmag"
-  },
-  {
-   "title": "Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s",
-   "link": "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s",
-   "date": "2026-12-03T16:57:12Z",
-   "desc": "Turkey’s effort to return to the F-35 Joint Strike Fighter program appears to have gained renewed momentum following President Donald Trump’s statement that Ankara has agreed to give up its Russian-made S-400 air defense",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/TURKEY-F-35.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
@@ -1172,26 +1099,18 @@
    "source": "warontherocks"
   },
   {
-   "title": "Hindistan’ın BrahMos Füzesi İçin Rekor Anlaşma Kapıda",
-   "link": "https://www.savunmasanayist.com/hindistanin-brahmos-fuzesi-icin-rekor-anlasma-kapida/",
-   "date": "2026-12-02T07:34:21Z",
-   "desc": "Birleşik Arap Emirlikleri (BAE), Hindistan’dan en az 5 BrahMos süpersonik seyir füzesi sistemi tedarik etmek için yaklaşık 800 milyon dolar değerinde görüşmeler yürütüyor. Anlaşmanın gerçekleşmesi halinde, Rusya ve Hindi",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/07/bbrr.jpg",
-   "source": "savunmasanayist"
+   "title": "Recording: The Abuse of Social Media for Terrorist Financing",
+   "link": "https://www.rusi.org/research-event-recordings/recording-abuse-social-media-terrorist-financing",
+   "date": "2026-12-02T00:00:00Z",
+   "desc": "This webinar examines how terrorist actors exploit social media platforms to raise funds and the challenges of identifying financial activity linked to online extremist content.",
+   "img": null,
+   "source": "rusi"
   },
   {
    "title": "Europe’s Next Defence-Industrial Challenge: Lifecycle Contestability",
    "link": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/europes-next-defence-industrial-challenge-lifecycle-contestability",
    "date": "2026-12-02T00:00:00Z",
    "desc": "Europe is helping new defence firms enter the market, but procurement choices could stop armed forces integrating their innovations once systems are in service.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "AI is Becoming a Fraud Intermediary. Are Payment Rules Ready?",
-   "link": "https://www.rusi.org/explore-our-research/publications/commentary/ai-becoming-fraud-intermediary-are-payment-rules-ready",
-   "date": "2026-12-02T00:00:00Z",
-   "desc": "Fraudsters no longer need to fool us, only the AI we ask for help. Regulation is yet to catch up with this shift in risk.",
    "img": null,
    "source": "rusi"
   },
@@ -1204,10 +1123,10 @@
    "source": "rusi"
   },
   {
-   "title": "Recording: The Abuse of Social Media for Terrorist Financing",
-   "link": "https://www.rusi.org/research-event-recordings/recording-abuse-social-media-terrorist-financing",
+   "title": "AI is Becoming a Fraud Intermediary. Are Payment Rules Ready?",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/ai-becoming-fraud-intermediary-are-payment-rules-ready",
    "date": "2026-12-02T00:00:00Z",
-   "desc": "This webinar examines how terrorist actors exploit social media platforms to raise funds and the challenges of identifying financial activity linked to online extremist content.",
+   "desc": "Fraudsters no longer need to fool us, only the AI we ask for help. Regulation is yet to catch up with this shift in risk.",
    "img": null,
    "source": "rusi"
   },
@@ -1260,14 +1179,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Trump Açıkladı: Türkiye’ye F-35’leri Vereceğiz",
-   "link": "https://www.savunmasanayist.com/trump-acikladi-turkiyeye-f-35leri-verecegiz/",
-   "date": "2026-12-01T16:56:11Z",
-   "desc": "ABD Başkanı Donald Trump, Azerbaycan Cumhurbaşkanı İlham Aliyev ile Beyaz Saray’da gerçekleştirdiği görüşmede F-35’lerle ilgili yöneltilen soruya “Türkiye’ye F-35’leri vereceğiz” cevabını verdi. Türkiye’nin çok sayıda F-",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/F-35-Italya-3.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Rheinmetall completes first F-35A centre fuselage at German facility",
    "link": "https://www.airforce-technology.com/news/rheinmetall-germany-f35-fuselage/",
    "date": "2026-12-01T15:54:00Z",
@@ -1292,6 +1203,14 @@
    "source": "aviationist"
   },
   {
+   "title": "Recording: Exploring the Life of Admiral of the Fleet Sir Roger Keyes",
+   "link": "https://www.rusi.org/members-event-recordings/recording-exploring-life-admiral-fleet-sir-roger-keyes",
+   "date": "2026-12-01T00:00:00Z",
+   "desc": "A panel discussion with Dr Michael Keegan to launch his new book, 'In the Cannon’s Mouth: The Biography of Admiral of the Fleet Sir Roger Keyes'.",
+   "img": null,
+   "source": "rusi"
+  },
+  {
    "title": "Defence of Maritime Critical Infrastructure with Subsea Telemetry",
    "link": "https://www.rusi.org/explore-our-research/publications/rusi-defence-systems/defence-maritime-critical-infrastructure-subsea-telemetry",
    "date": "2026-12-01T00:00:00Z",
@@ -1312,14 +1231,6 @@
    "link": "https://www.rusi.org/explore-our-research/publications/commentary/taiwans-local-election-bad-news-beijing",
    "date": "2026-12-01T00:00:00Z",
    "desc": "Taiwan’s latest elections were for local government positions, but the results’ long-term implications make Beijing’s diplomatic approach look out of touch with reality.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "Recording: Exploring the Life of Admiral of the Fleet Sir Roger Keyes",
-   "link": "https://www.rusi.org/members-event-recordings/recording-exploring-life-admiral-fleet-sir-roger-keyes",
-   "date": "2026-12-01T00:00:00Z",
-   "desc": "A panel discussion with Dr Michael Keegan to launch his new book, 'In the Cannon’s Mouth: The Biography of Admiral of the Fleet Sir Roger Keyes'.",
    "img": null,
    "source": "rusi"
   },
@@ -1416,6 +1327,14 @@
    "link": "https://www.rusi.org/explore-our-research/publications/commentary/price-cost-cutting-what-next-uk-aid-and-development-assistance",
    "date": "2026-11-27T00:00:00Z",
    "desc": "Deep UK and Western aid cuts are fuelling insecurity across sub-Saharan Africa. Protecting British interests requires money paired with genuine strategic reform.",
+   "img": null,
+   "source": "rusi"
+  },
+  {
+   "title": "Episode 7: Who's Paying for British Politics?",
+   "link": "https://www.rusi.org/podcasts/suspicious-transaction-report/episode-7-whos-paying-british-politics",
+   "date": "2026-11-27T00:00:00Z",
+   "desc": "Philip Rycroft joins us to discuss foreign money, crypto donations and the hidden channels of political influence – and how Britain can better defend its democracy.",
    "img": null,
    "source": "rusi"
   },
