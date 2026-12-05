@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:21:22Z",
+ "generated": "2026-12-05T20:45:37Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,15 +188,15 @@
    "count": 10,
    "latest": "2026-12-04T23:58:22Z",
    "error": null,
-   "ms": 105
+   "ms": 86
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-05T01:27:28Z",
+   "latest": "2026-12-05T20:20:15Z",
    "error": null,
-   "ms": 76
+   "ms": 127
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 86
+   "ms": 272
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-04T23:23:33Z",
+   "latest": "2026-12-05T17:36:04Z",
    "error": null,
-   "ms": 187
+   "ms": 180
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 99
+   "ms": 149
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-05T07:20:10Z",
+   "latest": "2026-12-05T17:20:04Z",
    "error": null,
-   "ms": 67
+   "ms": 119
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-04T20:00:38Z",
    "error": null,
-   "ms": 100
+   "ms": 211
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 294
+   "ms": 174
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-05T11:00:14Z",
+   "latest": "2026-12-05T15:04:10Z",
    "error": null,
-   "ms": 910
+   "ms": 821
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-03T22:00:52Z",
    "error": null,
-   "ms": 95
+   "ms": 75
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-03T00:00:00Z",
    "error": null,
-   "ms": 263
+   "ms": 255
   },
   {
    "id": "eurosd",
@@ -276,22 +276,23 @@
    "count": 6,
    "latest": "2026-12-04T08:14:14Z",
    "error": null,
-   "ms": 155
+   "ms": 401
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-05T10:20:42Z",
+   "latest": "2026-12-05T14:41:47Z",
    "error": null,
-   "ms": 605
+   "ms": 395
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 168"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-05T13:46:17Z",
+   "error": null,
+   "ms": 1381
   }
  ],
  "trending": [
@@ -316,12 +317,100 @@
    "sources": 3
   },
   {
-   "term": "Trump",
+   "term": "F-16",
    "n": 4,
-   "sources": 3
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+   "link": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+   "date": "2026-12-05T20:20:15Z",
+   "desc": "The awardees include Reaper-maker General Atomics as well as several startups, who will now “advance their candidate designs toward prototyping.”",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/260909_DVIDS_reaper_taxiing_9746180-scaled-e1788962752983-1024x575.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones",
+   "link": "https://www.airandspaceforces.com/now-airmen-guardians-can-access-microsoft-365-on-personal-devices/",
+   "date": "2026-12-05T17:36:04Z",
+   "desc": "Airmen, Guardians, and Department of the Air Force civilians can now gain secure access to their work email and Teams notifications on their personal phones. The Modern Mobile Work solution, launched Nov. 17, enables per",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/49921-e1796321960225-900x600.png",
+   "source": "afmag"
+  },
+  {
+   "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+   "link": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+   "date": "2026-12-05T17:20:04Z",
+   "desc": "A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports . ",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/F-16CrashSoH.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+   "link": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+   "date": "2026-12-05T15:45:41Z",
+   "desc": "The downing of a U.S. Air Force F-16 Fighting Falcon near Iran on Dec. 4 is believed to be the result of friendly fire from another American fighter aircraft, people familiar with the initial U.S. review of the incident ",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/261013-F-AI717-1375-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "MI6 chief says Russian casualties now 1.6 million people",
+   "link": "https://ukdefencejournal.org.uk/mi6-chief-says-russian-casualties-now-1-6-million-people/",
+   "date": "2026-12-05T15:04:10Z",
+   "desc": "Britain has no desire or plan to inflict “strategic defeat” on Russia but will not be deterred from supporting Ukraine, MI6 chief Blaise Metreweli has said, putting Russian casualties at more than 1.6 million, according ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "BAYKAR K2’den İlk Kez Atılan MKE AZAK E6’dan Tam İsabet",
+   "link": "https://www.savunmasanayist.com/baykar-k2den-ilk-kez-atilan-mke-azak-e6dan-tam-isabet/",
+   "date": "2026-12-05T14:41:47Z",
+   "desc": "BAYKAR K2 Kamikaze İHA, MKE üretimi AZAK E6 Mühimmatı ile atış gerçekleştirdi. AZAK E6’nın ilk canlı atış testinde hedef başarıyla vuruldu. Saros Körfezi üzerinde yapılan atış testinin ardından Bayraktar K2 Kamikaze İHA ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/BAYKAR-K2-MKE-AZAK-E6-3.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Türkiye’den Güneydoğu Asya’da savunma sanayii hamlesi: 2 ülkede 3 yeni ofis açıldı",
+   "link": "https://defensehere.com/tr/turkiyeden-guneydogu-asyada-savunma-sanayii-hamlesi-2-ulkede-3-yeni-ofis-acildi/",
+   "date": "2026-12-05T13:46:17Z",
+   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin Güneydoğu Asya’daki savunma sanayii ortaklıklarını geliştirmek ve yeni işbirliği alanları oluşturmak amacıyla 30 Kasım-4 Aralık 2026 tarihlerin",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261205-43270509-43270498-TURK_SAVUNMA_SANAYISINDEN_GUNEYDOGU_ASYADA_STRATEJIK_ACILIM.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Türkiye ve Güney Kore’den İHA ve anti-dron teknolojilerinde işbirliği adımı",
+   "link": "https://defensehere.com/tr/turkiye-ve-guney-koreden-iha-ve-anti-dron-teknolojilerinde-isbirligi-adimi/",
+   "date": "2026-12-05T13:26:59Z",
+   "desc": "Türkiye’nin ve Avrupa’nın en büyük sanayi kümelenmesi SAHA İstanbul , Güney Kore ile savunma sanayisindeki işbirliğini geliştirmek amacıyla yeni bir adım attı. SAHA İstanbul ile Güney Kore Anti-Dron Sanayii Derneği (KADI",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/34dafde11e1c9e09fc6ba6e3da6f0c9b.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "Yerli mühimmatlar HGK-82 ve LGK-82 hedefleri tam isabetle vurdu",
+   "link": "https://defensehere.com/tr/yerli-muhimmatlar-hgk-82-ve-lgk-82-hedefleri-tam-isabetle-vurdu/",
+   "date": "2026-12-05T13:14:44Z",
+   "desc": "Milli Savunma Bakanlığı (MSB) , yerli ve millî savunma teknolojilerinin kullanıldığı atış görevine ilişkin görüntüleri paylaştı. Bakanlığın açıklamasına göre, Hava Kuvvetleri Komutanlığına bağlı 161’inci ve 162’nci Jet F",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "TARİHTE BUGÜN: ANKA-S ilk uçuşunu gerçekleştirdi",
+   "link": "https://defensehere.com/tr/tarihte-bugun-anka-s-ilk-ucusunu-ger-eklestirdi/",
+   "date": "2026-12-05T11:22:34Z",
+   "desc": "Türkiye’nin uydu kontrollü insansız hava aracı ANKA-S, 5 Aralık 2015’te ilk test uçuşunu başarıyla gerçekleştirdi. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen ANKA-S, Türkiye’nin insansız hava aracı te",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Tarihte bugün: GÖKTÜRK-1 uzaya fırlatıldı",
+   "link": "https://defensehere.com/tr/tarihte-bugun-gokturk-1-uzaya-firlatildi/",
+   "date": "2026-12-05T11:21:53Z",
+   "desc": "Takvimler 5 Aralık 2016’yı gösterdiğinde Türkiye’nin yüksek çözünürlüklü yer gözlem uydusu GÖKTÜRK-1, uzaydaki yerini aldı. Türk Silahlı Kuvvetlerinin hedef istihbaratına yönelik uydu görüntüsü ihtiyacını karşılamak amac",
+   "img": null,
+   "source": "defensehere"
+  },
   {
    "title": "Private cash to be tested for renewables on defence estate",
    "link": "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
@@ -347,12 +436,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz",
-   "link": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-   "date": "2026-12-05T07:20:10Z",
-   "desc": "A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports . ",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/F-16CrashSoH.jpg?quality=85",
-   "source": "twz"
+   "title": "STM, EXPONAVAL 2026’da denizcilik çözümleri ve mühendislik kabiliyetlerini sergiledi",
+   "link": "https://defensehere.com/tr/stm-exponaval-2026da-denizcilik-cozumleri-ve-muhendislik-kabiliyetlerini-sergiledi/",
+   "date": "2026-12-05T08:19:17Z",
+   "desc": "STM, Şili’nin başkenti Santiago’da düzenlenen EXPONAVAL 2026 Fuarı’nı tamamladı. Şirketin sosyal medya hesabından yapılan paylaşımda, fuar boyunca STM’nin ileri teknoloji denizcilik çözümleri ve mühendislik kabiliyetleri",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Trump uses Reagan forum speech to defend foreign policy record",
@@ -366,17 +455,9 @@
    "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
    "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
    "date": "2026-12-04T23:58:22Z",
-   "desc": "This is a developing story. A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday, a U.S. military official confirmed to Military Times . The pilot was subsequently rescued by a U.S. drone boat. The aircr",
+   "desc": "A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday, a U.S. military official confirmed to Military Times . The pilot was subsequently rescued by a U.S. drone boat. The aircraft was taking part in a mis",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120442.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
-   "link": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
-   "date": "2026-12-04T23:23:33Z",
-   "desc": "A U.S. Air Force F-16 Fighting Falcon went down near the Strait of Hormuz on Dec. 4, people familiar with the matter told Air & Space Forces Magazine. The pilot of the single-seat jet was rescued by an American drone boa",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/261013-F-AI717-1375-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
@@ -467,12 +548,28 @@
    "source": "ukdj"
   },
   {
+   "title": "Norveç, Rus denizaltılarına karşı İngiliz yapımı AW101 helikopterlerini kullanacak",
+   "link": "https://defensehere.com/tr/norvec-rus-denizaltilarina-karsi-ingiliz-yapimi-aw101-helikopterlerini-kullanacak/",
+   "date": "2026-12-04T19:40:10Z",
+   "desc": "Norveç, Rusya’nın Kuzey Atlantik ve Arktik bölgesindeki askeri faaliyetlerine karşı denizaltı savunma kapasitesini güçlendirmeye hazırlanıyor. Bu kapsamda İngiltere yapımı AW101-600 helikopterlerinin kullanılması kararla",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/norwayselectsaw101_1.jpg",
+   "source": "defensehere"
+  },
+  {
    "title": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
    "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
    "date": "2026-12-04T19:34:09Z",
    "desc": "Kilby has served as the vice chief of naval operations since January 2024.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/05/9019206-1024x683.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Almanya’dan İsrail’e 903 milyon avroluk silah ihracatı onayı",
+   "link": "https://defensehere.com/tr/almanyadan-israile-903-milyon-avroluk-silah-ihracati-onayi/",
+   "date": "2026-12-04T19:26:15Z",
+   "desc": "Alman hükümeti, Gazze’deki saldırıları nedeniyle uluslararası kamuoyunun tepkisini çeken İsrail’e yönelik silah ihracatını artırdı. Berliner Zeitung gazetesinin Almanya Ekonomi ve Enerji Bakanlığının Sol Partinin (Die Li",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/arrow.webp",
+   "source": "defensehere"
   },
   {
    "title": "US Army to prioritize plug-and-play features in spending on new weapons",
@@ -579,6 +676,14 @@
    "source": "breakingdefense"
   },
   {
+   "title": "ASELSAN, Vietnam Savunma Fuarı’nda geniş teknoloji portföyünü sergileyecek",
+   "link": "https://defensehere.com/tr/aselsan-vietnam-savunma-fuarinda-genis-teknoloji-portfoyunu-sergileyecek/",
+   "date": "2026-12-04T16:22:49Z",
+   "desc": "ASELSAN, 10-13 Aralık 2026 tarihlerinde Vietnam’ın başkenti Hanoi’de düzenlenecek Vietnam Uluslararası Savunma Fuarı’na katılacak. Şirket, hava savunmadan deniz sistemlerine, elektronik harpten elektro-optik teknolojiler",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Türkiye assumes Nato air defence mission in Romania",
    "link": "https://www.airforce-technology.com/news/turkey-nato-air-defence-romania/",
    "date": "2026-12-04T16:20:04Z",
@@ -587,12 +692,12 @@
    "source": "airforcetech"
   },
   {
-   "title": "Britain exploring drone warship cooperation with Norway",
-   "link": "https://ukdefencejournal.org.uk/britain-exploring-drone-warship-cooperation-with-norway/",
-   "date": "2026-12-04T16:15:51Z",
-   "desc": "The Ministry of Defence is exploring further cooperation with Norway on future autonomous maritime capabilities, after being asked whether Britain would partner with Norway on the Royal Navy’s planned Type 9X autonomous ",
+   "title": "“Burası sadece HAVELSAN’ın değil, Endonezyalı kardeşlerimizin de yuvası”",
+   "link": "https://defensehere.com/tr/burasi-sadece-havelsan-in-degil-endonezyali-kardeslerimizin-de-yuvasi/",
+   "date": "2026-12-04T15:09:34Z",
+   "desc": "HAVELSAN’ın Endonezya Ofisi, düzenlenen törenle faaliyete geçti. HAVELSAN’ın sosyal medya hesabından yapılan paylaşımda, ofisin açılış törenine Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin",
    "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
   },
   {
    "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
@@ -819,14 +924,6 @@
    "source": "twz"
   },
   {
-   "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
-   "link": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
-   "date": "2026-12-03T17:55:39Z",
-   "desc": "Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU44-pb-1-1024x576.png",
-   "source": "breakingdefense"
-  },
-  {
    "title": "First RCAF cohort completes specialist JORN radar training",
    "link": "https://www.airforce-technology.com/news/canada-australia-jorn-radar/",
    "date": "2026-12-03T17:45:52Z",
@@ -1019,14 +1116,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Air Force Puts More Funding Toward AI Software to Analyze Drone Incursions at Bases",
-   "link": "https://www.airandspaceforces.com/usaf-funds-software-to-analyze-drone-flights-over-amc-bases/",
-   "date": "2026-12-02T17:05:44Z",
-   "desc": "As U.S. military bases around the globe confront a rash of drone incursions, the Air Force is putting new funding into artificial intelligence software developed under one of its major commands to more quickly and deeply",
-   "img": "https://www.airandspaceforces.com/app/uploads/2025/04/6769916-900x600.jpg",
-   "source": "afmag"
-  },
-  {
    "title": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
    "link": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
    "date": "2026-12-02T17:00:00Z",
@@ -1057,14 +1146,6 @@
    "desc": "Israel Aerospace Industries ( IAI ) has unveiled Radar Guard, a new protection system designed to defend military radar installations. … mehr... The post IAI Unveils Protection System for Radar Installations appeared fir",
    "img": "https://euro-sd.com/wp-content/uploads/2026/12/IAI-RADAR-GURAD-300x214.webp",
    "source": "eurosd"
-  },
-  {
-   "title": "Selçuk Bayraktar KIZILELMA’nın Yıllık Üretim Hedefini Açıkladı",
-   "link": "https://www.savunmasanayist.com/selcuk-bayraktar-kizilelmanin-yillik-uretim-hedefini-acikladi/",
-   "date": "2026-12-02T10:01:09Z",
-   "desc": "Baykar Yönetim Kurulu Başkanı Selçuk Bayraktar, TUSAŞ Akademi tarafından düzenlenen Mühendislik Konferansı’nda yaptığı konuşmada Bayraktar KIZILELMA insansız savaş uçağı için yıllık 100 adet üretim hedeflediklerini açıkl",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/10/KAAN-ilk-taksi-testi.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Safran breaks ground on new site in Ludwigsburg",
