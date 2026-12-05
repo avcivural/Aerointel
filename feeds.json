@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:44:30Z",
+ "generated": "2026-12-05T03:13:28Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,33 +186,33 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-04T19:10:10Z",
+   "latest": "2026-12-04T23:58:22Z",
    "error": null,
-   "ms": 324
+   "ms": 143
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T20:37:00Z",
+   "latest": "2026-12-05T01:27:28Z",
    "error": null,
-   "ms": 169
+   "ms": 107
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T18:35:00Z",
+   "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 510
+   "ms": 140
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-04T03:17:11Z",
+   "latest": "2026-12-04T23:23:33Z",
    "error": null,
-   "ms": 311
+   "ms": 199
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 112
+   "ms": 123
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T20:29:12Z",
+   "latest": "2026-12-04T22:40:00Z",
    "error": null,
-   "ms": 163
+   "ms": 181
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-04T20:00:38Z",
    "error": null,
-   "ms": 455
+   "ms": 110
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 389
+   "ms": 308
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-04T21:00:52Z",
+   "latest": "2026-12-04T22:00:41Z",
    "error": null,
-   "ms": 946
+   "ms": 465
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-03T22:00:52Z",
    "error": null,
-   "ms": 206
+   "ms": 121
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-04T00:00:00Z",
    "error": null,
-   "ms": 78
+   "ms": 318
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-04T08:14:14Z",
    "error": null,
-   "ms": 255
+   "ms": 199
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-04T09:49:49Z",
    "error": null,
-   "ms": 851
+   "ms": 358
   },
   {
    "id": "defensehere",
@@ -292,27 +292,22 @@
    "count": 10,
    "latest": "2026-12-04T16:22:49Z",
    "error": null,
-   "ms": 2021
+   "ms": 1325
   }
  ],
  "trending": [
   {
    "term": "China",
-   "n": 10,
-   "sources": 5
-  },
-  {
-   "term": "NATO",
-   "n": 6,
+   "n": 8,
    "sources": 5
   },
   {
    "term": "Trump",
    "n": 5,
-   "sources": 5
+   "sources": 4
   },
   {
-   "term": "F-35",
+   "term": "NATO",
    "n": 5,
    "sources": 4
   },
@@ -320,9 +315,78 @@
    "term": "USAF",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Ukraine",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Trump uses Reagan forum speech to defend foreign policy record",
+   "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+   "date": "2026-12-05T01:27:28Z",
+   "desc": "“We can finish them off anytime we want, but we’re waiting for them. We’re trying to be nice,” Trump said about Iran.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/trumpr-eagan-1-e1796431018911-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+   "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+   "date": "2026-12-04T23:58:22Z",
+   "desc": "This is a developing story. A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday, a U.S. military official confirmed to Military Times . The pilot was subsequently rescued by a U.S. drone boat. The aircr",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120442.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "US Air Force F-16 Downed Near Iran, Pilot Rescued by Drone Boat",
+   "link": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+   "date": "2026-12-04T23:23:33Z",
+   "desc": "A U.S. Air Force F-16 Fighting Falcon went down near the Strait of Hormuz on Dec. 4, people familiar with the matter told Air & Space Forces Magazine. The pilot of the single-seat jet was rescued by an American drone boa",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/261013-F-AI717-1375-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
+   "link": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+   "date": "2026-12-04T23:07:48Z",
+   "desc": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones already in use to streamline and improve aircraft inspections On Dec. 3, technol",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/Digit-800x600.avif",
+   "source": "afmag"
+  },
+  {
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+   "date": "2026-12-04T22:40:00Z",
+   "desc": "Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stu",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
+   "link": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+   "date": "2026-12-04T22:36:52Z",
+   "desc": "The Defense Innovation unit picked three companies to build prototypes to connect the Space Force’s ground architecture, an effort to buttress the service’s disparate and vulnerable patchwork of terrestrial nodes that ar",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/04/7512629/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+   "link": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+   "date": "2026-12-04T22:07:30Z",
+   "desc": "The space-based weapon system that China tested earlier this year was an anti-missile interceptor, according to a new report. The Chinese satellite Shiyan-33 is said to have been the launch platform, based in part on an ",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/china-Shiyan-33-space-launched-interceptor-test.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "RAF firefighting trials not dependent on Airbus kit loan",
+   "link": "https://ukdefencejournal.org.uk/raf-firefighting-trials-not-dependent-on-airbus-kit-loan/",
+   "date": "2026-12-04T22:00:41Z",
+   "desc": "Trials of a containerised aerial firefighting capability for the RAF’s A400M Atlas fleet starting in December do not depend on the loan of an Airbus firefighting kit or training in Seville, according to a written answer.",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Britain developing orbital and anti-satellite defences",
    "link": "https://ukdefencejournal.org.uk/britain-developing-orbital-and-anti-satellite-defences/",
@@ -512,14 +576,6 @@
    "link": "https://ukdefencejournal.org.uk/uk-writes-off-iranian-debt-dating-back-nearly-fifty-years/",
    "date": "2026-12-04T16:00:11Z",
    "desc": "The Ministry of Defence has written off a historic debt owed by the Iranian government from transactions in the 1970s, made up of 963 invoices and five credit notes associated with the sale of assets, according to an ans",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Five nations sign joint deal for over four hundred CV90s",
-   "link": "https://ukdefencejournal.org.uk/five-nations-sign-joint-deal-for-over-four-hundred-cv90s/",
-   "date": "2026-12-04T15:45:28Z",
-   "desc": "BAE Systems has been awarded contracts worth $6 billion (€5.5 billion) to deliver more than 400 CV90 infantry fighting vehicles to Finland, Lithuania, the Netherlands, Norway and Sweden in a single joint procurement, acc",
    "img": null,
    "source": "ukdj"
   },
@@ -788,14 +844,6 @@
    "source": "twz"
   },
   {
-   "title": "US Army looks to transform commercial bulldozers for combat",
-   "link": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-   "date": "2026-12-03T20:40:48Z",
-   "desc": "The U.S. Army is working on plans to transform medium-sized commercial bulldozers into combat engineer vehicles. The dozers will be fitted with modular armor to withstand blasts from mines. They will also be capable of b",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9748165.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "Norway Officially Selects AW101 Merlin Anti-Submarine Warfare Helicopters",
    "link": "https://theaviationist.com/2026/12/03/norway-asw-merlin/",
    "date": "2026-12-03T19:45:22Z",
@@ -868,14 +916,6 @@
    "source": "twz"
   },
   {
-   "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
-   "link": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
-   "date": "2026-12-03T15:55:01Z",
-   "desc": "“We’re using some very advanced tools now to speed our targeting,” said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/IMG_20261203_085745377_HDR-scaled-e1796293797505-1024x575.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
    "link": "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/",
    "date": "2026-12-03T15:11:23Z",
@@ -914,14 +954,6 @@
    "desc": "AeroVironment subsidiary BlueHalo secured a USAF contract to support research under the Leveraged Orbital Battlespace Optimization programme.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "China’s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow",
-   "link": "https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow",
-   "date": "2026-12-03T13:26:41Z",
-   "desc": "A Chinese CH-7 drone , or a mockup thereof, will be on display at the biennial Zhuhai Airshow. This comes nearly a year after the announcement of the maiden flight of this stealthy flying-wing uncrewed aircraft. It is sa",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/ch-7-flying-wing-drone-zhuhai-airshow.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "Kaza mı, Husi Saldırısı mı? Suriye Ordusundan Üst Düzey Kayıp",
@@ -1026,14 +1058,6 @@
    "desc": "The MH-60R/CG combines the MH-60R Seahawk airframe with technologies from other H-60 variants and even the MV-75, bringing enhanced long-range rescue capabilities to the Coast Guard. Sikorsky has been awarded a $1.8 bill",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/MH-60R-CG_Cvr.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
-   "link": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
-   "date": "2026-12-02T21:17:33Z",
-   "desc": "China’s Feihong FH-97A combat drone has made a significant new appearance at Airshow China 2026 in Zhuhai. Unlike the aircraft’s previous public appearances, which featured display models , the latest presentation shows ",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/FH-97A.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "5th Gen Fighters Join Red Air for the First Time at the Tactical Leadership Programme",
@@ -1156,14 +1180,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Trump: Turkey Will Get Rid of S-400s, Be Allowed to Buy F-35",
-   "link": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
-   "date": "2026-12-02T00:23:23Z",
-   "desc": "President Donald Trump said the U.S. will allow Turkey to buy F-35 fighter jets after the Turkish government agreed to get rid of its Russian-made S-400 air defense systems. The Dec. 1 announcement comes more than seven ",
-   "img": "https://www.airandspaceforces.com/app/uploads/2020/07/06082019-F-35-Turkey.jpg",
-   "source": "afmag"
-  },
-  {
    "title": "Europe’s Next Defence-Industrial Challenge: Lifecycle Contestability",
    "link": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/europes-next-defence-industrial-challenge-lifecycle-contestability",
    "date": "2026-12-02T00:00:00Z",
@@ -1210,14 +1226,6 @@
    "desc": "The Defense Department is purportedly working on a plan to reduce its general and flag officer ranks by 20 percent , but the defense secretary’s office and the individual services themselves refuse to explain how they’re",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/01/9980632/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "New Flight Simulator Tool Offers Upgraded Radio Calls for Military Training",
-   "link": "https://www.airandspaceforces.com/new-flight-simulator-tool-offers-upgraded-radio-calls-for-military-training/",
-   "date": "2026-12-01T21:23:18Z",
-   "desc": "ORLANDO, Fla. —As Air Force flight simulators become more and more advanced with immersive displays, realistic cockpits, and virtual threats, a new tool could make even the artificial radio calls that aviators hear in th",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/screen-view-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "Ukraine is finding workarounds for Starlink. Its NATO allies want their own",
@@ -1425,14 +1433,6 @@
    "date": "2026-11-25T15:00:00Z",
    "desc": "Even as they fervently push for the frictionless building of a new frigate, Congress can’t seem to fully stomach the idea of making Navy warships overseas. But despite their doubts, lawmakers want the Navy to develop “a ",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/11/24/DBB_lander/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "Program looks to build shipbuilding, defense manufacturing capability in Hawaii",
-   "link": "https://www.defenseone.com/business/2026/11/program-looks-build-shipbuilding-defense-manufacturing-capability-hawaii/417440/",
-   "date": "2026-11-24T22:58:06Z",
-   "desc": "HONOLULU— A Pentagon-funded workforce-development program at Honolulu Community College is aiming to forge the next generation of Hawaii manufacturing industry leaders—and grow the defense industrial base in the Pacific.",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/11/24/202610_AMTS_046/large.jpg",
    "source": "defenseone"
   },
   {
