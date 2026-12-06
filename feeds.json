@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:45:37Z",
+ "generated": "2026-12-06T01:58:11Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,15 +188,15 @@
    "count": 10,
    "latest": "2026-12-04T23:58:22Z",
    "error": null,
-   "ms": 86
+   "ms": 393
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-05T20:20:15Z",
+   "latest": "2026-12-05T22:25:34Z",
    "error": null,
-   "ms": 127
+   "ms": 129
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 272
+   "ms": 219
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-05T17:36:04Z",
    "error": null,
-   "ms": 180
+   "ms": 240
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 149
+   "ms": 171
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-05T17:20:04Z",
+   "latest": "2026-12-05T23:11:25Z",
    "error": null,
-   "ms": 119
+   "ms": 348
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-04T20:00:38Z",
    "error": null,
-   "ms": 211
+   "ms": 350
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 174
+   "ms": 236
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-05T15:04:10Z",
    "error": null,
-   "ms": 821
+   "ms": 981
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-03T22:00:52Z",
    "error": null,
-   "ms": 75
+   "ms": 158
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-03T00:00:00Z",
    "error": null,
-   "ms": 255
+   "ms": 232
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-04T08:14:14Z",
    "error": null,
-   "ms": 401
+   "ms": 418
   },
   {
    "id": "savunmasanayist",
@@ -284,21 +284,21 @@
    "count": 10,
    "latest": "2026-12-05T14:41:47Z",
    "error": null,
-   "ms": 395
+   "ms": 724
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-05T13:46:17Z",
+   "latest": "2026-12-05T17:08:17Z",
    "error": null,
-   "ms": 1381
+   "ms": 1493
   }
  ],
  "trending": [
   {
    "term": "China",
-   "n": 8,
+   "n": 9,
    "sources": 5
   },
   {
@@ -307,22 +307,62 @@
    "sources": 4
   },
   {
-   "term": "USAF",
-   "n": 4,
-   "sources": 4
-  },
-  {
    "term": "Ukraine",
    "n": 4,
    "sources": 3
   },
   {
-   "term": "F-16",
+   "term": "Trump",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Missile",
+   "n": 4,
+   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship",
+   "link": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+   "date": "2026-12-05T23:11:25Z",
+   "desc": "We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week . We can now say definitively that this is a stealthy uncrew",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+   "link": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+   "date": "2026-12-05T22:25:34Z",
+   "desc": "“Production lines will not expand. Submarine hulls will not hit the water, and missiles, whether they’re defensive or offensive, will not reach our warfighters or allies if this budget is not passed,” Hegseth told an aud",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/hegseth-reagan-e1796509326807-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+   "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+   "date": "2026-12-05T21:18:11Z",
+   "desc": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/Caudle-scaled-e1770755870823-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
+   "link": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+   "date": "2026-12-05T20:53:01Z",
+   "desc": "The commander of U.S. forces in the Pacific on Saturday said he was “surprised by the brazenness of China’s employment of a weapon from space, the first time ever.” His comments came a day after it was reported that the ",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Satellite-test-by-china-interceptor.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
+   "link": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
+   "date": "2026-12-05T20:41:44Z",
+   "desc": "“We have the ability to get something done on a bipartisan basis, and if that breaks down, we still have options to close it out before the end of the year,” Russ Vought said.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/vought-crowd-scaled-e1796502455671-1024x577.jpg",
+   "source": "breakingdefense"
+  },
   {
    "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
    "link": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
@@ -348,6 +388,30 @@
    "source": "twz"
   },
   {
+   "title": "Trump’tan F-35 açıklaması, Tel Aviv’de “Hava üstünlüğü” alarmı",
+   "link": "https://defensehere.com/tr/trumptan-f-35-aciklamasi-s-400-sarti-ve-tel-avivde-hava-ustunlugu-alarmi/",
+   "date": "2026-12-05T17:08:17Z",
+   "desc": "ABD Başkanı Donald Trump, Türkiye’nin Rus yapımı S-400 hava savunma sistemlerinden vazgeçmeyi kabul ettiğini belirterek Ankara’ya F-35 savaş uçağı tedarik edeceklerini duyurdu . Gelişme, İsrail basınında “bölgesel askeri",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "STM’nin 2026 yurt dışı fuar takvimindeki son durağı Vietnam",
+   "link": "https://defensehere.com/tr/stmnin-yurt-disi-fuar-takvimindeki-son-duragi-vietnam/",
+   "date": "2026-12-05T16:30:16Z",
+   "desc": "STM, 10-13 Aralık 2026 tarihlerinde Vietnam’ın başkenti Hanoi’de düzenlenecek Vietnam Uluslararası Savunma Fuarı’na katılacak. Şirket, fuarda deniz platformları, insansız hava sistemleri ve otonom sualtı araçlarından olu",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Türkiye’den Avrupa havacılığında üçlü başarı: İstanbul zirvede, Antalya ve Sabiha Gökçen ilk 10’da",
+   "link": "https://defensehere.com/tr/turkiyeden-avrupa-havaciliginda-uclu-basari-istanbul-zirvede-antalya-ve-sabiha-gokcen-ilk-10da/",
+   "date": "2026-12-05T15:46:47Z",
+   "desc": "Türk havacılığı, Avrupa’nın en yoğun havalimanları sıralamasında önemli bir başarıya imza attı. Türkiye’den İstanbul, Antalya ve Sabiha Gökçen havalimanları Avrupa’nın en yoğun 10 havalimanı arasında yer aldı. Ulaştırma ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HYxX7XIXQAAZiHt.jpeg",
+   "source": "defensehere"
+  },
+  {
    "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
    "link": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
    "date": "2026-12-05T15:45:41Z",
@@ -370,6 +434,30 @@
    "desc": "BAYKAR K2 Kamikaze İHA, MKE üretimi AZAK E6 Mühimmatı ile atış gerçekleştirdi. AZAK E6’nın ilk canlı atış testinde hedef başarıyla vuruldu. Saros Körfezi üzerinde yapılan atış testinin ardından Bayraktar K2 Kamikaze İHA ",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/BAYKAR-K2-MKE-AZAK-E6-3.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "Norveç, Rus denizaltılarına karşı İngiliz yapımı AW101 helikopterlerini kullanacak",
+   "link": "https://defensehere.com/tr/norvec-rus-denizaltilarina-karsi-ingiliz-yapimi-aw101-helikopterlerini-kullanacak/",
+   "date": "2026-12-05T14:39:30Z",
+   "desc": "Norveç, Rusya’nın Kuzey Atlantik ve Arktik bölgesindeki askeri faaliyetlerine karşı denizaltı savunma kapasitesini güçlendirmeye hazırlanıyor. Bu kapsamda İngiltere yapımı AW101-600 helikopterlerinin kullanılması kararla",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/norwayselectsaw101_1.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "BAYKAR K2 kamikaze İHA’dan AZAK E6 mühimmatıyla ilk canlı atışta tam isabet",
+   "link": "https://defensehere.com/tr/baykar-k2-kamikaze-ihadan-azak-e6-muhimmatiyla-ilk-canli-atista-tam-isabet/",
+   "date": "2026-12-05T14:11:26Z",
+   "desc": "Türkiye’nin insansız hava aracı teknolojilerindeki çalışmalarına yeni bir başarı eklendi. Baykar tarafından geliştirilen K2 Kamikaze İHA, AZAK E6 mühimmatıyla gerçekleştirdiği ilk canlı atış testinde yeniden kullanım kon",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/05935f36-k2-kamikaze-ihadan-bir-ilk-muhimmatiyla-hedefi.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "ARCA, Global 100 Ödülleri’nde savunma sanayii sektöründe ödül kazandı",
+   "link": "https://defensehere.com/tr/arca-global-100-odullerinde-savunma-sanayii-sektorunde-odul-kazandi/",
+   "date": "2026-12-05T13:56:05Z",
+   "desc": "Savunma sanayii şirketi ARCA , dijital dönüşüm alanındaki çalışmalarıyla önemli bir başarı elde etti. Platin Dergisi’nin Ipsos işbirliğiyle bu yıl 9’uncusunu düzenlediği Global 100 Ödülleri’nde ARCA, “Dijital Etki” temas",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HYxIGfFWMAAMKvY.jpeg",
+   "source": "defensehere"
   },
   {
    "title": "Türkiye’den Güneydoğu Asya’da savunma sanayii hamlesi: 2 ülkede 3 yeni ofis açıldı",
@@ -404,14 +492,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Tarihte bugün: GÖKTÜRK-1 uzaya fırlatıldı",
-   "link": "https://defensehere.com/tr/tarihte-bugun-gokturk-1-uzaya-firlatildi/",
-   "date": "2026-12-05T11:21:53Z",
-   "desc": "Takvimler 5 Aralık 2016’yı gösterdiğinde Türkiye’nin yüksek çözünürlüklü yer gözlem uydusu GÖKTÜRK-1, uzaydaki yerini aldı. Türk Silahlı Kuvvetlerinin hedef istihbaratına yönelik uydu görüntüsü ihtiyacını karşılamak amac",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Private cash to be tested for renewables on defence estate",
    "link": "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
    "date": "2026-12-05T11:00:14Z",
@@ -434,14 +514,6 @@
    "desc": "ABD’ye ait bir F-16 savaş uçağı, Hürmüz Boğazı yakınlarında düştü. Uçağın pilotu, ABD’ye ait insansız su üstü aracıyla kurtarıldı. ABD Başkanı Donald Trump pilotun sağlık durumunun iyi olduğunu açıklarken, uçağın düşme n",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/06/KF-16-savas-ucagi.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "STM, EXPONAVAL 2026’da denizcilik çözümleri ve mühendislik kabiliyetlerini sergiledi",
-   "link": "https://defensehere.com/tr/stm-exponaval-2026da-denizcilik-cozumleri-ve-muhendislik-kabiliyetlerini-sergiledi/",
-   "date": "2026-12-05T08:19:17Z",
-   "desc": "STM, Şili’nin başkenti Santiago’da düzenlenen EXPONAVAL 2026 Fuarı’nı tamamladı. Şirketin sosyal medya hesabından yapılan paylaşımda, fuar boyunca STM’nin ileri teknoloji denizcilik çözümleri ve mühendislik kabiliyetleri",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Trump uses Reagan forum speech to defend foreign policy record",
@@ -548,28 +620,12 @@
    "source": "ukdj"
   },
   {
-   "title": "Norveç, Rus denizaltılarına karşı İngiliz yapımı AW101 helikopterlerini kullanacak",
-   "link": "https://defensehere.com/tr/norvec-rus-denizaltilarina-karsi-ingiliz-yapimi-aw101-helikopterlerini-kullanacak/",
-   "date": "2026-12-04T19:40:10Z",
-   "desc": "Norveç, Rusya’nın Kuzey Atlantik ve Arktik bölgesindeki askeri faaliyetlerine karşı denizaltı savunma kapasitesini güçlendirmeye hazırlanıyor. Bu kapsamda İngiltere yapımı AW101-600 helikopterlerinin kullanılması kararla",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/norwayselectsaw101_1.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
    "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
    "date": "2026-12-04T19:34:09Z",
    "desc": "Kilby has served as the vice chief of naval operations since January 2024.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/05/9019206-1024x683.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Almanya’dan İsrail’e 903 milyon avroluk silah ihracatı onayı",
-   "link": "https://defensehere.com/tr/almanyadan-israile-903-milyon-avroluk-silah-ihracati-onayi/",
-   "date": "2026-12-04T19:26:15Z",
-   "desc": "Alman hükümeti, Gazze’deki saldırıları nedeniyle uluslararası kamuoyunun tepkisini çeken İsrail’e yönelik silah ihracatını artırdı. Berliner Zeitung gazetesinin Almanya Ekonomi ve Enerji Bakanlığının Sol Partinin (Die Li",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/arrow.webp",
-   "source": "defensehere"
   },
   {
    "title": "US Army to prioritize plug-and-play features in spending on new weapons",
@@ -676,28 +732,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "ASELSAN, Vietnam Savunma Fuarı’nda geniş teknoloji portföyünü sergileyecek",
-   "link": "https://defensehere.com/tr/aselsan-vietnam-savunma-fuarinda-genis-teknoloji-portfoyunu-sergileyecek/",
-   "date": "2026-12-04T16:22:49Z",
-   "desc": "ASELSAN, 10-13 Aralık 2026 tarihlerinde Vietnam’ın başkenti Hanoi’de düzenlenecek Vietnam Uluslararası Savunma Fuarı’na katılacak. Şirket, hava savunmadan deniz sistemlerine, elektronik harpten elektro-optik teknolojiler",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Türkiye assumes Nato air defence mission in Romania",
    "link": "https://www.airforce-technology.com/news/turkey-nato-air-defence-romania/",
    "date": "2026-12-04T16:20:04Z",
    "desc": "The Turkish Air Force has taken over Nato’s air defence mission in Romania from Spain, assuming responsibility for the Alliance’s eastern-flank posture with five F-16 fighter aircraft.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "“Burası sadece HAVELSAN’ın değil, Endonezyalı kardeşlerimizin de yuvası”",
-   "link": "https://defensehere.com/tr/burasi-sadece-havelsan-in-degil-endonezyali-kardeslerimizin-de-yuvasi/",
-   "date": "2026-12-04T15:09:34Z",
-   "desc": "HAVELSAN’ın Endonezya Ofisi, düzenlenen törenle faaliyete geçti. HAVELSAN’ın sosyal medya hesabından yapılan paylaşımda, ofisin açılış törenine Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
@@ -722,14 +762,6 @@
    "desc": "China promised to debut new systems at the biennial exhibition, from tanks to drones and helicopters.",
    "img": "https://cdn.jwplayer.com/videos/rEo1nCwO-5ZsksG4j.mp4",
    "source": "defensenews"
-  },
-  {
-   "title": "Going CAMPing: Air Force shares timeline for ‘low cost’ containerized missile program",
-   "link": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
-   "date": "2026-12-04T14:11:42Z",
-   "desc": "A service spokesperson also confirmed Anduril, Castelion and SNC have been awarded multi-million-dollar contracts.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261203_DVIDS_containerized_missile_launch_8087778-e1796320941577-1024x575.jpg",
-   "source": "breakingdefense"
   },
   {
    "title": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
@@ -860,14 +892,6 @@
    "source": "afmag"
   },
   {
-   "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
-   "link": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
-   "date": "2026-12-03T21:21:25Z",
-   "desc": "“Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make sure it actually meets",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10109091-scaled-e1796329434855-1024x577.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "US general discusses peacekeeping force in southern Gaza",
    "link": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
    "date": "2026-12-03T21:05:45Z",
@@ -897,30 +921,6 @@
    "date": "2026-12-03T19:24:04Z",
    "desc": "In a somewhat surprising development, China’s state-owned Aviation Industry Corporation of China (AVIC) is exploring a new lightweight fifth-generation-like fighter concept. A model spotted at its chalet ahead of Airshow",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/LDMF-MODELS.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for more ranges",
-   "link": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
-   "date": "2026-12-03T19:21:43Z",
-   "desc": "An official from ATEC said 150 companies have indicated they’d like to participate in the program, and thus far, the Army has completed around two dozen test actions and is gearing up to hold 93 more.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/08/gmars-08-03-release-hr-e1754399507509-1024x576.jpg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise",
-   "link": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
-   "date": "2026-12-03T18:59:19Z",
-   "desc": "U.S. Air Force YFQ-42 Vengeance and YFQ-44 Fury Collaborative Combat Aircraft (CCA) drones are off for their first appearance at a large-force employment (LFE) exercise. Sending the CCAs to the latest iteration of Exerci",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/cca-drones-off-to-exercise-emerald-flag.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall",
-   "link": "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall",
-   "date": "2026-12-03T17:56:20Z",
-   "desc": "During his time as Air Force Secretary from July 2021 to January 2025, Frank Kendall frequently proclaimed that “China, China, China” was the main threat faced by the United States. To meet the “ pacing challenge ” prese",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/J-XDS-china-copy.jpg?quality=85",
    "source": "twz"
   },
   {
