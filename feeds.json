@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:55:04Z",
+ "generated": "2026-12-06T18:24:05Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-06T04:39:32Z",
    "error": null,
-   "ms": 187
+   "ms": 190
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-06T05:27:50Z",
    "error": null,
-   "ms": 96
+   "ms": 91
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 587
+   "ms": 291
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-05T17:36:04Z",
    "error": null,
-   "ms": 162
+   "ms": 281
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 76
+   "ms": 146
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-05T23:11:25Z",
+   "latest": "2026-12-06T17:38:20Z",
    "error": null,
-   "ms": 133
+   "ms": 438
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-04T20:00:38Z",
    "error": null,
-   "ms": 358
+   "ms": 333
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 204
+   "ms": 241
   },
   {
    "id": "ukdj",
@@ -252,15 +252,15 @@
    "count": 10,
    "latest": "2026-12-05T15:04:10Z",
    "error": null,
-   "ms": 570
+   "ms": 845
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-03T22:00:52Z",
+   "latest": "2026-12-06T13:33:41Z",
    "error": null,
-   "ms": 99
+   "ms": 79
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-03T00:00:00Z",
    "error": null,
-   "ms": 42
+   "ms": 167
   },
   {
    "id": "eurosd",
@@ -276,40 +276,40 @@
    "count": 6,
    "latest": "2026-12-06T03:52:03Z",
    "error": null,
-   "ms": 544
+   "ms": 505
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-05T14:41:47Z",
+   "latest": "2026-12-06T15:30:14Z",
    "error": null,
-   "ms": 868
+   "ms": 687
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-05T17:08:17Z",
+   "latest": "2026-12-06T13:16:27Z",
    "error": null,
-   "ms": 1902
+   "ms": 1542
   }
  ],
  "trending": [
   {
    "term": "China",
-   "n": 9,
+   "n": 10,
    "sources": 5
   },
   {
    "term": "Trump",
-   "n": 5,
-   "sources": 4
+   "n": 6,
+   "sources": 5
   },
   {
-   "term": "NATO",
-   "n": 5,
-   "sources": 4
+   "term": "F-16",
+   "n": 6,
+   "sources": 5
   },
   {
    "term": "Ukraine",
@@ -317,12 +317,76 @@
    "sources": 3
   },
   {
-   "term": "Missile",
+   "term": "NATO",
    "n": 4,
-   "sources": 2
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
+   "link": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+   "date": "2026-12-06T17:38:20Z",
+   "desc": "We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week . We can now say definitively that this is a stealthy uncrew",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "ABD’de Bir İlk: Nükleer Uçak Gemisi Üssün Elektriğini Verdi",
+   "link": "https://www.savunmasanayist.com/abdde-bir-ilk-nukleer-ucak-gemisi-ussun-elektrigini-verdi/",
+   "date": "2026-12-06T15:30:14Z",
+   "desc": "ABD Donanması’nın USS JOHN F. KENNEDY (CVN-79) uçak gemisi, nükleer reaktörleriyle Norfolk Deniz Üssü’nün bazı bölümlerine yaklaşık bir gün boyunca elektrik verdi. 1 Aralık’taki testle KENNEDY, kara tesislerine elektrik ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Kucuk-Nukleer-Reaktor.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "AKINCI 200 Km Öteden Dev Kargo Uçağını Vurdu",
+   "link": "https://www.savunmasanayist.com/akinci-200-km-oteden-dev-kargo-ucagini-vurdu/",
+   "date": "2026-12-06T15:04:36Z",
+   "desc": "Sudan Ordusu’na ait AKINCI TİHA, Hızlı Destek Kuvvetleri’ne (RSF) askeri malzeme taşıyan bir Il-76 kargo uçağını Güney Darfur’daki Nyala Havalimanı’nda vurdu. Burkina Faso tescilli, XT-ABJ kuyruk numaralı Il-76TD, 6 Aral",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/05/Bayraktar-AKINCI-TIHA.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "‘Unicorn Catch’: Spotters Photograph Two F-117s Flying With an F-16 In Trail on the Sidewinder Low-Level Route",
+   "link": "https://theaviationist.com/2026/12/06/unicorn-catch-f-117/",
+   "date": "2026-12-06T13:33:41Z",
+   "desc": "Earlier the same day, one of the two Nighthawks, sporting 18 bomb symbols, flew through the “gap” at Point Delta, nearly at eye level with the photographers. Two F-117 Nighthawk stealth jets flying low level with an F-16",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/F-117s-and-Viper-1.jpg",
+   "source": "aviationist"
+  },
+  {
+   "title": "HAVELSAN Malezya’da stratejik iş birliği anlaşması imzaladı",
+   "link": "https://defensehere.com/tr/havelsan-malezyada-stratejik-is-birligi-anlasmasi-imzaladi/",
+   "date": "2026-12-06T13:16:27Z",
+   "desc": "HAVELSAN’ın Malezya’da kurduğu yerel şirket HAVELSAN Malaysia Sdn Bhd, yeni bölge ofisinin açılış törenini Malezya’nın köklü savunma sanayi şirketi Boustead Holdings Berhad ile Stratejik İş Birliği Anlaşması (SCA) imzala",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/fff1.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "TARİHTE BUGÜN: BAYRAKTAR AKINCI ilk uçuşunu gerçekleştirdi!",
+   "link": "https://defensehere.com/tr/tarihte-bugun-bayraktar-akinci-ilk-ucusunu-gerceklestirdi/",
+   "date": "2026-12-06T10:19:28Z",
+   "desc": "Türkiye’nin taarruzi insansız hava aracı Bayraktar AKINCI, 6 Aralık 2019’da ilk uçuşunu gerçekleştirerek Türk havacılık tarihinde önemli bir başarıya imza attı. Baykar tarafından millî ve özgün imkânlarla geliştirilen Ba",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Dünyada azalan mühimmat stokları, Türk savunma sanayisine talebi artırdı",
+   "link": "https://defensehere.com/tr/dunyada-azalan-muhimmat-stoklari-turk-savunma-sanayisine-talebi-artirdi/",
+   "date": "2026-12-06T09:28:06Z",
+   "desc": "Dünya genelinde artan savunma harcamaları ve uzun süren çatışmalar, mühimmat stoklarında ciddi bir baskı oluşturdu. Küresel talebin üretim kapasitesini aşması, mühimmat tedarikinde yeni arayışları beraberinde getirirken ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261206-43277186-43277184-KURESEL_MUHIMMAT_TALEBI_TURK_SAVUNMA_SANAYISINE_YENI_FIRSATLAR_SUNUYOR.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "ABD’den savunmaya 1,5 trilyon dolarlık dev bütçe hamlesi",
+   "link": "https://defensehere.com/tr/abdden-savunmaya-15-trilyon-dolarlik-dev-butce-hamlesi/",
+   "date": "2026-12-06T08:11:53Z",
+   "desc": "ABD Savunma Bakanı Pete Hegseth, Kongre’ye Başkan Donald Trump’ın önerdiği 1,5 trilyon dolarlık savunma bütçesini onaylama çağrısında bulundu. California eyaletinde düzenlenen Reagan Ulusal Savunma Forumu’nda konuşan Heg",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/thumbs_b_c_74891f6209502af8744f133f53da4ad8.webp",
+   "source": "defensehere"
+  },
   {
    "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
    "link": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
@@ -356,12 +420,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship",
-   "link": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-   "date": "2026-12-05T23:11:25Z",
-   "desc": "We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week . We can now say definitively that this is a stealthy uncrew",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/Chinese-triman-drone-ship.jpg?quality=85",
-   "source": "twz"
+   "title": "China’s Shiyan-33 Satellite Reportedly Fired an Interceptor at a Missile: What We Know (and What We Don’t)",
+   "link": "https://theaviationist.com/2026/12/06/chinas-shiyan-33-reportedly-fired-an-interceptor-at-a-missile/",
+   "date": "2026-12-05T23:11:12Z",
+   "desc": "According to Reuters, the satellite launched in March attempted to shoot down a missile launched from China in late October. Whether the intercept succeeded is still unknown. A satellite launched by China on Mar. 27, 202",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Anti-Missile-Satellite-1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
@@ -492,38 +556,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Türkiye’den Güneydoğu Asya’da savunma sanayii hamlesi: 2 ülkede 3 yeni ofis açıldı",
-   "link": "https://defensehere.com/tr/turkiyeden-guneydogu-asyada-savunma-sanayii-hamlesi-2-ulkede-3-yeni-ofis-acildi/",
-   "date": "2026-12-05T13:46:17Z",
-   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin Güneydoğu Asya’daki savunma sanayii ortaklıklarını geliştirmek ve yeni işbirliği alanları oluşturmak amacıyla 30 Kasım-4 Aralık 2026 tarihlerin",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261205-43270509-43270498-TURK_SAVUNMA_SANAYISINDEN_GUNEYDOGU_ASYADA_STRATEJIK_ACILIM.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Türkiye ve Güney Kore’den İHA ve anti-dron teknolojilerinde işbirliği adımı",
-   "link": "https://defensehere.com/tr/turkiye-ve-guney-koreden-iha-ve-anti-dron-teknolojilerinde-isbirligi-adimi/",
-   "date": "2026-12-05T13:26:59Z",
-   "desc": "Türkiye’nin ve Avrupa’nın en büyük sanayi kümelenmesi SAHA İstanbul , Güney Kore ile savunma sanayisindeki işbirliğini geliştirmek amacıyla yeni bir adım attı. SAHA İstanbul ile Güney Kore Anti-Dron Sanayii Derneği (KADI",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/34dafde11e1c9e09fc6ba6e3da6f0c9b.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "Yerli mühimmatlar HGK-82 ve LGK-82 hedefleri tam isabetle vurdu",
-   "link": "https://defensehere.com/tr/yerli-muhimmatlar-hgk-82-ve-lgk-82-hedefleri-tam-isabetle-vurdu/",
-   "date": "2026-12-05T13:14:44Z",
-   "desc": "Milli Savunma Bakanlığı (MSB) , yerli ve millî savunma teknolojilerinin kullanıldığı atış görevine ilişkin görüntüleri paylaştı. Bakanlığın açıklamasına göre, Hava Kuvvetleri Komutanlığına bağlı 161’inci ve 162’nci Jet F",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "TARİHTE BUGÜN: ANKA-S ilk uçuşunu gerçekleştirdi",
-   "link": "https://defensehere.com/tr/tarihte-bugun-anka-s-ilk-ucusunu-ger-eklestirdi/",
-   "date": "2026-12-05T11:22:34Z",
-   "desc": "Türkiye’nin uydu kontrollü insansız hava aracı ANKA-S, 5 Aralık 2015’te ilk test uçuşunu başarıyla gerçekleştirdi. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen ANKA-S, Türkiye’nin insansız hava aracı te",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Private cash to be tested for renewables on defence estate",
    "link": "https://ukdefencejournal.org.uk/private-cash-to-be-tested-for-renewables-on-defence-estate/",
    "date": "2026-12-05T11:00:14Z",
@@ -554,6 +586,14 @@
    "desc": "“We can finish them off anytime we want, but we’re waiting for them. We’re trying to be nice,” Trump said about Iran.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/trumpr-eagan-1-e1796431018911-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "U.S. F-16 Goes Down near Strait of Hormuz, Pilot Rescued by Drone Boat",
+   "link": "https://theaviationist.com/2026/12/05/us-f-16-goes-down-strait-of-hormuz-pilot-rescued/",
+   "date": "2026-12-05T00:16:51Z",
+   "desc": "A U.S. Air Force F-16 reportedly went down near the Strait of Hormuz, with the pilot later rescued by a Saronic Corsair drone boat. President Trump confirms pilot is in good condition. A U.S. Air Force F-16 Fighting Falc",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/09/9930612.jpg",
+   "source": "aviationist"
   },
   {
    "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
@@ -724,6 +764,14 @@
    "source": "twz"
   },
   {
+   "title": "Spanish Eurofighter Halcon I Flies for the First Time",
+   "link": "https://theaviationist.com/2026/12/04/spanish-eurofighter-halcon-i-flies-for-the-first-time/",
+   "date": "2026-12-04T17:34:58Z",
+   "desc": "The first Eurofighter Typhoon built for the Spanish Air and Space Force under the Halcon I contract has conducted its maiden flight from the Airbus facilities in Getafe. Airbus has announced the maiden flight of the firs",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Spain_Halcon_Eurofighter_1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "TKMS Atlas UK to support Royal Navy autonomous minehunters",
    "link": "https://ukdefencejournal.org.uk/tkms-atlas-uk-to-support-royal-navy-autonomous-minehunters/",
    "date": "2026-12-04T17:30:05Z",
@@ -770,6 +818,14 @@
    "desc": "The Turkish Air Force has taken over Nato’s air defence mission in Romania from Spain, assuming responsibility for the Alliance’s eastern-flank posture with five F-16 fighter aircraft.",
    "img": null,
    "source": "airforcetech"
+  },
+  {
+   "title": "Turkey Could Rejoin F-35 Program After Agreeing to Give Up S-400s, Trump Says",
+   "link": "https://theaviationist.com/2026/12/04/turkey-could-rejoin-f-35-program/",
+   "date": "2026-12-04T15:34:48Z",
+   "desc": "Removed from the F-35 program in 2019 over its acquisition of the Russian S-400, Turkey could now rejoin after agreeing to relinquish the system, according to President Donald Trump. Turkey could be admitted back into th",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/US-F-35-Turkey-1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "China to display wide array of weapons at air show",
@@ -1020,14 +1076,6 @@
    "source": "defenseone"
   },
   {
-   "title": "TSK’ya Yerli Takviye: Kapsamlı Teslimat Gerçekleştirildi",
-   "link": "https://www.savunmasanayist.com/tskya-yerli-takviye-kapsamli-teslimat-gerceklestirildi/",
-   "date": "2026-12-03T09:53:04Z",
-   "desc": "Milli Savunma Bakanlığı basın toplantısında Türk Silahlı Kuvvetleri’ne yönelik gerçekleştirilen yeni teslimatları açıklandı. Kara ve Hava Kuvvetleri Komutanlıklarına farklı miktarlarda silah, mühimmat ve sistem teslimatı",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/03/ANKA-III-ile-LGK-82-atis-testi-.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "With support from Daimler Truck",
    "link": "https://euro-sd.com/2026/12/news/exclusive-news/54928/daimler/",
    "date": "2026-12-03T09:44:41Z",
@@ -1042,14 +1090,6 @@
    "desc": "When people think about the state of U.S. military drones, they tend to zero-in on closing the manufacturing gap. And when people think about the obstacle to closing that gap, it’s not uncommon to point to regulations, b",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "MSB: ABD ile Görüşmeler Olumlu ve Yapıcı Geçti",
-   "link": "https://www.savunmasanayist.com/msb-abd-ile-gorusmeler-olumlu-ve-yapici-gecti/",
-   "date": "2026-12-03T09:00:04Z",
-   "desc": "Millî Savunma Bakanlığı tarafından düzenlenen basın bilgilendirme toplantısının soru-cevap bölümünde, Yaşar Güler’in ABD temaslarına ilişkin değerlendirmelerde bulunuldu. Millî Savunma Bakanı Yaşar Güler’in ABD Savaş Bak",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Yasar-Guler-ABD-2.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Helicopter Alliance signs memorandum with PGG Proguns Group",
@@ -1276,14 +1316,6 @@
    "source": "aviationist"
   },
   {
-   "title": "YFQ-42 Vengeance Becomes First CCA to Fire AMRAAM from Internal Weapons Bay",
-   "link": "https://theaviationist.com/2026/12/01/yfq-42-fires-amraam-from-internal-weapons-bay/",
-   "date": "2026-12-01T10:33:13Z",
-   "desc": "The YFQ-42 Vengeance fired an AIM-120 AMRAAM over NAWS China Lake’s range in November, becoming the first CCA to fire a munition from the internal weapons bay. The U.S. Air Force and General Atomics Aeronautical Systems ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/YFQ-42_AIM-120_261130-F-F3227-8514.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Recording: Exploring the Life of Admiral of the Fleet Sir Roger Keyes",
    "link": "https://www.rusi.org/members-event-recordings/recording-exploring-life-admiral-fleet-sir-roger-keyes",
    "date": "2026-12-01T00:00:00Z",
@@ -1316,36 +1348,12 @@
    "source": "rusi"
   },
   {
-   "title": "Italian Air Force Possibly Considering M-346’s Light Fighter Variant",
-   "link": "https://theaviationist.com/2026/11/30/italian-air-force-m-346f-counter-drone/",
-   "date": "2026-11-30T22:50:27Z",
-   "desc": "Comments by the Italian Air Force’s Chief of Staff indicate that the service might possibly be considering the M-346F, the light fighter variant of the advanced trainer, for the counter-drone role. The Italian Air Force ",
-   "img": "https://theaviationist.com/wp-content/uploads/2024/12/M-346FA-demo.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
    "link": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
    "date": "2026-11-30T21:30:25Z",
    "desc": "This story was originally published by ProPublica . In what would rank among the largest government loans in U.S. history, the Pentagon is considering extending $15 billion to a California-based startup with financial ti",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/11/30/GettyImages_2294375350/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "USAF F-35As in the Middle East Are Now Flying with the New AIM-9X-3 Missile",
-   "link": "https://theaviationist.com/2026/11/30/usaf-f-35as-new-aim-9x-3-missile/",
-   "date": "2026-11-30T20:30:15Z",
-   "desc": "Images released by the U.S. Air Force show F-35s in the CENTCOM area of responsibility carrying AIM-9X missiles with a different color scheme, with markings on a protective cover identifying them as AIM-9X-3. Images of U",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/F35-AIM9X2-Middle-East-1.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "North Korean Copies of Storm Shadow and Brimstone Missiles Resurface in New Photo",
-   "link": "https://theaviationist.com/2026/11/30/north-korean-missile-copies-resurface/",
-   "date": "2026-11-30T20:19:54Z",
-   "desc": "North Korean leader Kim Jong Un posed in front of a Sukhoi Su-25K, equipped with missiles resembling the British Brimstone and Storm Shadow, while visiting an airbase for the 81st anniversary of the Korean People’s Army ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/NorthKoreaMissileCopies_1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "A 'Perfect Storm' of U.S. Security Risks: Q&A with Anu Narayanan",
@@ -1370,14 +1378,6 @@
    "desc": "The Royal Australian Air Force (RAAF) has achieved Final Operational Capability (FOC) for Project AIR5077, marking the completion of a modernisation programme for its E-7A Wedgetail Airborne Early Warning and Control fle",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "NATO E-3A AWACS Forward Deploys to Lithuania Following Russian Airspace Violations in Poland",
-   "link": "https://theaviationist.com/2026/11/30/nato-e-3a-awacs-to-lithuania/",
-   "date": "2026-11-30T16:10:22Z",
-   "desc": "A NATO AWACS is now operating from Šiauliai, as the focus on the Baltic region increases and two Polish ministers say Warsaw would send troops to an attacked Baltic state without waiting for Article 5. On Nov. 30, 2026, ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/11/NATO-AWACS-Poland.jpg",
-   "source": "aviationist"
   },
   {
    "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
