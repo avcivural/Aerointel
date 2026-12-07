@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:27:17Z",
+ "generated": "2026-12-07T08:44:56Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-06T23:01:00Z",
    "error": null,
-   "ms": 102
+   "ms": 235
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-06T05:27:50Z",
    "error": null,
-   "ms": 132
+   "ms": 131
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-04T22:36:52Z",
    "error": null,
-   "ms": 139
+   "ms": 242
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-05T17:36:04Z",
+   "latest": "2026-12-07T01:24:47Z",
    "error": null,
-   "ms": 105
+   "ms": 304
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-04T16:20:04Z",
    "error": null,
-   "ms": 150
+   "ms": 179
   },
   {
    "id": "twz",
@@ -228,15 +228,15 @@
    "count": 12,
    "latest": "2026-12-06T17:38:20Z",
    "error": null,
-   "ms": 122
+   "ms": 299
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-04T20:00:38Z",
+   "latest": "2026-12-07T08:30:03Z",
    "error": null,
-   "ms": 103
+   "ms": 267
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 5,
    "latest": "2026-12-03T13:40:00Z",
    "error": null,
-   "ms": 60
+   "ms": 202
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-07T00:01:23Z",
    "error": null,
-   "ms": 619
+   "ms": 1024
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-06T13:33:41Z",
    "error": null,
-   "ms": 60
+   "ms": 129
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-03T00:00:00Z",
    "error": null,
-   "ms": 44
+   "ms": 1689
   },
   {
    "id": "eurosd",
@@ -276,22 +276,23 @@
    "count": 6,
    "latest": "2026-12-06T03:52:03Z",
    "error": null,
-   "ms": 181
+   "ms": 446
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-06T15:30:14Z",
+   "latest": "2026-12-07T08:42:40Z",
    "error": null,
-   "ms": 617
+   "ms": 846
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 166"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-07T07:58:23Z",
+   "error": null,
+   "ms": 1554
   }
  ],
  "trending": [
@@ -302,8 +303,13 @@
   },
   {
    "term": "F-16",
-   "n": 6,
+   "n": 7,
    "sources": 5
+  },
+  {
+   "term": "Iran",
+   "n": 6,
+   "sources": 4
   },
   {
    "term": "Trump",
@@ -314,14 +320,81 @@
    "term": "NATO",
    "n": 4,
    "sources": 3
-  },
-  {
-   "term": "Missile",
-   "n": 4,
-   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "ASELSAN 100 Ülkede: İhracatta Tarihi Başarı",
+   "link": "https://www.savunmasanayist.com/aselsan-100-ulkede-ihracatta-tarihi-basari/",
+   "date": "2026-12-07T08:42:40Z",
+   "desc": "ASELSAN, 2026 yılında imzaladığı son sözleşmelerle savunma teknolojilerini ihraç ettiği ülke sayısını 100’e çıkardı. Şirketin bu yıl uluslararası bir müşteriyle gerçekleştirdiği 1,1 milyar dolarlık hava savunma sistemi a",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/10/celik-kubbe.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "How Iran Adapts to an Increasingly Hostile Iraq",
+   "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
+   "date": "2026-12-07T08:30:03Z",
+   "desc": "Iran’s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran’s power",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "SSB’nin personel alımı için başvurular devam ediyor! Son tarih 21 Aralık",
+   "link": "https://defensehere.com/tr/ssbnin-personel-alimi-icin-basvurular-devam-ediyor-son-tarih-21-aralik/",
+   "date": "2026-12-07T07:58:23Z",
+   "desc": "Savunma Sanayii Başkanlığı nın proje bazlı sözleşmeli personel alımı kapsamında açtığı giriş sınavı için başvurular devam ediyor. Başkanlık bünyesinde yürütülen özel bilgi ve ihtisas gerektiren projelerde görevlendirilme",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Türkiye, yerli çip üretimini artıracak adımları art arda atıyor",
+   "link": "https://defensehere.com/tr/turkiye-yerli-cip-uretimini-artiracak-adimlari-art-arda-atiyor/",
+   "date": "2026-12-07T07:53:22Z",
+   "desc": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye’nin kritik çip ihtiyaçlarını yerli üretimle karşıladıklarına işaret ederek, “Kimlik kartları, pasaportlar, savunma sistemleri, otomotiv, beyaz eşya ve enerji sisteml",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "BİTES Savunma ile Teknopark İstanbul arasında iş birliği görüşmesi",
+   "link": "https://defensehere.com/tr/bites-savunma-ile-teknopark-istanbul-arasinda-is-birligi-gorusmesi/",
+   "date": "2026-12-07T07:44:39Z",
+   "desc": "BİTES Savunma Genel Müdürü Yıldırım Azizoğlu, Teknopark İstanbul Genel Müdürü Prof. Dr. Abdurrahman Akyol’u ziyaret etti. Görüşmede, iki kurum arasında teknoloji ekosistemine yönelik olası iş birliği fırsatları değerlend",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HY61MCOW8AErezj.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "İran, ABD’nin 1,5 milyon dolarlık insansız deniz aracını ele geçirdiğini duyurdu",
+   "link": "https://defensehere.com/tr/iran-abdnin-15-milyon-dolarlik-insansiz-deniz-aracini-ele-gecirdigini-duyurdu/",
+   "date": "2026-12-07T07:16:46Z",
+   "desc": "İran, ABD’ye ait insansız deniz aracını ele geçirdiğini açıkladı. İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, ABD merkezli Saronic şirketi tarafından üretilen Corsair tipi insansız deniz aracının kontrolünün ele geç",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Dünyanın en büyük 100 savunma şirketi arasında 5 Türk şirketi",
+   "link": "https://defensehere.com/tr/dunyanin-en-buyuk-100-savunma-sirketi-arasinda-5-turk-sirketi/",
+   "date": "2026-12-07T06:55:31Z",
+   "desc": "Stockholm Uluslararası Barış Araştırmaları Enstitüsü (SIPRI), 2025 yılının dünyanın en büyük 100 savunma şirketini açıkladı. Listede ASELSAN, ARCA, Türk Havacılık ve Uzay Sanayii (TUSAŞ), BAYKAR ve ROKETSAN olmak üzere 5",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "SIPRI Listesinde Sürpriz: ARCA Girdi, ROKETSAN Uçtu",
+   "link": "https://www.savunmasanayist.com/sipri-listesinde-surpriz-arca-girdi-roketsan-uctu/",
+   "date": "2026-12-07T06:32:39Z",
+   "desc": "Stockholm Uluslararası Barış Araştırmaları Enstitüsü (SIPRI), dünyanın en büyük 100 silah üreticisi ve askeri hizmet şirketinin 2025 yılı listesini açıkladı. Listede Türkiye’den ASELSAN, ARCA, TUSAŞ, BAYKAR ve ROKETSAN o",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2023/03/AKINCI-IHA-230.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+   "link": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+   "date": "2026-12-07T01:24:47Z",
+   "desc": "The downing of a U.S. Air Force F-16 Fighting Falcon near Iran on Dec. 4 was the result of friendly fire from another American fighter aircraft, U.S. Central Command said Dec. 6. The command said in a statement that, bas",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/10120441-900x600.jpg",
+   "source": "afmag"
+  },
   {
    "title": "NATO supply lines exposed at Suwałki Gap, think tank warns",
    "link": "https://ukdefencejournal.org.uk/nato-supply-lines-exposed-at-suwalki-gap-think-tank-warns/",
@@ -395,12 +468,52 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "STM’nin 2026 yurt dışı fuar takvimindeki son durağı Vietnam",
+   "link": "https://defensehere.com/tr/stmnin-yurt-disi-fuar-takvimindeki-son-duragi-vietnam/",
+   "date": "2026-12-06T13:52:19Z",
+   "desc": "STM, 10-13 Aralık 2026 tarihlerinde Vietnam’ın başkenti Hanoi’de düzenlenecek Vietnam Uluslararası Savunma Fuarı’na katılacak. Şirket, fuarda deniz platformları, insansız hava sistemleri ve otonom sualtı araçlarından olu",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "‘Unicorn Catch’: Spotters Photograph Two F-117s Flying With an F-16 In Trail on the Sidewinder Low-Level Route",
    "link": "https://theaviationist.com/2026/12/06/unicorn-catch-f-117/",
    "date": "2026-12-06T13:33:41Z",
    "desc": "Earlier the same day, one of the two Nighthawks, sporting 18 bomb symbols, flew through the “gap” at Point Delta, nearly at eye level with the photographers. Two F-117 Nighthawk stealth jets flying low level with an F-16",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/F-117s-and-Viper-1.jpg",
    "source": "aviationist"
+  },
+  {
+   "title": "HAVELSAN Malezya’da stratejik iş birliği anlaşması imzaladı",
+   "link": "https://defensehere.com/tr/havelsan-malezyada-stratejik-is-birligi-anlasmasi-imzaladi/",
+   "date": "2026-12-06T13:16:27Z",
+   "desc": "HAVELSAN’ın Malezya’da kurduğu yerel şirket HAVELSAN Malaysia Sdn Bhd, yeni bölge ofisinin açılış törenini Malezya’nın köklü savunma sanayi şirketi Boustead Holdings Berhad ile Stratejik İş Birliği Anlaşması (SCA) imzala",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/fff1.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "TARİHTE BUGÜN: BAYRAKTAR AKINCI ilk uçuşunu gerçekleştirdi!",
+   "link": "https://defensehere.com/tr/tarihte-bugun-bayraktar-akinci-ilk-ucusunu-gerceklestirdi/",
+   "date": "2026-12-06T10:19:28Z",
+   "desc": "Türkiye’nin taarruzi insansız hava aracı Bayraktar AKINCI, 6 Aralık 2019’da ilk uçuşunu gerçekleştirerek Türk havacılık tarihinde önemli bir başarıya imza attı. Baykar tarafından millî ve özgün imkânlarla geliştirilen Ba",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Dünyada azalan mühimmat stokları, Türk savunma sanayisine talebi artırdı",
+   "link": "https://defensehere.com/tr/dunyada-azalan-muhimmat-stoklari-turk-savunma-sanayisine-talebi-artirdi/",
+   "date": "2026-12-06T09:28:06Z",
+   "desc": "Dünya genelinde artan savunma harcamaları ve uzun süren çatışmalar, mühimmat stoklarında ciddi bir baskı oluşturdu. Küresel talebin üretim kapasitesini aşması, mühimmat tedarikinde yeni arayışları beraberinde getirirken ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261206-43277186-43277184-KURESEL_MUHIMMAT_TALEBI_TURK_SAVUNMA_SANAYISINE_YENI_FIRSATLAR_SUNUYOR.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "ABD’den savunmaya 1,5 trilyon dolarlık dev bütçe hamlesi",
+   "link": "https://defensehere.com/tr/abdden-savunmaya-15-trilyon-dolarlik-dev-butce-hamlesi/",
+   "date": "2026-12-06T08:11:53Z",
+   "desc": "ABD Savunma Bakanı Pete Hegseth, Kongre’ye Başkan Donald Trump’ın önerdiği 1,5 trilyon dolarlık savunma bütçesini onaylama çağrısında bulundu. California eyaletinde düzenlenen Reagan Ulusal Savunma Forumu’nda konuşan Heg",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/thumbs_b_c_74891f6209502af8744f133f53da4ad8.webp",
+   "source": "defensehere"
   },
   {
    "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
@@ -574,7 +687,7 @@
    "title": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
    "link": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
    "date": "2026-12-04T23:07:48Z",
-   "desc": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones already in use to streamline and improve aircraft inspections On Dec. 3, technol",
+   "desc": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones already in use to streamline and improve aircraft inspections. On Dec. 3, techno",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/Digit-800x600.avif",
    "source": "afmag"
   },
@@ -971,22 +1084,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "HAVELSAN Endonezya’da Yeni Ofis Açtı",
-   "link": "https://www.savunmasanayist.com/havelsan-endonezyada-yeni-ofis-acti/",
-   "date": "2026-12-03T12:46:29Z",
-   "desc": "HAVELSAN, Endonezya’nın başkenti Cakarta’da yeni ofisini açtı. Yeni ofisle birlikte bölgedeki ihracat faaliyetlerinin desteklenmesi ve yeni projelerin geliştirilmesi hedefleniyor. Cakarta ofisinin açılış törenine; töreni",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/HAVELSAN-Endonezya-Haluk-Gungor.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Türkiye’nin F-35 Hamlesi: ABD Olumlu, Yunanistan Endişeli",
-   "link": "https://www.savunmasanayist.com/turkiyenin-f-35-hamlesi-abd-olumlu-yunanistan-endiseli/",
-   "date": "2026-12-03T11:41:20Z",
-   "desc": "Türkiye ile ABD arasında F-35 programına dönüş için yürütülen temaslar Yunanistan’da geniş yankı buldu. Atina sürece engel olmak adına itirazlarda bulunsa da, ABD Başkanı Trump ve Savaş Bakanı Pete Hegseth, Türkiye’nin F",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Yasar-Guler-ABD.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more",
    "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/",
    "date": "2026-12-03T10:03:38Z",
@@ -1057,14 +1154,6 @@
    "desc": "We visited Albacete Air Base during TLP 26-4, to see how TLP trains NATO’s mission commanders as it heads toward its 50th anniversary in 2028. With TLP 26-4 underway, we travelled to Albacete Air Base, Spain, to have a l",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/TLP26-4_01.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "USAF Expands Use of AI Tool to Plan Munitions Storage Across the Service",
-   "link": "https://www.airandspaceforces.com/usaf-expands-ai-tool-plan-munitions-storage/",
-   "date": "2026-12-02T20:03:38Z",
-   "desc": "As the U.S. military plans to spend billions of dollars for thousands of munitions, Pentagon and Air Force officials are working on ways to better store new and existing weapons. On Nov. 27, the Department of Defense iss",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/dirt-igloos-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "NSA urges faster shift to quantum-resistant encryption",
@@ -1337,14 +1426,6 @@
    "desc": "Philip Rycroft joins us to discuss foreign money, crypto donations and the hidden channels of political influence – and how Britain can better defend its democracy.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Where Soldiers Enjoyed Thanksgiving",
-   "link": "https://warontherocks.com/where-soldiers-enjoyed-thanksgiving/",
-   "date": "2026-11-26T08:30:44Z",
-   "desc": "Today, I’m slicing turkey. Grease dots my pinks and greens. Scuffs mar my jump boots. As I serve, soldiers feast: smoked turkey, honey-glazed ham, a steamship round of beef, smoked flank steak, and a whole smoked pig. Al",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "Defense Business Brief: Building warships; Drones; Neighborhood watch; and more...",
