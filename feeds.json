@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:30:40Z",
+ "generated": "2026-12-19T22:39:25Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 198
+   "ms": 281
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 147
+   "ms": 367
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-19T01:48:54Z",
+   "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 664
+   "ms": 252
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-19T14:40:00Z",
    "error": null,
-   "ms": 139
+   "ms": 297
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 161
+   "ms": 118
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T18:04:16Z",
    "error": null,
-   "ms": 191
+   "ms": 225
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 360
+   "ms": 295
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 176
+   "ms": 168
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-19T18:00:50Z",
    "error": null,
-   "ms": 1104
+   "ms": 1247
   },
   {
    "id": "aviationist",
@@ -268,14 +268,15 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 404
+   "ms": 345
   },
   {
    "id": "eurosd",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "HTTPError: HTTP Error 520: <none>"
+   "status": "ok",
+   "count": 6,
+   "latest": "2026-12-19T07:57:59Z",
+   "error": null,
+   "ms": 480
   },
   {
    "id": "savunmasanayist",
@@ -283,14 +284,15 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 471
+   "ms": 731
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 166"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-19T17:37:01Z",
+   "error": null,
+   "ms": 1558
   }
  ],
  "trending": [
@@ -305,22 +307,30 @@
    "sources": 5
   },
   {
+   "term": "Raytheon",
+   "n": 4,
+   "sources": 4
+  },
+  {
+   "term": "Patriot",
+   "n": 4,
+   "sources": 4
+  },
+  {
    "term": "Korea",
    "n": 4,
    "sources": 4
-  },
-  {
-   "term": "Iran",
-   "n": 4,
-   "sources": 4
-  },
-  {
-   "term": "F-35",
-   "n": 4,
-   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "A warning from tomorrow",
+   "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
+   "date": "2026-12-19T20:56:45Z",
+   "desc": "Cyber threats to our basic infrastructure have always advanced more quickly than legislation to mitigate them or, better yet, ward them off. But the gap between threat and action is widening with the swift integration of",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/19/Defense_One_UF_Warning_From_Tomorrow_Image_11_23_26/large.jpg",
+   "source": "defenseone"
+  },
   {
    "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
    "link": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
@@ -336,6 +346,14 @@
    "desc": "The US Navy destroyer USS Wayne E. Meyer fired its 5-inch main gun during a pre-action aim calibration exercise on 5 December while deployed to the Middle East, according to US Naval Forces Central Command . The caption ",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "ABD Donanması’na Virginia sınıfı yeni denizaltı: USS Arkansas teslim edildi",
+   "link": "https://defensehere.com/tr/abd-donanmasina-virginia-sinifi-yeni-denizalti-uss-arkansas-teslim-edildi/",
+   "date": "2026-12-19T17:37:01Z",
+   "desc": "ABD savunma sanayisi şirketi HII ‘nin Newport News Gemi İnşa (NNS) bölümü, Virginia sınıfı nükleer tahrikli taarruz denizaltısı USS Arkansas’ı (SSN 800) ABD Donanması’na teslim etti. Teslimat, denizaltının bu ayın başlar",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/DCS_26_262_453_95732bdb0f.webp",
+   "source": "defensehere"
   },
   {
    "title": "Ministers asked if Trident boats could double as attack subs",
@@ -354,12 +372,52 @@
    "source": "ukdj"
   },
   {
+   "title": "Raytheon, Almanya için 1,9 milyar dolarlık Patriot sistemleri üretecek",
+   "link": "https://defensehere.com/tr/raytheon-almanya-icin-19-milyar-dolarlik-patriot-sistemleri-uretecek/",
+   "date": "2026-12-19T16:00:07Z",
+   "desc": "RTX bünyesinde faaliyet gösteren Raytheon, Almanya için kamyona monteli yeni Patriot hava ve füze savunma sistemi atış birimlerinin üretilmesine yönelik 1,9 milyar dolar değerinde bir sözleşme imzaladı. Almanya’nın hâlih",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "ABD’den İsrail’e 7 milyar dolarlık silah satışı! 40 bin ağır bomba gönderilecek",
+   "link": "https://defensehere.com/tr/abdden-israile-7-milyar-dolarlik-silah-satisi-40-bin-agir-bomba-gonderilecek/",
+   "date": "2026-12-19T15:12:01Z",
+   "desc": "ABD yönetiminin, Demokrat Kongre üyelerinin itirazlarına rağmen İsrail’e yaklaşık 7 milyar dolar değerinde saldırı silahı satışını ilerletmek için harekete geçtiği bildirildi. Teklif kapsamında on binlerce ağır bomba, sı",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Saab, Moldova’ya kısa menzilli hava savunma sistemleri tedarik edecek",
+   "link": "https://defensehere.com/tr/saab-moldovaya-kisa-menzilli-hava-savunma-sistemleri-tedarik-edecek/",
+   "date": "2026-12-19T15:02:45Z",
+   "desc": "Saab, Moldova’ya kısa menzilli hava savunma sistemleri tedarik etmek üzere Estonya Savunma Yatırımları Merkezi ile yaklaşık 300 milyon İsveç kronu değerinde bir sözleşme imzaladı. Saab’ın basın açıklamasına göre teslimat",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Then top US general saw Iranian bomb as inevitable",
    "link": "https://ukdefencejournal.org.uk/then-top-us-general-saw-iranian-bomb-as-inevitable/",
    "date": "2026-12-19T15:00:47Z",
    "desc": "General Peter Pace, then America’s most senior officer, told Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, in 2006 that the Pentagon had no appetite for striking Iran and an Iranian bomb was inevit",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "ASFAT, PANTER 8×8’in zorlu arazi koşullarındaki performansını paylaştı",
+   "link": "https://defensehere.com/tr/asfat-panter-8x8in-zorlu-arazi-kosullarindaki-performansini-paylasti/",
+   "date": "2026-12-19T14:52:56Z",
+   "desc": "ASFAT , Türk mühendisliğiyle geliştirilen PANTER 8×8 taktik tekerlekli obüsün zorlu arazi koşullarındaki performansını gösteren görüntüleri paylaştı. 155 mm/52 kalibre topçu sistemine sahip PANTER 8×8, yüksek ateş gücünü",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "P550 İHA’sının açık sistem mimarisi bağımsız testlerle doğrulandı",
+   "link": "https://defensehere.com/tr/p550-ihasinin-acik-sistem-mimarisi-bagimsiz-testlerle-dogrulandi/",
+   "date": "2026-12-19T14:48:06Z",
+   "desc": "AeroVironment’ın (AV) elektrikli dikey kalkış ve iniş (eVTOL) kabiliyetine sahip P550 insansız hava sistemi, ABD Kara Kuvvetlerinin Uzun Menzilli Keşif (LRR) programı kapsamında Modüler Açık Sistemler Yaklaşımı’na (MOSA)",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report",
@@ -426,12 +484,44 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Almanya’da AB misyonu kapsamında eğitilen Ukraynalı asker sayısı 30 bini aştı",
+   "link": "https://defensehere.com/tr/almanyada-ab-misyonu-kapsaminda-egitilen-ukraynali-asker-sayisi-30-bini-asti/",
+   "date": "2026-12-19T09:36:26Z",
+   "desc": "Almanya’da Avrupa Birliği (AB) Ukrayna Askeri Yardım Misyonu (EUMAM Ukraine) kapsamında bugüne kadar 30 binden fazla Ukraynalı askere eğitim verildi. Alman Silahlı Kuvvetlerinin (Bundeswehr) Özel Eğitim Komutanlığından y",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Kolombiya ve Ukrayna’dan İHA karşıtı kalkan işbirliği",
+   "link": "https://defensehere.com/tr/kolombiya-ve-ukraynadan-iha-karsiti-kalkan-isbirligi/",
+   "date": "2026-12-19T08:41:39Z",
+   "desc": "Kolombiya Cumhurbaşkanı Abelardo de la Espriella, Ukrayna Devlet Başkanı Volodimir Zelenskiy ile gerçekleştirdiği telefon görüşmesinde, İHA karşıtı savunma sistemi geliştirilmesine yönelik işbirliğini ele aldı. De la Esp",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "ASELSAN TOLUN-F’den Tek Atışta 4 Vuruş",
    "link": "https://www.savunmasanayist.com/aselsan-tolun-fden-tek-atista-4-vurus/",
    "date": "2026-12-19T08:37:56Z",
    "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "ASELSAN TOLUN F’den tek sortide dört hassas vuruş",
+   "link": "https://defensehere.com/tr/aselsan-tolun-fden-tek-sortide-dort-hassas-vurus/",
+   "date": "2026-12-19T08:13:27Z",
+   "desc": "ASELSAN ‘ın TOLUN akıllı mühimmat ailesinin parçacık tesirli harp başlığına sahip varyantı TOLUN F, gerçekleştirilen test atışında dört mühimmatla aynı koordinat üzerinden planlanan atışı başarıyla gerçekleştirdi. F-16 s",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_30654.png",
+   "source": "defensehere"
+  },
+  {
+   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
+   "date": "2026-12-19T07:57:59Z",
+   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
+   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -461,7 +551,7 @@
    "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
    "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
    "date": "2026-12-19T01:48:54Z",
-   "desc": "CULPEPER, Virginia — Eighty miles away from the Capitol, where lawmakers were at risk of fumbling a decades-long streak of passing the annual defense bills, seven shovels tossed dirt into the air at L3Harris’s newest eff",
+   "desc": "Updated: Dec. 19. CULPEPER, Va. — Eighty miles away from the Capitol, where lawmakers were at risk of fumbling a decades-long streak of passing the annual defense bills, seven shovels tossed dirt into the air at L3Harris",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/large.png",
    "source": "defenseone"
   },
@@ -520,6 +610,14 @@
    "desc": "Germany is making a strong bid to upgrade its mobile warfare capabilities with two heavy-hitting munitions contracts announced this week. RTX’s Raytheon was awarded a contract valued at $1.9 billion to manufacture truck-",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
    "source": "defensenews"
+  },
+  {
+   "title": "KM Havacılık, ilk üretimini 2028’in ilk çeyreğinde gerçekleştirecek",
+   "link": "https://defensehere.com/tr/km-havacilik-ilk-uretimini-2028in-ilk-ceyreginde-gerceklestirecek/",
+   "date": "2026-12-18T20:07:21Z",
+   "desc": "Kahramanmaraş’ın savunma ve havacılık sanayisinde önemli bir üretim merkezi haline gelmesini amaçlayan KM Havacılık yatırımında çalışmalar devam ediyor. KMTSO ile TUSAŞ işbirliğinde hayata geçirilen proje kapsamında, Kah",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261218-43397366-43397365-KM_HAVACILIK_ILK_URETIMINI_2028IN_ILK_CEYREGINDE_GERCEKLESTIRMEYI_HEDEFLIYOR.jpg",
+   "source": "defensehere"
   },
   {
    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -690,6 +788,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Enforce Tac 2027 combines growth with new momentum",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
+   "date": "2026-12-18T10:10:54Z",
+   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -704,6 +810,14 @@
    "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
    "img": null,
    "source": "warontherocks"
+  },
+  {
+   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
+   "date": "2026-12-18T07:44:49Z",
+   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
+   "source": "eurosd"
   },
   {
    "title": "Almanya Ordusu’na Dev Takviye: 15 Projeye 20,7 Milyar Avro",
@@ -962,6 +1076,14 @@
    "source": "warontherocks"
   },
   {
+   "title": "Leonardo DRS Announces Restructure to Accelerate Strategic Growth",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/54995/leonardo-drs/",
+   "date": "2026-12-17T08:58:56Z",
+   "desc": "New organization aligns complementary capabilities around customer missions and strengthens operational focus Leonardo DRS, Inc. (Nasdaq: DRS) announced today a … mehr... The post Leonardo DRS Announces Restructure to Ac",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/10/leonardo-drs-logo-300x150.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
    "link": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
    "date": "2026-12-17T08:30:43Z",
@@ -1066,6 +1188,14 @@
    "source": "afmag"
   },
   {
+   "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
+   "link": "https://euro-sd.com/2026/12/news/land/54988/skyranger-35-rheinmetall/",
+   "date": "2026-12-16T19:04:24Z",
+   "desc": "Rheinmetall has received an order from an international customer for Skyranger 35 mobile air defense systems worth a high double-digit … mehr... The post Skyranger 35: Rheinmetall Delivers to International Customers appe",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/2026-12-15-rheinmetall-neuer-internationaler-kunde-skyranger-35-300x108.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
    "link": "https://www.airforce-technology.com/news/marshall-aerospace-france-c-130h/",
    "date": "2026-12-16T16:24:12Z",
@@ -1112,6 +1242,14 @@
    "desc": "Cognitive warfare moves at machine speed—through AI, disinformation, and social media manipulation. But some of the most important defenses have to be built at human speed—through trust, relationships, and communities.",
    "img": null,
    "source": "rand"
+  },
+  {
+   "title": "SK Group Makes Strategic Investment in Swarmly",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/54982/sk-group-swarmly/",
+   "date": "2026-12-16T11:23:52Z",
+   "desc": "SK Group, through its subsidiary IWI (Israel Weapon Industries), has completed a strategic investment in Swarmly, a leading European developer … mehr... The post SK Group Makes Strategic Investment in Swarmly appeared fi",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Swarmly-H12-Poseidon-credit-Swarmly-Kopie-300x170.jpg",
+   "source": "eurosd"
   },
   {
    "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
@@ -1272,14 +1410,6 @@
    "desc": "Georgia Jones, Research Analyst at the Centre for Finance and Security at RUSI, gave oral evidence to the House of Lords Liaison Committee as part of its follow-up to the 2022 report of the Fraud Act 2006 and Digital Fra",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Trump settlement gives hiring preference to federal workers laid off last year",
-   "link": "https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/",
-   "date": "2026-12-14T22:00:00Z",
-   "desc": "The Trump administration will give hiring preference to former federal employees laid off as a result of the president's February 2025 executive order, as part of a settlement in a lawsuit challenging those removals. The",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/trump_6-1/large.png",
-   "source": "defenseone"
   },
   {
    "title": "Integrated F-35 and IBCS Capability Demonstrated by Northrop Grumman and Lockheed Martin",
