@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:58:11Z",
+ "generated": "2026-12-19T19:30:40Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 176
+   "ms": 198
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 95
+   "ms": 147
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T01:48:54Z",
    "error": null,
-   "ms": 261
+   "ms": 664
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-19T14:40:00Z",
    "error": null,
-   "ms": 172
+   "ms": 139
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 68
+   "ms": 161
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-19T02:00:03Z",
+   "latest": "2026-12-19T18:04:16Z",
    "error": null,
-   "ms": 198
+   "ms": 191
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 318
+   "ms": 360
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 186
+   "ms": 176
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-19T15:00:47Z",
+   "latest": "2026-12-19T18:00:50Z",
    "error": null,
-   "ms": 1454
+   "ms": 1104
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 119
+   "ms": 96
   },
   {
    "id": "rusi",
@@ -268,15 +268,14 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 251
+   "ms": 404
   },
   {
    "id": "eurosd",
-   "status": "ok",
-   "count": 6,
-   "latest": "2026-12-19T07:57:59Z",
-   "error": null,
-   "ms": 536
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 520: <none>"
   },
   {
    "id": "savunmasanayist",
@@ -284,15 +283,14 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 843
+   "ms": 471
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-18T20:07:21Z",
-   "error": null,
-   "ms": 1914
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
@@ -307,11 +305,6 @@
    "sources": 5
   },
   {
-   "term": "NATO",
-   "n": 4,
-   "sources": 3
-  },
-  {
    "term": "Korea",
    "n": 4,
    "sources": 4
@@ -320,9 +313,46 @@
    "term": "Iran",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "F-35",
+   "n": 4,
+   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+   "link": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+   "date": "2026-12-19T18:04:16Z",
+   "desc": "The man set to be the next chairman of the House Armed Services Committee has warned that continued pursuit of the LGM-35A Sentinel intercontinental ballistic missile (ICBM) could lead to budget cuts to other programs. T",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/sentinel-program-congress-cost-fight-on-the-horizon.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "American warship opens fire with main gun in Middle East",
+   "link": "https://ukdefencejournal.org.uk/american-warship-opens-fire-with-main-gun-in-middle-east/",
+   "date": "2026-12-19T18:00:50Z",
+   "desc": "The US Navy destroyer USS Wayne E. Meyer fired its 5-inch main gun during a pre-action aim calibration exercise on 5 December while deployed to the Middle East, according to US Naval Forces Central Command . The caption ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ministers asked if Trident boats could double as attack subs",
+   "link": "https://ukdefencejournal.org.uk/ministers-asked-if-trident-boats-could-double-as-attack-subs/",
+   "date": "2026-12-19T17:00:25Z",
+   "desc": "Ministers asked in November 2006 whether Britain could use the same submarine for both the nuclear deterrent and conventional roles, and whether a deterrent available at all times would still be needed, according to Cabi",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Saab hands over first new Combat Boat 90 to Sweden",
+   "link": "https://ukdefencejournal.org.uk/saab-hands-over-first-new-combat-boat-90-to-sweden/",
+   "date": "2026-12-19T16:00:11Z",
+   "desc": "Saab has handed over the first Combat Boat 90 Capability X to the Swedish Defence Materiel Administration, which has ordered 36 of the new model, according to the company . The handover took place on 11 December at the b",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Then top US general saw Iranian bomb as inevitable",
    "link": "https://ukdefencejournal.org.uk/then-top-us-general-saw-iranian-bomb-as-inevitable/",
@@ -388,30 +418,6 @@
    "source": "ukdj"
   },
   {
-   "title": "Then Foreign Secretary called contractor gap ’embarrassing’",
-   "link": "https://ukdefencejournal.org.uk/then-foreign-secretary-called-contractor-gap-embarrassing/",
-   "date": "2026-12-19T11:00:41Z",
-   "desc": "Jack Straw, then Foreign Secretary, pressed in 2006 for the government to regulate British private military and security companies, calling the lack of controls over their overseas work a potentially embarrassing anomaly",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "MI5 ‘pressure’ encouraged BBC to scale back staff vetting",
-   "link": "https://ukdefencejournal.org.uk/mi5-pressure-encouraged-bbc-to-scale-back-staff-vetting/",
-   "date": "2026-12-19T10:49:08Z",
-   "desc": "Pressure from the Security Service forced the BBC to cut back the number and types of staff it vetted in 1960, a Cabinet Office review of the corporation’s files found, according to Cabinet Office papers released at the ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "NATO and EU meet on Russian hostile activity",
-   "link": "https://ukdefencejournal.org.uk/nato-and-eu-meet-on-russian-hostile-activity/",
-   "date": "2026-12-19T10:40:51Z",
-   "desc": "NATO and the European Union held an informal joint meeting of the North Atlantic Council and the EU’s Political and Security Committee on Russia’s malign activity on 15 December, according to NATO . The meeting was co-ch",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Brezilya 16 Adet Daha Gripen-E Savaş Uçağı Alıyor",
    "link": "https://www.savunmasanayist.com/brezilya-16-adet-daha-gripen-e-savas-ucagi-aliyor/",
    "date": "2026-12-19T10:24:22Z",
@@ -426,14 +432,6 @@
    "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
-   "date": "2026-12-19T07:57:59Z",
-   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
-   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -524,28 +522,12 @@
    "source": "defensenews"
   },
   {
-   "title": "KM Havacılık, ilk üretimini 2028’in ilk çeyreğinde gerçekleştirecek",
-   "link": "https://defensehere.com/tr/km-havacilik-ilk-uretimini-2028in-ilk-ceyreginde-gerceklestirecek/",
-   "date": "2026-12-18T20:07:21Z",
-   "desc": "Kahramanmaraş’ın savunma ve havacılık sanayisinde önemli bir üretim merkezi haline gelmesini amaçlayan KM Havacılık yatırımında çalışmalar devam ediyor. KMTSO ile TUSAŞ işbirliğinde hayata geçirilen proje kapsamında, Kah",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261218-43397366-43397365-KM_HAVACILIK_ILK_URETIMINI_2028IN_ILK_CEYREGINDE_GERCEKLESTIRMEYI_HEDEFLIYOR.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
    "date": "2026-12-18T20:00:00Z",
    "desc": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. ",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9620068-scaled-e1787768503338-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Kolombiya ve Ukrayna’dan İHA karşıtı kalkan işbirliği",
-   "link": "https://defensehere.com/tr/kolombiya-ve-ukraynadan-iha-karsiti-kalkan-isbirligi/",
-   "date": "2026-12-18T19:59:20Z",
-   "desc": "Kolombiya Cumhurbaşkanı Abelardo de la Espriella, Ukrayna Devlet Başkanı Volodimir Zelenskiy ile gerçekleştirdiği telefon görüşmesinde, İHA karşıtı savunma sistemi geliştirilmesine yönelik işbirliğini ele aldı. De la Esp",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "When high-density edge computing requires a different thermal-management approach",
@@ -564,36 +546,12 @@
    "source": "twz"
   },
   {
-   "title": "Brezilya, 16 adet daha Gripen E savaş uçağı alıyor: Toplam sipariş 52’ye yükseldi",
-   "link": "https://defensehere.com/tr/brezilya-16-adet-daha-gripen-e-savas-ucagi-aliyor-toplam-siparis-52ye-yukseldi/",
-   "date": "2026-12-18T18:04:25Z",
-   "desc": "İsveçli savunma ve havacılık şirketi Saab ile Brezilyalı havacılık şirketi Embraer , Brezilya Hava Kuvvetlerinin (FAB) savaş uçağı filosunu genişletmek amacıyla Gripen programında yeni bir aşamaya geçti. Saab, Brezilya F",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/Embraer-and-Saab-Advance-Agreement-for-production-of-additional-Gripen-fighters-2.jpeg",
-   "source": "defensehere"
-  },
-  {
    "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
    "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
    "date": "2026-12-18T17:57:06Z",
    "desc": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week that allows an operator to peer around a corner without fully exposing his body. The funding initiative Brave1 refe",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Brave1-Smart-Sight-cover.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "Almanya, Leopard tanklarının üreticisi KNDS’nin yüzde 50 hissesini 6,6 milyar avroya alıyor",
-   "link": "https://defensehere.com/tr/almanya-leopard-tanklarinin-ureticisi-kndsnin-yuzde-50-hissesini-66-milyar-avroya-aliyor/",
-   "date": "2026-12-18T17:52:35Z",
-   "desc": "Almanya federal hükümeti, Alman Kalkınma Bankası (KfW) aracılığıyla KNDS NV ‘nin yüzde 50 hissesini satın almak üzere sözleşme imzaladı. Almanya Federal Savunma Bakanlığından (BMVg) yapılan açıklamada, federal hükümet ad",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/Foto_KNDS_LEOPARD_2_A_RC_3_0_2_06d28b1f47-1024x790-1.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "BİK Genel Müdürü Çay’dan “malenformasyon” uyarısı",
-   "link": "https://defensehere.com/tr/bik-genel-muduru-caydan-malenformasyon-uyarisi/",
-   "date": "2026-12-18T17:42:20Z",
-   "desc": "Basın İlan Kurumu (BİK) Genel Müdürü Abdülkadir Çay, Ondokuz Mayıs Üniversitesi İletişim Fakültesi tarafından Samsun’da düzenlenen “Dijital Dönüşüm ve Dezenformasyon ile Mücadele” seminerinde dijitalleşmenin medya üzerin",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
@@ -610,14 +568,6 @@
    "desc": "Ukraine launched a new attack on the Kerch Bridge . The Friday morning strike briefly halted rail traffic across the key span linking occupied Crimea and Russia, according to Russian authorities. Satellite imagery circul",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Thales, Hollanda’ya ilave GM200 MM/C radarları tedarik edecek",
-   "link": "https://defensehere.com/tr/thales-hollandaya-ilave-gm200-mm-c-radarlari-tedarik-edecek/",
-   "date": "2026-12-18T17:18:15Z",
-   "desc": "Thales, Hollanda Kraliyet Hava Kuvvetlerine ilave GM200 MM/C radar sistemleri tedarik etmek üzere Hollanda Savunma Bakanlığı bünyesindeki Malzeme ve Bilgi Teknolojileri Komutanlığı (COMMIT) ile sözleşme imzaladı. Şirket,",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Boeing completes construction of MQ-28 Ghost Bat facility in Queensland",
@@ -652,14 +602,6 @@
    "source": "defensenews"
   },
   {
-   "title": "QFI, Ukrayna için 10 bin Linza 3.0 İHA’nın üretimini planlanandan önce tamamladı",
-   "link": "https://defensehere.com/tr/qfi-ukrayna-icin-10-bin-linza-3-0-ihanin-uretimini-planlanandan-once-tamamladi/",
-   "date": "2026-12-18T16:09:42Z",
-   "desc": "Quantum Systems ile Frontline Robotics’in Almanya-Ukrayna ortak girişimi Quantum Frontline Industries (QFI), Ukrayna için sipariş edilen 10 bin adet Linza 3.0 çok maksatlı insansız hava aracının üretimini 10 ayda tamamla",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
    "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
    "date": "2026-12-18T15:51:34Z",
@@ -676,36 +618,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "KONGSBERG, Kanada’nın mayın karşı tedbirleri programı için sonar sistemi tedarik edecek",
-   "link": "https://defensehere.com/tr/kongsberg-kanadanin-mayin-karsi-tedbirleri-programi-icin-sonar-sistemi-tedarik-edecek/",
-   "date": "2026-12-18T15:30:44Z",
-   "desc": "KONGSBERG, Dominion Dynamics tarafından Kanada Kraliyet Donanması için geliştirilen insansız mayın karşı tedbirleri sisteminde kullanılacak HISAS2020 sentetik açıklıklı sonar ve diğer sensörlerin tedarikçisi olarak belir",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Bayraktar TB2, 1,5 milyon uçuş saatini tamamladı",
-   "link": "https://defensehere.com/tr/bayraktar-tb2-15-milyon-ucus-saatini-tamamladi/",
-   "date": "2026-12-18T15:21:49Z",
-   "desc": "Türkiye’nin ilk milli silahlı insansız hava aracı (SİHA) Bayraktar TB2, 2014 yılında envantere girmesinden bu yana 1,5 milyon uçuş saatini aştı. Baykar tarafından yapılan açıklamada, farklı coğrafyalarda ve zorlu harekât",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
    "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
    "date": "2026-12-18T15:09:00Z",
    "desc": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/11/AUKUS-Combat-Systems-Collaborative-Team-MoU-Signing-2-scaled-e1762352398790-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Alman savunma şirketi Rheinmetall, ABD’de tersane kurmak için mutabakat zaptı imzaladı",
-   "link": "https://defensehere.com/tr/alman-savunma-sirketi-rheinmetall-abdde-tersane-kurmak-icin-mutabakat-zapti-imzaladi/",
-   "date": "2026-12-18T15:06:57Z",
-   "desc": "Alman savunma sanayisi şirketi Rheinmetall, ABD’deki iştiraki American Rheinmetall aracılığıyla Florida eyaletinde faaliyet gösteren liman işletmecisi Port Tampa Bay ortaklığında yeni bir tersane kurmayı planlıyor. Düsse",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Brazil to buy 16 more Gripens in $2.1B deal",
@@ -772,14 +690,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Enforce Tac 2027 combines growth with new momentum",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
-   "date": "2026-12-18T10:10:54Z",
-   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -794,14 +704,6 @@
    "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
-   "date": "2026-12-18T07:44:49Z",
-   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Almanya Ordusu’na Dev Takviye: 15 Projeye 20,7 Milyar Avro",
@@ -1060,14 +962,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Leonardo DRS Announces Restructure to Accelerate Strategic Growth",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/54995/leonardo-drs/",
-   "date": "2026-12-17T08:58:56Z",
-   "desc": "New organization aligns complementary capabilities around customer missions and strengthens operational focus Leonardo DRS, Inc. (Nasdaq: DRS) announced today a … mehr... The post Leonardo DRS Announces Restructure to Ac",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/10/leonardo-drs-logo-300x150.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
    "link": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
    "date": "2026-12-17T08:30:43Z",
@@ -1164,28 +1058,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost",
-   "link": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost",
-   "date": "2026-12-16T21:01:52Z",
-   "desc": "The U.S. Air Force has finished restructuring its plans for the LGM-35A Sentinel intercontinental ballistic missile (ICBM), a process that took roughly two years. The stated total topline cost estimate for the entire pro",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/sentinel-restructure-complete.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Sentinel ICBM Costs Rise as Air Force Restructures Program",
    "link": "https://www.airandspaceforces.com/sentinel-icbm-cost-up-air-force-program-restructure/",
    "date": "2026-12-16T20:52:39Z",
    "desc": "The Air Force now expects its next-generation intercontinental ballistic missile, the LGM-35A Sentinel , to cost anywhere from $155 billion to $185 billion following a major restructuring of the program. Air Force Gen. D",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/09/260914-F-AF000-1003-900x600.jpeg",
    "source": "afmag"
-  },
-  {
-   "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
-   "link": "https://euro-sd.com/2026/12/news/land/54988/skyranger-35-rheinmetall/",
-   "date": "2026-12-16T19:04:24Z",
-   "desc": "Rheinmetall has received an order from an international customer for Skyranger 35 mobile air defense systems worth a high double-digit … mehr... The post Skyranger 35: Rheinmetall Delivers to International Customers appe",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/2026-12-15-rheinmetall-neuer-internationaler-kunde-skyranger-35-300x108.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
@@ -1234,14 +1112,6 @@
    "desc": "Cognitive warfare moves at machine speed—through AI, disinformation, and social media manipulation. But some of the most important defenses have to be built at human speed—through trust, relationships, and communities.",
    "img": null,
    "source": "rand"
-  },
-  {
-   "title": "SK Group Makes Strategic Investment in Swarmly",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/54982/sk-group-swarmly/",
-   "date": "2026-12-16T11:23:52Z",
-   "desc": "SK Group, through its subsidiary IWI (Israel Weapon Industries), has completed a strategic investment in Swarmly, a leading European developer … mehr... The post SK Group Makes Strategic Investment in Swarmly appeared fi",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Swarmly-H12-Poseidon-credit-Swarmly-Kopie-300x170.jpg",
-   "source": "eurosd"
   },
   {
    "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
