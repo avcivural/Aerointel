@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:14:05Z",
+ "generated": "2026-12-19T15:58:11Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 190
+   "ms": 176
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 141
+   "ms": 95
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-19T01:48:54Z",
    "error": null,
-   "ms": 336
+   "ms": 261
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-19T03:04:06Z",
+   "latest": "2026-12-19T14:40:00Z",
    "error": null,
-   "ms": 2583
+   "ms": 172
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 126
+   "ms": 68
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T02:00:03Z",
    "error": null,
-   "ms": 370
+   "ms": 198
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 321
+   "ms": 318
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 239
+   "ms": 186
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-19T11:00:41Z",
+   "latest": "2026-12-19T15:00:47Z",
    "error": null,
-   "ms": 1082
+   "ms": 1454
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 169
+   "ms": 119
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 495
+   "ms": 251
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-19T07:57:59Z",
    "error": null,
-   "ms": 508
+   "ms": 536
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 759
+   "ms": 843
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-18T20:07:21Z",
    "error": null,
-   "ms": 1611
+   "ms": 1914
   }
  ],
  "trending": [
@@ -303,13 +303,8 @@
   },
   {
    "term": "Europe",
-   "n": 5,
-   "sources": 4
-  },
-  {
-   "term": "Pentagon",
-   "n": 4,
-   "sources": 4
+   "n": 6,
+   "sources": 5
   },
   {
    "term": "NATO",
@@ -320,9 +315,78 @@
    "term": "Korea",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Iran",
+   "n": 4,
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Then top US general saw Iranian bomb as inevitable",
+   "link": "https://ukdefencejournal.org.uk/then-top-us-general-saw-iranian-bomb-as-inevitable/",
+   "date": "2026-12-19T15:00:47Z",
+   "desc": "General Peter Pace, then America’s most senior officer, told Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, in 2006 that the Pentagon had no appetite for striking Iran and an Iranian bomb was inevit",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report",
+   "link": "https://www.airandspaceforces.com/readiness-rates-key-air-force-fleets-down-14-percent/",
+   "date": "2026-12-19T14:40:00Z",
+   "desc": "Mission capable rates for a large portion of the Air Force’s aircraft fleets declined considerably over the last decade, government auditors said in a new report, reinforcing concerns over the military’s ability to keep ",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/F-35-CENTCOM-sunset-900x600.jpeg",
+   "source": "afmag"
+  },
+  {
+   "title": "American troops call in air strike on Scottish island",
+   "link": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/",
+   "date": "2026-12-19T14:26:08Z",
+   "desc": "US Army Green Berets and British soldiers have called in live air strikes on Garvie Island, off Cape Wrath in the far north-west of Scotland, during joint close air support training that included RAF Typhoons, the UK Def",
+   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10147944.jpg",
+   "source": "ukdj"
+  },
+  {
+   "title": "US Navy warship ‘opens fire’ off coast of Europe",
+   "link": "https://ukdefencejournal.org.uk/us-navy-warship-opens-fire-off-coast-of-europe/",
+   "date": "2026-12-19T14:17:45Z",
+   "desc": "The US Navy destroyer USS Delbert D. Black fired its Mark 38 machine gun during a live-fire exercise on 15 December while deployed in the 6th Fleet area of operations, according to the US Navy . The caption issued with t",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Challenger suspension upgrade to run into the thirties",
+   "link": "https://ukdefencejournal.org.uk/challenger-suspension-upgrade-to-run-into-the-thirties/",
+   "date": "2026-12-19T14:00:36Z",
+   "desc": "New Hydrogas suspension will be fitted to every Challenger-based vehicle in the Army, including the Titan bridgelayer, Trojan engineer vehicle and recovery vehicle, by 31 March 2032, according to an answer given in Parli",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Then Home Secretary urged no assumptions on Litvinenko",
+   "link": "https://ukdefencejournal.org.uk/then-home-secretary-urged-no-assumptions-on-litvinenko/",
+   "date": "2026-12-19T13:00:45Z",
+   "desc": "John Reid, then Home Secretary, told Cabinet a week after Alexander Litvinenko died that ministers should make no assumptions about his death, and that polonium-210 reached Britain from the US, which imported it from Rus",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Army joins cyber direct entry scheme for first time",
+   "link": "https://ukdefencejournal.org.uk/army-joins-cyber-direct-entry-scheme-for-first-time/",
+   "date": "2026-12-19T12:43:10Z",
+   "desc": "The British Army has joined the Cyber Direct Entry Scheme for the first time, with seven soldiers among the 25 recruits in its second tranche, after 26 Royal Navy and Royal Air Force specialists completed the first, acco",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Two men jailed for spying for Iran’s Revolutionary Guards",
+   "link": "https://ukdefencejournal.org.uk/two-men-jailed-for-spying-for-irans-revolutionary-guards/",
+   "date": "2026-12-19T12:00:25Z",
+   "desc": "Two men convicted of spying on two journalists and a lawyer in the UK on behalf of Iran’s Islamic Revolutionary Guard Corps have been jailed for a combined 13 years, according to the Metropolitan Police . Mostafa Sepahva",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Then Foreign Secretary called contractor gap ’embarrassing’",
    "link": "https://ukdefencejournal.org.uk/then-foreign-secretary-called-contractor-gap-embarrassing/",
@@ -556,14 +620,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Cabinet wanted next deterrent ‘totally independent’ of US",
-   "link": "https://ukdefencejournal.org.uk/cabinet-wanted-next-deterrent-totally-independent-of-us/",
-   "date": "2026-12-18T16:38:51Z",
-   "desc": "Cabinet heard in November 2006 that any American hardware bought to replace Britain’s nuclear deterrent had to be totally independent, as Washington had not welcomed Britain’s first bomb, according to Cabinet minutes rel",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Boeing completes construction of MQ-28 Ghost Bat facility in Queensland",
    "link": "https://www.airforce-technology.com/news/boeing-australia-mq-28/",
    "date": "2026-12-18T16:37:50Z",
@@ -652,28 +708,12 @@
    "source": "defensehere"
   },
   {
-   "title": "Sweden’s French-designed frigates to get Bofors guns",
-   "link": "https://ukdefencejournal.org.uk/swedens-french-designed-frigates-to-get-bofors-guns/",
-   "date": "2026-12-18T15:00:11Z",
-   "desc": "BAE Systems has been awarded a contract by Naval Group for eight naval gun systems for Sweden’s new Luleå-class frigates, made up of four Bofors 57Mk3 and four Bofors 40Mk4 mounts, enough for one of each on every ship in",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Brazil to buy 16 more Gripens in $2.1B deal",
    "link": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
    "date": "2026-12-18T14:16:29Z",
    "desc": "The new contract amendment boosts Brazil’s total Gripen order to 52 fighters, with deliveries now set to extend until 2036.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/sweden-brazil-1-scaled-e1780589556778-1024x575.jpeg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Precision Strike Missile buy approved by UK",
-   "link": "https://ukdefencejournal.org.uk/precision-strike-missile-buy-approved-by-uk/",
-   "date": "2026-12-18T14:00:01Z",
-   "desc": "The Ministry of Defence has approved the procurement programme for the Precision Strike Missile, the long-range weapon the British Army plans to fire from its upgraded M270 rocket launchers, according to an answer given ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
@@ -700,30 +740,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Pentagon warned Britain off lobbying for Rolls-Royce engine",
-   "link": "https://ukdefencejournal.org.uk/pentagon-warned-britain-off-lobbying-for-rolls-royce-engine/",
-   "date": "2026-12-18T13:24:18Z",
-   "desc": "The Pentagon warned Britain in 2006 that lobbying to save the Rolls-Royce and General Electric F136 engine for the F-35 would not be well received, months after Rolls-Royce asked Tony Blair to raise it with George W Bush",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Britain eyed Rafale and naval Typhoon if F-35B was axed",
-   "link": "https://ukdefencejournal.org.uk/britain-eyed-rafale-and-naval-typhoon-if-f-35b-was-axed/",
-   "date": "2026-12-18T13:15:03Z",
-   "desc": "Britain identified the French Rafale and a marinised Typhoon as possible alternatives if the short take-off and vertical landing F-35B was cancelled, while warning they would mean less capability, delay and higher cost, ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "UK weighs larger Schiebel drone for submarine hunting",
-   "link": "https://ukdefencejournal.org.uk/uk-weighs-larger-schiebel-drone-for-submarine-hunting/",
-   "date": "2026-12-18T13:00:07Z",
-   "desc": "The Royal Navy is assessing the larger Schiebel S-300 uncrewed helicopter, which the government says offers potential benefits including extended maritime surveillance and anti-submarine warfare capability, according to ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "South Korea bets big on unmanned weaponry in standoff with the North",
    "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
    "date": "2026-12-18T12:57:56Z",
@@ -738,14 +754,6 @@
    "desc": "Boeing completed a new 10,000 square meters MQ-28 Production Facility in Australia, where production of the Ghost Bat is planned to begin in early 2027. Boeing Australia has announced on Dec. 17, 2026 , the completion of",
    "img": "https://theaviationist.com/wp-content/uploads/2026/07/9774108.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "No date for restarting exercises cut this year",
-   "link": "https://ukdefencejournal.org.uk/no-date-for-restarting-exercises-cut-this-year/",
-   "date": "2026-12-18T12:00:26Z",
-   "desc": "The Ministry of Defence has not said when training exercises cancelled this year because of financial pressures will restart, telling Parliament instead that thousands of exercises have taken place this year and will nex",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
@@ -1266,14 +1274,6 @@
    "desc": "SIMI VALLEY, Calif.— The Army is now processing its foreign weapons sales requests about three times faster than it was previously, thanks to a digital live-data tool and the service’s storied “night court” audits. “We h",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/15/9563749/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
-   "link": "https://www.airandspaceforces.com/hegseth-announces-sweeping-expansion-pentagons-drone-dominance-effort/",
-   "date": "2026-12-16T00:25:04Z",
-   "desc": "RESTON, Va.— The Pentagon is planning to focus its unmanned systems effort on eight different types of drones, Secretary of Defense Pete Hegseth told defense industry executives here Dec. 15. The aim is to dramatically e",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/09/HegsethStateoftheForce-4-of-8-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "Recording: RUSI/Atlantic Council Cloud Sovereignty",
