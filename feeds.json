@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:33:27Z",
+ "generated": "2026-12-20T07:22:54Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 322
+   "ms": 330
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 128
+   "ms": 116
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 500
+   "ms": 439
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-19T14:40:00Z",
    "error": null,
-   "ms": 258
+   "ms": 244
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 162
+   "ms": 83
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T18:04:16Z",
    "error": null,
-   "ms": 355
+   "ms": 157
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 339
+   "ms": 344
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 156
+   "ms": 206
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-19T18:00:50Z",
    "error": null,
-   "ms": 1617
+   "ms": 1427
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 138
+   "ms": 140
   },
   {
    "id": "rusi",
@@ -268,15 +268,14 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 305
+   "ms": 119
   },
   {
    "id": "eurosd",
-   "status": "ok",
-   "count": 6,
-   "latest": "2026-12-19T07:57:59Z",
-   "error": null,
-   "ms": 248
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 520: <none>"
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +283,7 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 808
+   "ms": 893
   },
   {
    "id": "defensehere",
@@ -292,7 +291,7 @@
    "count": 10,
    "latest": "2026-12-19T17:37:01Z",
    "error": null,
-   "ms": 1697
+   "ms": 2441
   }
  ],
  "trending": [
@@ -307,19 +306,19 @@
    "sources": 5
   },
   {
-   "term": "Raytheon",
-   "n": 4,
-   "sources": 4
-  },
-  {
-   "term": "Patriot",
-   "n": 4,
-   "sources": 4
-  },
-  {
    "term": "Korea",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Iran",
+   "n": 4,
+   "sources": 4
+  },
+  {
+   "term": "F-35",
+   "n": 4,
+   "sources": 2
   }
  ],
  "items": [
@@ -514,14 +513,6 @@
    "desc": "ASELSAN ‘ın TOLUN akıllı mühimmat ailesinin parçacık tesirli harp başlığına sahip varyantı TOLUN F, gerçekleştirilen test atışında dört mühimmatla aynı koordinat üzerinden planlanan atışı başarıyla gerçekleştirdi. F-16 s",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_30654.png",
    "source": "defensehere"
-  },
-  {
-   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
-   "date": "2026-12-19T07:57:59Z",
-   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
-   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -788,14 +779,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Enforce Tac 2027 combines growth with new momentum",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
-   "date": "2026-12-18T10:10:54Z",
-   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -810,14 +793,6 @@
    "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
-   "date": "2026-12-18T07:44:49Z",
-   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Almanya Ordusu’na Dev Takviye: 15 Projeye 20,7 Milyar Avro",
@@ -1076,14 +1051,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Leonardo DRS Announces Restructure to Accelerate Strategic Growth",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/54995/leonardo-drs/",
-   "date": "2026-12-17T08:58:56Z",
-   "desc": "New organization aligns complementary capabilities around customer missions and strengthens operational focus Leonardo DRS, Inc. (Nasdaq: DRS) announced today a … mehr... The post Leonardo DRS Announces Restructure to Ac",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/10/leonardo-drs-logo-300x150.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
    "link": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
    "date": "2026-12-17T08:30:43Z",
@@ -1188,14 +1155,6 @@
    "source": "afmag"
   },
   {
-   "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
-   "link": "https://euro-sd.com/2026/12/news/land/54988/skyranger-35-rheinmetall/",
-   "date": "2026-12-16T19:04:24Z",
-   "desc": "Rheinmetall has received an order from an international customer for Skyranger 35 mobile air defense systems worth a high double-digit … mehr... The post Skyranger 35: Rheinmetall Delivers to International Customers appe",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/2026-12-15-rheinmetall-neuer-internationaler-kunde-skyranger-35-300x108.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
    "link": "https://www.airforce-technology.com/news/marshall-aerospace-france-c-130h/",
    "date": "2026-12-16T16:24:12Z",
@@ -1242,14 +1201,6 @@
    "desc": "Cognitive warfare moves at machine speed—through AI, disinformation, and social media manipulation. But some of the most important defenses have to be built at human speed—through trust, relationships, and communities.",
    "img": null,
    "source": "rand"
-  },
-  {
-   "title": "SK Group Makes Strategic Investment in Swarmly",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/54982/sk-group-swarmly/",
-   "date": "2026-12-16T11:23:52Z",
-   "desc": "SK Group, through its subsidiary IWI (Israel Weapon Industries), has completed a strategic investment in Swarmly, a leading European developer … mehr... The post SK Group Makes Strategic Investment in Swarmly appeared fi",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Swarmly-H12-Poseidon-credit-Swarmly-Kopie-300x170.jpg",
-   "source": "eurosd"
   },
   {
    "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
