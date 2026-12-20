@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:36:44Z",
+ "generated": "2026-12-20T18:04:25Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 336
+   "ms": 143
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 177
+   "ms": 110
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 520
+   "ms": 140
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-20T13:00:00Z",
    "error": null,
-   "ms": 296
+   "ms": 192
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 116
+   "ms": 86
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T18:04:16Z",
    "error": null,
-   "ms": 363
+   "ms": 131
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 464
+   "ms": 122
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 297
+   "ms": 216
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-20T13:00:03Z",
+   "latest": "2026-12-20T16:00:57Z",
    "error": null,
-   "ms": 1435
+   "ms": 935
   },
   {
    "id": "aviationist",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 301
+   "ms": 280
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-20T07:57:36Z",
    "error": null,
-   "ms": 531
+   "ms": 371
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 460
+   "ms": 325
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-20T09:02:12Z",
    "error": null,
-   "ms": 1771
+   "ms": 1308
   }
  ],
  "trending": [
@@ -323,6 +323,38 @@
   }
  ],
  "items": [
+  {
+   "title": "National cadet joining portal due by end of next year",
+   "link": "https://ukdefencejournal.org.uk/national-cadet-joining-portal-due-by-end-of-next-year/",
+   "date": "2026-12-20T16:00:57Z",
+   "desc": "A single national joining portal for the Cadet Forces is due to be introduced by the end of 2027, as some units operate waiting lists where demand for places exceeds supply, according to an answer given in Parliament. St",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ministers weighed two-year delay to new aircraft carriers",
+   "link": "https://ukdefencejournal.org.uk/ministers-weighed-two-year-delay-to-new-aircraft-carriers/",
+   "date": "2026-12-20T16:00:57Z",
+   "desc": "The Ministry of Defence looked at delaying Britain’s new aircraft carriers by two years in 2005 to save £90 million, but warned the pause would strip industry of the skills to restart them, according to papers released a",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Then Defence Secretary Reid sought opt-out for Navy repairs",
+   "link": "https://ukdefencejournal.org.uk/then-defence-secretary-reid-sought-opt-out-for-navy-repairs/",
+   "date": "2026-12-20T15:00:09Z",
+   "desc": "John Reid asked for the Royal Navy’s surface warship repair work to be taken out of British and European competition law in 2006, after legal counsel advised that the alliance he wanted to create would restrict competiti",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Defence has thirty-three open contracts for air drones",
+   "link": "https://ukdefencejournal.org.uk/defence-has-thirty-three-open-contracts-for-air-drones/",
+   "date": "2026-12-20T14:00:59Z",
+   "desc": "The Ministry of Defence has 33 open contracts for the supply, development and maintenance of uncrewed aerial systems, with a combined value of almost £1.5 billion, according to an answer given in Parliament. The question",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Then PM Blair wanted to host US missile defence site",
    "link": "https://ukdefencejournal.org.uk/then-pm-blair-wanted-to-host-us-missile-defence-site/",
@@ -412,36 +444,12 @@
    "source": "twz"
   },
   {
-   "title": "American warship opens fire with main gun in Middle East",
-   "link": "https://ukdefencejournal.org.uk/american-warship-opens-fire-with-main-gun-in-middle-east/",
-   "date": "2026-12-19T18:00:50Z",
-   "desc": "The US Navy destroyer USS Wayne E. Meyer fired its 5-inch main gun during a pre-action aim calibration exercise on 5 December while deployed to the Middle East, according to US Naval Forces Central Command . The caption ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "ABD Donanması’na Virginia sınıfı yeni denizaltı: USS Arkansas teslim edildi",
    "link": "https://defensehere.com/tr/abd-donanmasina-virginia-sinifi-yeni-denizalti-uss-arkansas-teslim-edildi/",
    "date": "2026-12-19T17:37:01Z",
    "desc": "ABD savunma sanayisi şirketi HII ‘nin Newport News Gemi İnşa (NNS) bölümü, Virginia sınıfı nükleer tahrikli taarruz denizaltısı USS Arkansas’ı (SSN 800) ABD Donanması’na teslim etti. Teslimat, denizaltının bu ayın başlar",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/DCS_26_262_453_95732bdb0f.webp",
    "source": "defensehere"
-  },
-  {
-   "title": "Ministers asked if Trident boats could double as attack subs",
-   "link": "https://ukdefencejournal.org.uk/ministers-asked-if-trident-boats-could-double-as-attack-subs/",
-   "date": "2026-12-19T17:00:25Z",
-   "desc": "Ministers asked in November 2006 whether Britain could use the same submarine for both the nuclear deterrent and conventional roles, and whether a deterrent available at all times would still be needed, according to Cabi",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Saab hands over first new Combat Boat 90 to Sweden",
-   "link": "https://ukdefencejournal.org.uk/saab-hands-over-first-new-combat-boat-90-to-sweden/",
-   "date": "2026-12-19T16:00:11Z",
-   "desc": "Saab has handed over the first Combat Boat 90 Capability X to the Swedish Defence Materiel Administration, which has ordered 36 of the new model, according to the company . The handover took place on 11 December at the b",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Raytheon, Almanya için 1,9 milyar dolarlık Patriot sistemleri üretecek",
@@ -466,14 +474,6 @@
    "desc": "Saab, Moldova’ya kısa menzilli hava savunma sistemleri tedarik etmek üzere Estonya Savunma Yatırımları Merkezi ile yaklaşık 300 milyon İsveç kronu değerinde bir sözleşme imzaladı. Saab’ın basın açıklamasına göre teslimat",
    "img": null,
    "source": "defensehere"
-  },
-  {
-   "title": "Then top US general saw Iranian bomb as inevitable",
-   "link": "https://ukdefencejournal.org.uk/then-top-us-general-saw-iranian-bomb-as-inevitable/",
-   "date": "2026-12-19T15:00:47Z",
-   "desc": "General Peter Pace, then America’s most senior officer, told Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, in 2006 that the Pentagon had no appetite for striking Iran and an Iranian bomb was inevit",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "ASFAT, PANTER 8×8’in zorlu arazi koşullarındaki performansını paylaştı",
