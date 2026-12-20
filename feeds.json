@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:04:25Z",
+ "generated": "2026-12-20T21:49:18Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 143
+   "ms": 333
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 110
+   "ms": 155
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 140
+   "ms": 546
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-20T13:00:00Z",
    "error": null,
-   "ms": 192
+   "ms": 313
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 86
+   "ms": 167
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-19T18:04:16Z",
+   "latest": "2026-12-20T18:54:33Z",
    "error": null,
-   "ms": 131
+   "ms": 351
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 122
+   "ms": 565
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 216
+   "ms": 416
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-20T16:00:57Z",
+   "latest": "2026-12-20T19:42:09Z",
    "error": null,
-   "ms": 935
+   "ms": 1543
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 97
+   "ms": 113
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 280
+   "ms": 174
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-20T07:57:36Z",
    "error": null,
-   "ms": 371
+   "ms": 245
   },
   {
    "id": "savunmasanayist",
@@ -284,26 +284,21 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 325
+   "ms": 818
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-20T09:02:12Z",
+   "latest": "2026-12-20T19:05:53Z",
    "error": null,
-   "ms": 1308
+   "ms": 1764
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
    "n": 6,
-   "sources": 3
-  },
-  {
-   "term": "F-35",
-   "n": 5,
    "sources": 3
   },
   {
@@ -320,9 +315,54 @@
    "term": "Patriot",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Korea",
+   "n": 4,
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "YouTubers claim to have hid tracker aboard British aircraft carrier",
+   "link": "https://ukdefencejournal.org.uk/youtubers-claim-to-have-hid-tracker-aboard-british-aircraft-carrier/",
+   "date": "2026-12-20T19:42:09Z",
+   "desc": "An Australian comedy duo has claimed in a satirical YouTube video that they hid a tracking device aboard HMS Prince of Wales during the carrier’s visit to Darwin last year, according to the video , which was published on",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "ABD’de 2027 savunma bütçesine Kongre engeli",
+   "link": "https://defensehere.com/tr/abdde-2027-savunma-butcesine-kongre-engeli/",
+   "date": "2026-12-20T19:05:53Z",
+   "desc": "ABD Senatosu, 2027 Ulusal Savunma Yetkilendirme Yasası’nın (NDAA) görüşmelerine başlanması için gerekli oy sayısına ulaşamadı. Yaklaşık 1,15 trilyon dolarlık savunma bütçesi, Temsilciler Meclisi’ndeki ret kararının ardın",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+   "link": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+   "date": "2026-12-20T18:54:33Z",
+   "desc": "Significant new aviation developments regularly emerge in China in December , especially around the 26th , which is the birthday of Mao Zedong, the founder of the People’s Republic. The tradition may have started a littl",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Türkiye’nin hava yolu sektörüne 24 yılda 35,1 milyar dolarlık yatırım",
+   "link": "https://defensehere.com/tr/turkiyenin-hava-yolu-sektorune-24-yilda-351-milyar-dolarlik-yatirim/",
+   "date": "2026-12-20T18:18:04Z",
+   "desc": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye’nin 2003 yılından bugüne hava yolu sektörüne 35,1 milyar dolar yatırım yaptığını açıkladı. Türkiye’nin uluslararası uçuş ağının 175 ülkeye ulaştığını belirten Ural",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/images-1.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "HAVELSAN’a 2026 Kurumsal Yönetişim Ödülleri’nde iki ödül",
+   "link": "https://defensehere.com/tr/havelsana-2026-kurumsal-yonetisim-odullerinde-iki-odul/",
+   "date": "2026-12-20T18:09:35Z",
+   "desc": "HAVELSAN , 2026 Kurumsal Yönetişim Ödülleri’nde veri ve teknoloji yönetişimi alanlarında iki ödüle layık görüldü. Şirket tarafından yapılan açıklamaya göre HAVELSAN’ın geliştirdiği ORION, Yılın En İyi Veri Yönetişimi Uyg",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZ_e4bWXsAE49sO.webp",
+   "source": "defensehere"
+  },
   {
    "title": "National cadet joining portal due by end of next year",
    "link": "https://ukdefencejournal.org.uk/national-cadet-joining-portal-due-by-end-of-next-year/",
@@ -354,6 +394,14 @@
    "desc": "The Ministry of Defence has 33 open contracts for the supply, development and maintenance of uncrewed aerial systems, with a combined value of almost £1.5 billion, according to an answer given in Parliament. The question",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "Singapur’un ilk F-35B savaş uçağı üretim hattından çıktı",
+   "link": "https://defensehere.com/tr/singapurun-ilk-f-35b-savas-ucagi-uretim-hattindan-cikti/",
+   "date": "2026-12-20T13:15:15Z",
+   "desc": "Singapur’un envanterine katılacak ilk F-35B savaş uçağı, ABD’nin Teksas eyaletindeki Lockheed Martin tesislerinde düzenlenen törenle tanıtıldı. Singapur, toplam 4,059 milyar dolarlık program kapsamında 12 adet F-35B ve 8",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZ6slZwWoAExGCu.jpeg",
+   "source": "defensehere"
   },
   {
    "title": "Then PM Blair wanted to host US missile defence site",
@@ -408,14 +456,6 @@
    "link": "https://ukdefencejournal.org.uk/ministers-voiced-unease-as-bae-sold-its-airbus-stake/",
    "date": "2026-12-20T09:00:51Z",
    "desc": "Ministers tried to use BAE Systems’ sale of its 20% stake in Airbus in 2006 to win guarantees for Airbus jobs in Britain, including a government nominee on the board of its parent company EADS, according to papers releas",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Then Defence Secretary Reid urged to press Rumsfeld on F-35",
-   "link": "https://ukdefencejournal.org.uk/then-defence-secretary-reid-urged-to-press-rumsfeld-on-f-35/",
-   "date": "2026-12-20T08:00:49Z",
-   "desc": "Bill Jeffrey, the Ministry of Defence’s top civil servant, urged John Reid, then Defence Secretary, in 2006 to make a strong pitch to Donald Rumsfeld on the F-35, warning Britain could not commit without assurances on ac",
    "img": null,
    "source": "ukdj"
   },
@@ -484,14 +524,6 @@
    "source": "defensehere"
   },
   {
-   "title": "P550 İHA’sının açık sistem mimarisi bağımsız testlerle doğrulandı",
-   "link": "https://defensehere.com/tr/p550-ihasinin-acik-sistem-mimarisi-bagimsiz-testlerle-dogrulandi/",
-   "date": "2026-12-19T14:48:06Z",
-   "desc": "AeroVironment’ın (AV) elektrikli dikey kalkış ve iniş (eVTOL) kabiliyetine sahip P550 insansız hava sistemi, ABD Kara Kuvvetlerinin Uzun Menzilli Keşif (LRR) programı kapsamında Modüler Açık Sistemler Yaklaşımı’na (MOSA)",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report",
    "link": "https://www.airandspaceforces.com/readiness-rates-key-air-force-fleets-down-14-percent/",
    "date": "2026-12-19T14:40:00Z",
@@ -508,36 +540,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Almanya’da AB misyonu kapsamında eğitilen Ukraynalı asker sayısı 30 bini aştı",
-   "link": "https://defensehere.com/tr/almanyada-ab-misyonu-kapsaminda-egitilen-ukraynali-asker-sayisi-30-bini-asti/",
-   "date": "2026-12-19T09:36:26Z",
-   "desc": "Almanya’da Avrupa Birliği (AB) Ukrayna Askeri Yardım Misyonu (EUMAM Ukraine) kapsamında bugüne kadar 30 binden fazla Ukraynalı askere eğitim verildi. Alman Silahlı Kuvvetlerinin (Bundeswehr) Özel Eğitim Komutanlığından y",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Kolombiya ve Ukrayna’dan İHA karşıtı kalkan işbirliği",
-   "link": "https://defensehere.com/tr/kolombiya-ve-ukraynadan-iha-karsiti-kalkan-isbirligi/",
-   "date": "2026-12-19T08:41:39Z",
-   "desc": "Kolombiya Cumhurbaşkanı Abelardo de la Espriella, Ukrayna Devlet Başkanı Volodimir Zelenskiy ile gerçekleştirdiği telefon görüşmesinde, İHA karşıtı savunma sistemi geliştirilmesine yönelik işbirliğini ele aldı. De la Esp",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "ASELSAN TOLUN-F’den Tek Atışta 4 Vuruş",
    "link": "https://www.savunmasanayist.com/aselsan-tolun-fden-tek-atista-4-vurus/",
    "date": "2026-12-19T08:37:56Z",
    "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "ASELSAN TOLUN F’den tek sortide dört hassas vuruş",
-   "link": "https://defensehere.com/tr/aselsan-tolun-fden-tek-sortide-dort-hassas-vurus/",
-   "date": "2026-12-19T08:13:27Z",
-   "desc": "ASELSAN ‘ın TOLUN akıllı mühimmat ailesinin parçacık tesirli harp başlığına sahip varyantı TOLUN F, gerçekleştirilen test atışında dört mühimmatla aynı koordinat üzerinden planlanan atışı başarıyla gerçekleştirdi. F-16 s",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_30654.png",
-   "source": "defensehere"
   },
   {
    "title": "Raytheon Supplies Mobile Patriot Units to Germany",
@@ -1146,14 +1154,6 @@
    "desc": "26 year old 2nd Lt. Alejandro Muniz applied to be discharged from the U.S. Air Force in May 2026 citing moral objections to the U.S.-Iran conflict, a request which was finally approved by SECAF on Dec. 15. Becoming the f",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/usafconscientiousobjector_1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
-   "link": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
-   "date": "2026-12-17T00:36:33Z",
-   "desc": "The U.S. Army is exploring options for roll-on/roll-off systems to provide oxygen to MV-75 Cheyenne II tiltrotor crews. The service is interested in this capability specifically to expand options for MV-75 self-deploymen",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/mv-75-supplemental-oxygen-long-distance-self-deployment.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "The Utility of a Cyber Force",
