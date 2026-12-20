@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:22:54Z",
+ "generated": "2026-12-20T13:36:44Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 330
+   "ms": 336
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 116
+   "ms": 177
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 439
+   "ms": 520
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-19T14:40:00Z",
+   "latest": "2026-12-20T13:00:00Z",
    "error": null,
-   "ms": 244
+   "ms": 296
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 83
+   "ms": 116
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T18:04:16Z",
    "error": null,
-   "ms": 157
+   "ms": 363
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 344
+   "ms": 464
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 206
+   "ms": 297
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-19T18:00:50Z",
+   "latest": "2026-12-20T13:00:03Z",
    "error": null,
-   "ms": 1427
+   "ms": 1435
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 140
+   "ms": 97
   },
   {
    "id": "rusi",
@@ -268,14 +268,15 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 119
+   "ms": 301
   },
   {
    "id": "eurosd",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "HTTPError: HTTP Error 520: <none>"
+   "status": "ok",
+   "count": 6,
+   "latest": "2026-12-20T07:57:36Z",
+   "error": null,
+   "ms": 531
   },
   {
    "id": "savunmasanayist",
@@ -283,15 +284,15 @@
    "count": 10,
    "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 893
+   "ms": 460
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-19T17:37:01Z",
+   "latest": "2026-12-20T09:02:12Z",
    "error": null,
-   "ms": 2441
+   "ms": 1771
   }
  ],
  "trending": [
@@ -301,27 +302,99 @@
    "sources": 3
   },
   {
-   "term": "Europe",
-   "n": 6,
-   "sources": 5
-  },
-  {
-   "term": "Korea",
-   "n": 4,
-   "sources": 4
-  },
-  {
-   "term": "Iran",
-   "n": 4,
-   "sources": 4
-  },
-  {
    "term": "F-35",
+   "n": 5,
+   "sources": 3
+  },
+  {
+   "term": "Europe",
+   "n": 5,
+   "sources": 4
+  },
+  {
+   "term": "Raytheon",
    "n": 4,
-   "sources": 2
+   "sources": 4
+  },
+  {
+   "term": "Patriot",
+   "n": 4,
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Then PM Blair wanted to host US missile defence site",
+   "link": "https://ukdefencejournal.org.uk/then-pm-blair-wanted-to-host-us-missile-defence-site/",
+   "date": "2026-12-20T13:00:03Z",
+   "desc": "Tony Blair, then Prime Minister, concluded in March 2006 that Britain should offer to host American missile defence interceptors, judging that a possible security gain outweighed a certain political row, according to a s",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "How the Space Force at 7 Stacks Up to USAF at the Same Age",
+   "link": "https://www.airandspaceforces.com/space-force-at-7-comparison-usaf-at-same-age/",
+   "date": "2026-12-20T13:00:00Z",
+   "desc": "The Space Force turns seven years old on Dec. 20 and is on plan for rapid growth in people and equipment in the coming years—much as the Air Force did at this stage following its establishment as an independent service i",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/9423582-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "Britain not in Helmand to search and destroy, then CDS said",
+   "link": "https://ukdefencejournal.org.uk/britain-not-in-helmand-to-search-and-destroy-then-cds-said/",
+   "date": "2026-12-20T12:00:58Z",
+   "desc": "Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, told General Peter Pace, America’s top officer, in May 2006 that British troops were not in Helmand to search and destroy the Taliban, according to pap",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Defence plans contest to find a sovereign AI model",
+   "link": "https://ukdefencejournal.org.uk/defence-plans-contest-to-find-a-sovereign-ai-model/",
+   "date": "2026-12-20T11:00:23Z",
+   "desc": "The Ministry of Defence is planning a competition to find a sovereign or UK-controlled general purpose large language model for defence and national security, and aims to deploy the winner to priority uses by May 2027, a",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Menwith Hill staffing cut to a minimum after US attacks",
+   "link": "https://ukdefencejournal.org.uk/menwith-hill-staffing-cut-to-a-minimum-after-us-attacks/",
+   "date": "2026-12-20T10:00:52Z",
+   "desc": "Staffing at RAF Menwith Hill was reduced to a minimum after the 11 September attacks and extra Ministry of Defence Police were sent to the base, though reports that the Americans had evacuated it were clearly untrue, acc",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Türkiye’den dünyada bir ilk: Hibrit itkili F1 füzesi uçuş testlerini başarıyla sürdürüyor",
+   "link": "https://defensehere.com/tr/turkiyeden-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi-ucus-testlerini-basariyla-surduruyor/",
+   "date": "2026-12-20T09:02:12Z",
+   "desc": "Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Türkiye’nin hibrit roket motoru teknolojisinde dünyada bir ilke imza attığını belirterek DELTAV tarafından geliştirilen hibrit itkili F1 füzesinin uçuş testlerinin başarıyl",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_59256.png",
+   "source": "defensehere"
+  },
+  {
+   "title": "Ministers voiced unease as BAE sold its Airbus stake",
+   "link": "https://ukdefencejournal.org.uk/ministers-voiced-unease-as-bae-sold-its-airbus-stake/",
+   "date": "2026-12-20T09:00:51Z",
+   "desc": "Ministers tried to use BAE Systems’ sale of its 20% stake in Airbus in 2006 to win guarantees for Airbus jobs in Britain, including a government nominee on the board of its parent company EADS, according to papers releas",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Then Defence Secretary Reid urged to press Rumsfeld on F-35",
+   "link": "https://ukdefencejournal.org.uk/then-defence-secretary-reid-urged-to-press-rumsfeld-on-f-35/",
+   "date": "2026-12-20T08:00:49Z",
+   "desc": "Bill Jeffrey, the Ministry of Defence’s top civil servant, urged John Reid, then Defence Secretary, in 2006 to make a strong pitch to Donald Rumsfeld on the F-35, warning Britain could not commit without assurances on ac",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
+   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
+   "date": "2026-12-20T07:57:36Z",
+   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
+   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
+   "source": "eurosd"
+  },
   {
    "title": "A warning from tomorrow",
    "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
@@ -427,54 +500,6 @@
    "source": "afmag"
   },
   {
-   "title": "American troops call in air strike on Scottish island",
-   "link": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/",
-   "date": "2026-12-19T14:26:08Z",
-   "desc": "US Army Green Berets and British soldiers have called in live air strikes on Garvie Island, off Cape Wrath in the far north-west of Scotland, during joint close air support training that included RAF Typhoons, the UK Def",
-   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10147944.jpg",
-   "source": "ukdj"
-  },
-  {
-   "title": "US Navy warship ‘opens fire’ off coast of Europe",
-   "link": "https://ukdefencejournal.org.uk/us-navy-warship-opens-fire-off-coast-of-europe/",
-   "date": "2026-12-19T14:17:45Z",
-   "desc": "The US Navy destroyer USS Delbert D. Black fired its Mark 38 machine gun during a live-fire exercise on 15 December while deployed in the 6th Fleet area of operations, according to the US Navy . The caption issued with t",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Challenger suspension upgrade to run into the thirties",
-   "link": "https://ukdefencejournal.org.uk/challenger-suspension-upgrade-to-run-into-the-thirties/",
-   "date": "2026-12-19T14:00:36Z",
-   "desc": "New Hydrogas suspension will be fitted to every Challenger-based vehicle in the Army, including the Titan bridgelayer, Trojan engineer vehicle and recovery vehicle, by 31 March 2032, according to an answer given in Parli",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Then Home Secretary urged no assumptions on Litvinenko",
-   "link": "https://ukdefencejournal.org.uk/then-home-secretary-urged-no-assumptions-on-litvinenko/",
-   "date": "2026-12-19T13:00:45Z",
-   "desc": "John Reid, then Home Secretary, told Cabinet a week after Alexander Litvinenko died that ministers should make no assumptions about his death, and that polonium-210 reached Britain from the US, which imported it from Rus",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Army joins cyber direct entry scheme for first time",
-   "link": "https://ukdefencejournal.org.uk/army-joins-cyber-direct-entry-scheme-for-first-time/",
-   "date": "2026-12-19T12:43:10Z",
-   "desc": "The British Army has joined the Cyber Direct Entry Scheme for the first time, with seven soldiers among the 25 recruits in its second tranche, after 26 Royal Navy and Royal Air Force specialists completed the first, acco",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Two men jailed for spying for Iran’s Revolutionary Guards",
-   "link": "https://ukdefencejournal.org.uk/two-men-jailed-for-spying-for-irans-revolutionary-guards/",
-   "date": "2026-12-19T12:00:25Z",
-   "desc": "Two men convicted of spying on two journalists and a lawyer in the UK on behalf of Iran’s Islamic Revolutionary Guard Corps have been jailed for a combined 13 years, according to the Metropolitan Police . Mostafa Sepahva",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Brezilya 16 Adet Daha Gripen-E Savaş Uçağı Alıyor",
    "link": "https://www.savunmasanayist.com/brezilya-16-adet-daha-gripen-e-savas-ucagi-aliyor/",
    "date": "2026-12-19T10:24:22Z",
@@ -513,6 +538,14 @@
    "desc": "ASELSAN ‘ın TOLUN akıllı mühimmat ailesinin parçacık tesirli harp başlığına sahip varyantı TOLUN F, gerçekleştirilen test atışında dört mühimmatla aynı koordinat üzerinden planlanan atışı başarıyla gerçekleştirdi. F-16 s",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_30654.png",
    "source": "defensehere"
+  },
+  {
+   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
+   "date": "2026-12-19T07:57:59Z",
+   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
+   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -601,14 +634,6 @@
    "desc": "Germany is making a strong bid to upgrade its mobile warfare capabilities with two heavy-hitting munitions contracts announced this week. RTX’s Raytheon was awarded a contract valued at $1.9 billion to manufacture truck-",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "KM Havacılık, ilk üretimini 2028’in ilk çeyreğinde gerçekleştirecek",
-   "link": "https://defensehere.com/tr/km-havacilik-ilk-uretimini-2028in-ilk-ceyreginde-gerceklestirecek/",
-   "date": "2026-12-18T20:07:21Z",
-   "desc": "Kahramanmaraş’ın savunma ve havacılık sanayisinde önemli bir üretim merkezi haline gelmesini amaçlayan KM Havacılık yatırımında çalışmalar devam ediyor. KMTSO ile TUSAŞ işbirliğinde hayata geçirilen proje kapsamında, Kah",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261218-43397366-43397365-KM_HAVACILIK_ILK_URETIMINI_2028IN_ILK_CEYREGINDE_GERCEKLESTIRMEYI_HEDEFLIYOR.jpg",
-   "source": "defensehere"
   },
   {
    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -779,6 +804,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Enforce Tac 2027 combines growth with new momentum",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
+   "date": "2026-12-18T10:10:54Z",
+   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -793,6 +826,14 @@
    "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
    "img": null,
    "source": "warontherocks"
+  },
+  {
+   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
+   "date": "2026-12-18T07:44:49Z",
+   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
+   "source": "eurosd"
   },
   {
    "title": "Almanya Ordusu’na Dev Takviye: 15 Projeye 20,7 Milyar Avro",
@@ -1051,6 +1092,14 @@
    "source": "warontherocks"
   },
   {
+   "title": "Leonardo DRS Announces Restructure to Accelerate Strategic Growth",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/54995/leonardo-drs/",
+   "date": "2026-12-17T08:58:56Z",
+   "desc": "New organization aligns complementary capabilities around customer missions and strengthens operational focus Leonardo DRS, Inc. (Nasdaq: DRS) announced today a … mehr... The post Leonardo DRS Announces Restructure to Ac",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/10/leonardo-drs-logo-300x150.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
    "link": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
    "date": "2026-12-17T08:30:43Z",
@@ -1147,12 +1196,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Sentinel ICBM Costs Rise as Air Force Restructures Program",
-   "link": "https://www.airandspaceforces.com/sentinel-icbm-cost-up-air-force-program-restructure/",
-   "date": "2026-12-16T20:52:39Z",
-   "desc": "The Air Force now expects its next-generation intercontinental ballistic missile, the LGM-35A Sentinel , to cost anywhere from $155 billion to $185 billion following a major restructuring of the program. Air Force Gen. D",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/09/260914-F-AF000-1003-900x600.jpeg",
-   "source": "afmag"
+   "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
+   "link": "https://euro-sd.com/2026/12/news/land/54988/skyranger-35-rheinmetall/",
+   "date": "2026-12-16T19:04:24Z",
+   "desc": "Rheinmetall has received an order from an international customer for Skyranger 35 mobile air defense systems worth a high double-digit … mehr... The post Skyranger 35: Rheinmetall Delivers to International Customers appe",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/2026-12-15-rheinmetall-neuer-internationaler-kunde-skyranger-35-300x108.jpg",
+   "source": "eurosd"
   },
   {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
