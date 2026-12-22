@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:00:27Z",
+ "generated": "2026-12-22T11:10:20Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-21T20:53:35Z",
    "error": null,
-   "ms": 195
+   "ms": 172
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-21T20:00:00Z",
    "error": null,
-   "ms": 121
+   "ms": 81
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-19T20:56:45Z",
+   "latest": "2026-12-20T19:06:48Z",
    "error": null,
-   "ms": 397
+   "ms": 129
   },
   {
    "id": "afmag",
@@ -212,15 +212,15 @@
    "count": 9,
    "latest": "2026-12-21T22:43:40Z",
    "error": null,
-   "ms": 212
+   "ms": 158
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T17:09:32Z",
+   "latest": "2026-12-21T15:23:28Z",
    "error": null,
-   "ms": 169
+   "ms": 154
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-22T00:20:15Z",
    "error": null,
-   "ms": 207
+   "ms": 116
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-21T19:15:18Z",
    "error": null,
-   "ms": 458
+   "ms": 148
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 95
+   "ms": 247
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-21T17:00:47Z",
+   "latest": "2026-12-22T11:00:55Z",
    "error": null,
-   "ms": 1775
+   "ms": 923
   },
   {
    "id": "aviationist",
@@ -260,30 +260,31 @@
    "count": 12,
    "latest": "2026-12-20T20:44:09Z",
    "error": null,
-   "ms": 81
+   "ms": 112
   },
   {
    "id": "rusi",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-21T00:00:00Z",
+   "latest": "2026-12-22T11:10:18Z",
    "error": null,
-   "ms": 236
+   "ms": 238
   },
   {
    "id": "eurosd",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "HTTPError: HTTP Error 520: <none>"
+   "status": "ok",
+   "count": 6,
+   "latest": "2026-12-22T07:17:24Z",
+   "error": null,
+   "ms": 181
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-21T18:42:47Z",
+   "latest": "2026-12-22T10:52:58Z",
    "error": null,
-   "ms": 476
+   "ms": 328
   },
   {
    "id": "defensehere",
@@ -291,10 +292,20 @@
    "count": 10,
    "latest": "2026-12-21T19:40:24Z",
    "error": null,
-   "ms": 2467
+   "ms": 1318
   }
  ],
  "trending": [
+  {
+   "term": "Trump",
+   "n": 5,
+   "sources": 2
+  },
+  {
+   "term": "Senate",
+   "n": 5,
+   "sources": 3
+  },
   {
    "term": "Pentagon",
    "n": 5,
@@ -309,19 +320,121 @@
    "term": "Congress",
    "n": 5,
    "sources": 3
-  },
-  {
-   "term": "NATO",
-   "n": 4,
-   "sources": 3
-  },
-  {
-   "term": "Cyber",
-   "n": 4,
-   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Episode 9: Sanctions in 2026: A Few Lessons and a Wish List",
+   "link": "https://www.rusi.org/podcasts/suspicious-transaction-report/episode-9-sanctions-2026-few-lessons-and-wish-list",
+   "date": "2026-12-22T11:10:18Z",
+   "desc": "Enforcement lessons, crypto investigations and practical cooperation: what Europe’s sanctions community should do differently in 2027.",
+   "img": null,
+   "source": "rusi"
+  },
+  {
+   "title": "RAF secretly doubled alert fighters after New York attacks",
+   "link": "https://ukdefencejournal.org.uk/raf-secretly-doubled-alert-fighters-after-new-york-attacks/",
+   "date": "2026-12-22T11:00:55Z",
+   "desc": "The RAF doubled the Tornado F3 fighters on 15-minute alert from two to four on 11 September 2001 without making it public, and ministers were told shooting down an airliner would be a last resort, according to papers rel",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "ROKETSAN’dan Kritik Teslimat: TAYFUN BLOK-3 Envanterde",
+   "link": "https://www.savunmasanayist.com/roketsandan-kritik-teslimat-tayfun-blok-3-envanterde/",
+   "date": "2026-12-22T10:52:58Z",
+   "desc": "ROKETSAN Genel Müdürü Murat İkinci, TAYFUN BLOK 3 Balistik Füzesi’nin envantere teslimatlarının başladığını açıkladı. Arayıcı başlık ve delici harp başlığıyla donatılan gemisavar kabiliyetli füzenin ardından TAYFUN BLOK ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/07/TAYFUN-BLOK-3-FUZESI.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Scrapping Trident would end UK sub building, ministers heard",
+   "link": "https://ukdefencejournal.org.uk/scrapping-trident-would-end-uk-sub-building-ministers-heard/",
+   "date": "2026-12-22T10:00:05Z",
+   "desc": "Ministers were warned in November 2006 that if Britain did not build new submarines to carry Trident, it would probably lose the ability to build nuclear-powered submarines at all, according to Cabinet minutes released a",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Britain cleared for new MK41 missile launchers for warships",
+   "link": "https://ukdefencejournal.org.uk/britain-cleared-for-new-mk41-missile-launchers-for-warships/",
+   "date": "2026-12-22T09:16:44Z",
+   "desc": "The United States has approved the possible sale of ten Mark 41 Vertical Launching Systems to the United Kingdom in a deal estimated at $115 million, including US Navy engineering support for installation on Royal Navy s",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Then Foreign Secretary Straw warned of Afghan civil war",
+   "link": "https://ukdefencejournal.org.uk/then-foreign-secretary-straw-warned-of-afghan-civil-war/",
+   "date": "2026-12-22T09:00:05Z",
+   "desc": "Jack Straw, then Foreign Secretary, warned Tony Blair in January 2006 that if Britain and its allies walked away from Afghanistan the country would face “a relatively speedy return to civil war” , in a letter backing the",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Belçika F-35 Alımını Durdurdu: ABD Baskı Yapıyor",
+   "link": "https://www.savunmasanayist.com/belcika-f-35-alimini-durdurdu-abd-baski-yapiyor/",
+   "date": "2026-12-22T08:57:55Z",
+   "desc": "ABD’nin Brüksel Büyükelçisi Bill White, Belçika’nın 11 ilave F-35A savaş uçağı satın alma kararını hükümet krizi nedeniyle ertelemesine tepki gösterdi. White, Belçika Başbakanı Bart De Wever ve koalisyon ortaklarına gönd",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Belcika-F-35A-3.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "All three naval dockyards threatened to quit warship repair",
+   "link": "https://ukdefencejournal.org.uk/all-three-naval-dockyards-threatened-to-quit-warship-repair/",
+   "date": "2026-12-22T08:00:03Z",
+   "desc": "Every one of the companies running Britain’s naval dockyards threatened to pull out of surface warship refit work in the mid-2000s, as over-capacity drove them to bid below cost, according to Ministry of Defence papers r",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "GÖKSUR Dikey Atış Kabiliyetini Gece Şartlarında Sergiledi",
+   "link": "https://www.savunmasanayist.com/goksur-dikey-atis-kabiliyetini-gece-sartlarinda-sergiledi/",
+   "date": "2026-12-22T07:52:24Z",
+   "desc": "ASELSAN ve TÜBİTAK SAGE iş birliğiyle geliştirilen GÖKSUR Yakın Hava Savunma Sistemi, gece şartlarında dikey atış testi gerçekleştirdi. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, testin görüntülerini paylaşarak dikey",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/02/GOKSUR-Test-Atisi.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "ABD’den Suudi Arabistan’a Onay: 12 Milyar Dolarlık Sistem",
+   "link": "https://www.savunmasanayist.com/abdden-suudi-arabistana-onay-12-milyar-dolarlik-sistem/",
+   "date": "2026-12-22T07:27:27Z",
+   "desc": "ABD, Suudi Arabistan’a balistik füze erken ihbar uyduları, uydu yer kontrol istasyonları ve sistemlerini kapsayan 12 milyar dolarlık olası satışa onay verdi. Tedarik, Riyad’ın balistik füze tehditlerini daha erken tespit",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/fuze-erken-ihbar-uydusu.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Philipp E. Müller will be the new Chief Financial Officer",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55037/philipp-e-muller/",
+   "date": "2026-12-22T07:17:24Z",
+   "desc": "The Supervisory Board of Rheinmetall AG has appointed Philipp E. Müller (48) as Chief Financial Officer (CFO). Müller will assume … mehr... The post Philipp E. Müller will be the new Chief Financial Officer appeared firs",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/04/rheinmetall-logo-300x160.jpg",
+   "source": "eurosd"
+  },
+  {
+   "title": "Army Board refused Scottish battalions their own headdress",
+   "link": "https://ukdefencejournal.org.uk/army-board-refused-scottish-battalions-their-own-headdress/",
+   "date": "2026-12-22T07:00:14Z",
+   "desc": "The Army Board turned down a request for each battalion of the new Royal Regiment of Scotland to wear its own headdress, deciding it would clash with the need for a unified identity, according to Downing Street papers re",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "GCAP partners paid eighty-one million into joint agency",
+   "link": "https://ukdefencejournal.org.uk/gcap-partners-paid-eighty-one-million-into-joint-agency/",
+   "date": "2026-12-22T06:00:38Z",
+   "desc": "Britain, Italy and Japan contributed about £81 million to the GCAP International Government Organisation between its creation in December 2024 and the end of March 2026, according to an answer given in Parliament . Ben O",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Army recruitment advertising spend doubles in three years",
+   "link": "https://ukdefencejournal.org.uk/army-recruitment-advertising-spend-doubles-in-three-years/",
+   "date": "2026-12-22T05:00:48Z",
+   "desc": "The British Army spent about £23.4 million on recruitment advertising in 2025-26, more than double the £11.5 million it spent in 2022-23, according to an answer given in Parliament . James Cartlidge, the Conservative MP ",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
    "link": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
@@ -329,6 +442,14 @@
    "desc": "A U.S. Navy MQ-25 Stingray drone tanker has made its first ferry flight, flying 875 miles from Boeing’s facility at MidAmerica Airport in Illinois to Naval Air Station Patuxent River in Maryland. This is just a tiny prev",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/stingray-makes-milestone-ferry-flight-operational-reach.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Can Mauritania Stay Neutral?",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/can-mauritania-stay-neutral",
+   "date": "2026-12-22T00:00:00Z",
+   "desc": "Neighbouring conflicts and a looming transition test Mauritania, the last Sahel state on good terms with all. Its neutrality can last if it becomes a service everyone needs.",
+   "img": null,
+   "source": "rusi"
   },
   {
    "title": "F-16 Fires Inert Stand-In Attack Weapon in Key Developmental Test",
@@ -531,14 +652,6 @@
    "source": "ukdj"
   },
   {
-   "title": "NATO chief visits France’s nuclear submarine base",
-   "link": "https://ukdefencejournal.org.uk/nato-chief-visits-frances-nuclear-submarine-base/",
-   "date": "2026-12-21T15:42:01Z",
-   "desc": "NATO Secretary General Mark Rutte and the alliance’s permanent representatives have visited France’s ballistic missile submarine base at Île Longue in Brittany, where they saw elements of the French nuclear deterrent, ac",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
    "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
    "date": "2026-12-21T15:38:03Z",
@@ -547,28 +660,28 @@
    "source": "breakingdefense"
   },
   {
+   "title": "Brazil orders 16 additional Gripen E fighters from Saab",
+   "link": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
+   "date": "2026-12-21T15:23:28Z",
+   "desc": "Saab has signed a contract amendment with the Brazilian Federal Government to supply 16 additional Gripen E single-seat fighter aircraft in a deal worth approximately Skr22.6bn ($2.15bn).",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "Rocket Lab completes first launch under $266m US Space Force deal",
+   "link": "https://www.airforce-technology.com/news/rocket-lab-launch-us-space-force-deal/",
+   "date": "2026-12-21T15:22:15Z",
+   "desc": "Rocket Lab has carried out the opening flight in a $266m suborbital launch programme for the US Space Force, marking the start of what the company says is its biggest launch deal.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
    "title": "MİA Teknoloji, veri merkezi yatırımları için ABD’li şirketle anlaşma imzaladı",
    "link": "https://defensehere.com/tr/mia-teknoloji-veri-merkezi-yatirimlari-icin-abdli-sirketle-anlasma-imzaladi/",
    "date": "2026-12-21T15:15:55Z",
    "desc": "MİA Teknoloji’nin bağlı ortaklığı Tripy Mobility Teknoloji A.Ş., ABD merkezli bir teknoloji şirketiyle Türkiye’deki modüler veri merkezi yatırımlarının geliştirilmesi ve hayata geçirilmesine yönelik münhasır iş ortaklığı",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/1797838252158.webp",
    "source": "defensehere"
-  },
-  {
-   "title": "Carrier team was wary of French tie-up, Number 10 heard",
-   "link": "https://ukdefencejournal.org.uk/carrier-team-was-wary-of-french-tie-up-number-10-heard/",
-   "date": "2026-12-21T15:00:10Z",
-   "desc": "The Ministry of Defence’s carrier procurement team was reluctant to enter a cooperation agreement with France, which had to be delivered by John Reid, then Defence Secretary, and Bill Jeffrey, the department’s Permanent ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Tony Blair lobbied Schröder to save Meteor missile",
-   "link": "https://ukdefencejournal.org.uk/tony-blair-lobbied-schroder-to-save-meteor-missile/",
-   "date": "2026-12-21T14:36:47Z",
-   "desc": "Tony Blair, then Prime Minister, wrote to Gerhard Schröder, then German Chancellor, in May 2002 asking him to push the Meteor missile through the Bundestag, noting that Britain had chosen it over a US rival, according to",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
@@ -627,14 +740,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Warhead skills cost soared, then Defence Secretary warned",
-   "link": "https://ukdefencejournal.org.uk/warhead-skills-cost-soared-then-defence-secretary-warned/",
-   "date": "2026-12-21T14:00:05Z",
-   "desc": "A programme set up in 2002 to stop Britain losing the ability to design nuclear warheads faced cost pressures of more than £280 million above its baseline, Des Browne, then Defence Secretary, told the Treasury in 2006, a",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Five stories that shaped naval discourse: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review/",
    "date": "2026-12-21T14:00:00Z",
@@ -649,14 +754,6 @@
    "desc": "Katar Başbakan Yardımcısı ve Savunmadan Sorumlu Devlet Bakanı Suud bin Abdurrahman Al Sani, Irak Savunma Bakanı Nayif Mukif eş-Şemmeri ile savunma alanındaki işbirliğini görüştü. Katar Savunma Bakanlığından yapılan açıkl",
    "img": null,
    "source": "defensehere"
-  },
-  {
-   "title": "Clyde unions would not push publicly for Tyne ship work",
-   "link": "https://ukdefencejournal.org.uk/clyde-unions-would-not-push-publicly-for-tyne-ship-work/",
-   "date": "2026-12-21T13:00:08Z",
-   "desc": "Trade unions on the Clyde would not campaign publicly to take Royal Fleet Auxiliary Lyme Bay from Swan Hunter but would welcome the work, Des Browne, then Defence Secretary, told the Treasury in 2006, according to papers",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Pentagon embraces generative AI but results remain unclear, review says",
@@ -675,20 +772,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Catapult retrofit put at a hundred million by then minister",
-   "link": "https://ukdefencejournal.org.uk/catapult-retrofit-put-at-a-hundred-million-by-then-minister/",
-   "date": "2026-12-21T12:00:07Z",
-   "desc": "Fitting catapults and arrestor gear to the first new aircraft carrier would cost an extra £100 million if the jet choice changed, Lord Drayson, then Minister for Defence Procurement, told the Treasury in 2005, according ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Britain considered selling carrier HMS Hermes to Chile",
-   "link": "https://ukdefencejournal.org.uk/britain-considered-selling-carrier-hms-hermes-to-chile/",
-   "date": "2026-12-21T11:51:00Z",
-   "desc": "The United States questioned Britain in early 1984 about possible sales of HMS Hermes, HMS Antrim and Jaguar aircraft to Chile, as London pressed Washington to restrain arms sales to Argentina, according to a Foreign Off",
-   "img": null,
-   "source": "ukdj"
+   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
+   "link": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800/",
+   "date": "2026-12-21T12:28:55Z",
+   "desc": "HII’s Newport News Shipbuilding division delivered Virginia -class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follows … mehr... The post HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) ",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/DCS_26_262_855_d2b7b265be-300x200.webp",
+   "source": "eurosd"
   },
   {
    "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
@@ -697,14 +786,6 @@
    "desc": "DELTAV tarafından geliştirilen taktik balistik sınıftaki hibrit itkili F1 füzesinin uçuş testleri sürüyor. SSB Başkanı Prof. Dr. Haluk Görgün, bu gelişmeyle hibrit roket motoru teknolojisinin askeri uygulamalarda kullanı",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/DELTAV-F1-2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "F-35 maintenance hub was once planned for Lossiemouth",
-   "link": "https://ukdefencejournal.org.uk/f-35-maintenance-hub-was-once-planned-for-lossiemouth/",
-   "date": "2026-12-21T11:00:06Z",
-   "desc": "The Ministry of Defence planned to base Britain’s F-35 maintenance, repair and upgrade facility at or near RAF Lossiemouth, so that British jets would not have to return to the United States, according to Downing Street ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "İrlanda, 150 Araçlık Savunma Paketi İçin Fransa ile Masada",
@@ -721,6 +802,14 @@
    "desc": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/11/manama-dialgoue-scaled-e1763127211672-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Is France Burning?",
+   "link": "https://euro-sd.com/2026/12/articles/exclusive/54963/france/",
+   "date": "2026-12-21T09:26:26Z",
+   "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
+   "source": "eurosd"
   },
   {
    "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
@@ -763,12 +852,28 @@
    "source": "aviationist"
   },
   {
+   "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
+   "link": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
+   "date": "2026-12-20T19:06:48Z",
+   "desc": "The Senate voted 73–25 early Sunday to send President Donald Trump a bill that would extend Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, capping a year-end standoff over long-desired re",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2309996954/large.jpg",
+   "source": "defenseone"
+  },
+  {
    "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
    "link": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
    "date": "2026-12-20T18:54:33Z",
    "desc": "Significant new aviation developments regularly emerge in China in December , especially around the 26th , which is the birthday of Mao Zedong, the founder of the People’s Republic. The tradition may have started a littl",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
+   "link": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
+   "date": "2026-12-20T18:35:08Z",
+   "desc": "The Senate wrapped its year-end voting early Sunday without confirming Kirsten Davies, President Donald Trump’s pick to lead the White House Office of the National Cyber Director. Trump could nominate Davies again after ",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2309212003/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "France Orders SCALP Mk II Cruise Missile Development and Production",
@@ -793,6 +898,14 @@
    "desc": "The Space Force turns seven years old on Dec. 20 and is on plan for rapid growth in people and equipment in the coming years—much as the Air Force did at this stage following its establishment as an independent service i",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/9423582-900x600.jpg",
    "source": "afmag"
+  },
+  {
+   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
+   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
+   "date": "2026-12-20T07:57:36Z",
+   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
+   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
+   "source": "eurosd"
   },
   {
    "title": "A warning from tomorrow",
@@ -843,12 +956,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "ASELSAN TOLUN-F’den Tek Atışta 4 Vuruş",
-   "link": "https://www.savunmasanayist.com/aselsan-tolun-fden-tek-atista-4-vurus/",
-   "date": "2026-12-19T08:37:56Z",
-   "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
-   "source": "savunmasanayist"
+   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
+   "date": "2026-12-19T07:57:59Z",
+   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
+   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -1003,14 +1116,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Murat İkinci Duyurdu: SİPER Ailesinde Seri Üretim ve Yeni Kabiliyet",
-   "link": "https://www.savunmasanayist.com/ikinci-duyurdu-siper-ailesinde-seri-uretim-ve-yeni-kabiliyet/",
-   "date": "2026-12-18T13:36:49Z",
-   "desc": "ROKETSAN Genel Müdürü Murat İkinci, SİPER ailesinden BLOK 1’in kalifikasyonunun tamamlandığını ve uzun süredir seri üretimde olduğunu açıkladı. İkinci, SİPER BLOK 2’nin de çok kısa bir süre içinde seri üretime geçeceğini",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/s2.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Boeing Australia Ready to Start MQ-28 Production in 2027",
    "link": "https://theaviationist.com/2026/12/18/boeing-australia-mq-28-production-in-2027/",
    "date": "2026-12-18T12:39:23Z",
@@ -1019,20 +1124,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Eurofighter’da 2. Türk Pilotun Yalnız Uçuşu da Tamam",
-   "link": "https://www.savunmasanayist.com/eurofighterda-2-turk-pilotun-yalniz-ucusu-da-tamam/",
-   "date": "2026-12-18T11:09:31Z",
-   "desc": "Türkiye’nin Eurofighter Typhoon tedarik süreci kapsamında Birleşik Krallık’ta eğitim gören ikinci Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı. Türkiye’nin Eurofighter Typhoon savaş uçağı tedarik sürecine yönelik e",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/09/eurofighter-ingiltere-pilot-egitim.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
-   "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
-   "date": "2026-12-18T09:31:56Z",
-   "desc": "TUSAŞ Genel Müdürü Mehmet Demiroğlu, KAAN P1 prototipinin ilk uçuşu için günler kaldığını açıkladı. P2 prototipinin ise 2027’nin başında havalanması planlanıyor. Aviation Week’e konuşan Demiroğlu Milli Muharip Uçak KAAN ",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/kaan.jpg",
-   "source": "savunmasanayist"
+   "title": "Enforce Tac 2027 combines growth with new momentum",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
+   "date": "2026-12-18T10:10:54Z",
+   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
+   "source": "eurosd"
   },
   {
    "title": "North Korea’s Emerging Drone-Enabled Way of War",
@@ -1203,6 +1300,14 @@
    "source": "aviationist"
   },
   {
+   "title": "Europe Seized Shadow-Fleet Ships in 2026 but Missed an Opportunity",
+   "link": "https://www.rusi.org/explore-our-research/publications/external-publications/europe-seized-shadow-fleet-ships-2026-missed-opportunity",
+   "date": "2026-12-17T00:00:00Z",
+   "desc": "In 2026, a year marked by the deepening of the transatlantic divergence, Europe saw major opportunities to clamp down on Russia’s oil-shipping 'shadow fleet' slip through its fingers. At the height of European willingnes",
+   "img": null,
+   "source": "rusi"
+  },
+  {
    "title": "The Utility of a Cyber Force",
    "link": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force",
    "date": "2026-12-17T00:00:00Z",
@@ -1275,14 +1380,6 @@
    "source": "rand"
   },
   {
-   "title": "US breaks cover with Elite 8 defence revolution",
-   "link": "https://www.airforce-technology.com/features/us-breaks-cover-with-elite-8-defence-revolution/",
-   "date": "2026-12-16T13:17:12Z",
-   "desc": "The US has set out eight distinct lines of spending into autonomous technologies to reinvent military procurement and battlefield operations.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
    "title": "Cognitive Defense at Human Speed",
    "link": "https://www.rand.org/pubs/commentary/2026/12/cognitive-defense-at-human-speed.html",
    "date": "2026-12-16T12:00:00Z",
@@ -1315,14 +1412,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Army cuts red tape to speed up international arms deals",
-   "link": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/",
-   "date": "2026-12-16T00:28:25Z",
-   "desc": "SIMI VALLEY, Calif.— The Army is now processing its foreign weapons sales requests about three times faster than it was previously, thanks to a digital live-data tool and the service’s storied “night court” audits. “We h",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/15/9563749/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "Editorial: RUSI Journal, Issue 7, 2026",
    "link": "https://www.rusi.org/explore-our-research/publications/rusi-journal/editorial-rusi-journal-issue-7-2026",
    "date": "2026-12-16T00:00:00Z",
@@ -1335,30 +1424,6 @@
    "link": "https://www.rusi.org/research-event-recordings/recording-rusiatlantic-council-cloud-sovereignty",
    "date": "2026-12-16T00:00:00Z",
    "desc": "A webinar discussing the launch of the RUSI/Atlantic Council Cloud Sovereignty Dataset.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "Episode 136: Inside NATO's 2026 Cyber Coalition Exercise",
-   "link": "https://www.rusi.org/podcasts/global-security-briefing/episode-136-inside-natos-2026-cyber-coalition-exercise",
-   "date": "2026-12-16T00:00:00Z",
-   "desc": "James Sullivan and Prerana Joshi discuss Cyber Coalition, NATO's annual collective cyber defence exercise, to explore how the alliance protects critical infrastructure from cyber-attacks.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "Breaking Together: An Anglo-French Answer to NATO's Deep-Strike Challenge",
-   "link": "https://www.rusi.org/explore-our-research/publications/commentary/breaking-together-anglo-french-answer-natos-deep-strike-challenge",
-   "date": "2026-12-16T00:00:00Z",
-   "desc": "An Anglo-French targeting cell, assured cruise-missile stockpile and annual exercise could give NATO a deep-strike capability now, while Europe builds its own.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "Does the UK National Cyber Action Plan Meet the ‘National Reckoning’?",
-   "link": "https://www.rusi.org/explore-our-research/publications/commentary/does-uk-national-cyber-action-plan-meet-national-reckoning",
-   "date": "2026-12-16T00:00:00Z",
-   "desc": "Delayed by more than a year, the UK’s National Cyber Action Plan consolidates policy commitments to be delivered over the next two years but falls short of the ‘national reckoning’ ministers describe.",
    "img": null,
    "source": "rusi"
   },
@@ -1377,22 +1442,6 @@
    "desc": "Satellite images from 2025 to 2026, analyzed by the Mitchell Institute for Aerospace Studies, show in clearer detail the ‘GJ-X’ drone at Malan Air Base, alongside other drones and frontline aircraft. The article has been",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-GJ-X-Drone-1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "South Korean Air Force receives first Embraer C-390 Millennium aircraft",
-   "link": "https://www.airforce-technology.com/news/south-korea-c-390-millennium/",
-   "date": "2026-12-15T16:45:17Z",
-   "desc": "South Korean Air Force receives first Embraer C-390 Millennium aircraft, offering a viable mid-weight military airlift capability.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
-   "title": "DHS hunts aging encryption as AI advances rattle officials",
-   "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
-   "date": "2026-12-15T16:00:00Z",
-   "desc": "The Department of Homeland Security’s main intelligence unit is asking companies how they would find aging encryption across its networks and help replace it with protections designed to withstand a future quantum comput",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/15/121526encryption-1/large.jpg",
-   "source": "defenseone"
   },
   {
    "title": "2026 RAND Wrap-Up: Research That Defined Our Year",
