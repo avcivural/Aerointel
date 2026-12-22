@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:11:13Z",
+ "generated": "2026-12-22T04:00:27Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-21T20:53:35Z",
    "error": null,
-   "ms": 192
+   "ms": 195
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-21T20:00:00Z",
    "error": null,
-   "ms": 133
+   "ms": 121
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T20:56:45Z",
    "error": null,
-   "ms": 320
+   "ms": 397
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-21T22:43:40Z",
    "error": null,
-   "ms": 257
+   "ms": 212
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-18T17:09:32Z",
    "error": null,
-   "ms": 127
+   "ms": 169
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-21T21:10:18Z",
+   "latest": "2026-12-22T00:20:15Z",
    "error": null,
-   "ms": 310
+   "ms": 207
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-21T19:15:18Z",
    "error": null,
-   "ms": 303
+   "ms": 458
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 314
+   "ms": 95
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-21T17:00:47Z",
    "error": null,
-   "ms": 1273
+   "ms": 1775
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-20T20:44:09Z",
    "error": null,
-   "ms": 178
+   "ms": 81
   },
   {
    "id": "rusi",
@@ -268,15 +268,14 @@
    "count": 12,
    "latest": "2026-12-21T00:00:00Z",
    "error": null,
-   "ms": 624
+   "ms": 236
   },
   {
    "id": "eurosd",
-   "status": "ok",
-   "count": 6,
-   "latest": "2026-12-21T12:28:55Z",
-   "error": null,
-   "ms": 538
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 520: <none>"
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +283,7 @@
    "count": 10,
    "latest": "2026-12-21T18:42:47Z",
    "error": null,
-   "ms": 765
+   "ms": 476
   },
   {
    "id": "defensehere",
@@ -292,7 +291,7 @@
    "count": 10,
    "latest": "2026-12-21T19:40:24Z",
    "error": null,
-   "ms": 1671
+   "ms": 2467
   }
  ],
  "trending": [
@@ -323,6 +322,14 @@
   }
  ],
  "items": [
+  {
+   "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+   "link": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+   "date": "2026-12-22T00:20:15Z",
+   "desc": "A U.S. Navy MQ-25 Stingray drone tanker has made its first ferry flight, flying 875 miles from Boeing’s facility at MidAmerica Airport in Illinois to Naval Air Station Patuxent River in Maryland. This is just a tiny prev",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/stingray-makes-milestone-ferry-flight-operational-reach.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "F-16 Fires Inert Stand-In Attack Weapon in Key Developmental Test",
    "link": "https://www.airandspaceforces.com/f-16-fires-inert-siaw-weapon-developmental-test/",
@@ -668,14 +675,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
-   "link": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800/",
-   "date": "2026-12-21T12:28:55Z",
-   "desc": "HII’s Newport News Shipbuilding division delivered Virginia -class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follows … mehr... The post HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) ",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/DCS_26_262_855_d2b7b265be-300x200.webp",
-   "source": "eurosd"
-  },
-  {
    "title": "Catapult retrofit put at a hundred million by then minister",
    "link": "https://ukdefencejournal.org.uk/catapult-retrofit-put-at-a-hundred-million-by-then-minister/",
    "date": "2026-12-21T12:00:07Z",
@@ -722,14 +721,6 @@
    "desc": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/11/manama-dialgoue-scaled-e1763127211672-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Is France Burning?",
-   "link": "https://euro-sd.com/2026/12/articles/exclusive/54963/france/",
-   "date": "2026-12-21T09:26:26Z",
-   "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
@@ -804,14 +795,6 @@
    "source": "afmag"
   },
   {
-   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
-   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
-   "date": "2026-12-20T07:57:36Z",
-   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
-   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "A warning from tomorrow",
    "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
    "date": "2026-12-19T20:56:45Z",
@@ -866,14 +849,6 @@
    "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
-   "date": "2026-12-19T07:57:59Z",
-   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
-   "source": "eurosd"
   },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
@@ -1052,14 +1027,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Enforce Tac 2027 combines growth with new momentum",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
-   "date": "2026-12-18T10:10:54Z",
-   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -1074,14 +1041,6 @@
    "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
-   "date": "2026-12-18T07:44:49Z",
-   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
@@ -1122,14 +1081,6 @@
    "desc": "The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properti",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
-   "link": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
-   "date": "2026-12-17T20:54:55Z",
-   "desc": "Downed and drifting air and sea drones have replaced sea mines as the most common unexploded ordnance (UXO) threat in the Black Sea, making up 73% of related “events” this year compared to just 6% in 2022, according to a",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/Unexploded-aerial-drone.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
