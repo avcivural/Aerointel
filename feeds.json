@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:28:02Z",
+ "generated": "2026-12-23T10:39:34Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-22T18:00:00Z",
    "error": null,
-   "ms": 380
+   "ms": 160
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-22T20:00:00Z",
    "error": null,
-   "ms": 102
+   "ms": 130
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-22T18:59:01Z",
+   "latest": "2026-12-22T20:29:00Z",
    "error": null,
-   "ms": 635
+   "ms": 693
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-22T23:21:57Z",
    "error": null,
-   "ms": 115
+   "ms": 195
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-21T15:23:28Z",
    "error": null,
-   "ms": 143
+   "ms": 160
   },
   {
    "id": "twz",
@@ -228,15 +228,15 @@
    "count": 12,
    "latest": "2026-12-22T22:34:51Z",
    "error": null,
-   "ms": 177
+   "ms": 185
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-22T19:08:45Z",
+   "latest": "2026-12-23T09:00:31Z",
    "error": null,
-   "ms": 547
+   "ms": 487
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 241
+   "ms": 212
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-23T00:01:19Z",
+   "latest": "2026-12-23T10:00:34Z",
    "error": null,
-   "ms": 1929
+   "ms": 874
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-20T20:44:09Z",
+   "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 97
+   "ms": 56
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 274
+   "ms": 253
   },
   {
    "id": "eurosd",
@@ -281,16 +281,16 @@
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-22T19:17:01Z",
+   "latest": "2026-12-23T08:16:39Z",
    "error": null,
-   "ms": 473
+   "ms": 257
   },
   {
    "id": "defensehere",
    "status": "error",
    "count": 0,
    "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 166"
+   "error": "ParseError: mismatched tag: line 1, column 165"
   }
  ],
  "trending": [
@@ -300,16 +300,6 @@
    "sources": 2
   },
   {
-   "term": "Iran",
-   "n": 5,
-   "sources": 4
-  },
-  {
-   "term": "Europe",
-   "n": 5,
-   "sources": 4
-  },
-  {
    "term": "Senate",
    "n": 4,
    "sources": 3
@@ -317,10 +307,124 @@
   {
    "term": "RAF",
    "n": 4,
-   "sources": 2
+   "sources": 3
+  },
+  {
+   "term": "Iran",
+   "n": 4,
+   "sources": 3
+  },
+  {
+   "term": "China",
+   "n": 4,
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "BAE wins US Air Force quantum sensing research deal",
+   "link": "https://ukdefencejournal.org.uk/bae-wins-us-air-force-quantum-sensing-research-deal/",
+   "date": "2026-12-23T10:00:34Z",
+   "desc": "BAE Systems’ FAST Labs research organisation has been awarded a $1.8 million contract by the US Air Force Research Laboratory’s Information Directorate to develop the Distributed RYdberg Network Experimental Testbed, acc",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "RAF Protector drone ditches in sea off Cyprus",
+   "link": "https://ukdefencejournal.org.uk/raf-protector-drone-ditches-in-sea-off-cyprus/",
+   "date": "2026-12-23T09:50:23Z",
+   "desc": "An unarmed Royal Air Force Protector drone has come down in the Mediterranean off Cyprus after suffering a technical fault during flying operations, according to the Ministry of Defence. A Ministry of Defence spokesperso",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
+   "link": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
+   "date": "2026-12-23T09:00:31Z",
+   "desc": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. ",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "BAE M-Code GPS module cleared by US Space Force",
+   "link": "https://ukdefencejournal.org.uk/bae-m-code-gps-module-cleared-by-us-space-force/",
+   "date": "2026-12-23T09:00:28Z",
+   "desc": "BAE Systems has received security certification from the US Space Force for its Modernized Terrestrial Module, the core engine of its next-generation M-Code satellite navigation receivers, according to the company . The ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+   "link": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+   "date": "2026-12-23T08:30:41Z",
+   "desc": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evo",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Litvanya’dan Dev Zırhlı Hamlesi: 936 Araçlık Sipariş",
+   "link": "https://www.savunmasanayist.com/litvanyadan-dev-zirhli-hamlesi-936-araclik-siparis/",
+   "date": "2026-12-23T08:16:39Z",
+   "desc": "Litvanya, Finlandiya merkezli Patria’dan 936 adet 6×6 zırhlı araç alımı için Finlandiya liderliğindeki Ortak Zırhlı Araç Sistemi (CAVS) programına katıldı. Tedarik planı kapsamında üretimin önemli bir bölümünün Litvanya’",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/02/Patria-NEMO-120-mm-taretli-havan-sistemiyle-donatilmis-Patria-6x6-platformuna-dayanan-CAVS-NEMO.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Royal Household dropped RAF jets and helicopters, files show",
+   "link": "https://ukdefencejournal.org.uk/royal-household-dropped-raf-jets-and-helicopters-files-show/",
+   "date": "2026-12-23T08:00:53Z",
+   "desc": "The Royal Household decided in the late 1990s to use civil charter aircraft for long-haul visits and a commercial helicopter service, as the Ministry of Defence called its ageing VC10s “environmentally dirty and noisy” ,",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "The First U.S. Army Christmas: Washington and the Hessians",
+   "link": "https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/",
+   "date": "2026-12-23T08:00:06Z",
+   "desc": "Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Cont",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Sırbistan’daki Fabrika Patlamasında Rusya Şüphesi",
+   "link": "https://www.savunmasanayist.com/sirbistandaki-fabrika-patlamasinda-rusya-suphesi/",
+   "date": "2026-12-23T07:12:09Z",
+   "desc": "Sırbistan’daki Prva Iskra patlayıcı fabrikasında 20 kişinin hayatını kaybettiği patlamaların arkasında Rus istihbaratının olabileceği öne sürüldü. Batılı istihbarat kaynakları, başkent Belgrad’ın güneybatısındaki Barič b",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Sirbistan-patlama-2.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "British-owned US firms lost clearances, Thatcher was told",
+   "link": "https://ukdefencejournal.org.uk/british-owned-us-firms-lost-clearances-thatcher-was-told/",
+   "date": "2026-12-23T07:00:15Z",
+   "desc": "Margaret Thatcher was briefed in the early 1980s that American firms bought by British defence companies were losing the security clearances they needed to bid for classified work, according to papers released at the Nat",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "The skills and pride behind dismantling a nuclear submarine",
+   "link": "https://ukdefencejournal.org.uk/the-skills-and-pride-behind-dismantling-a-nuclear-submarine/",
+   "date": "2026-12-23T06:30:30Z",
+   "desc": "Babcock engineers at Rosyth have designed and built a new radioactive waste store in under a year for the dismantling of the Royal Navy’s old nuclear submarines, and it is due to be finished early next year, according to",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Britain and Norway share Poseidon training and maintenance",
+   "link": "https://ukdefencejournal.org.uk/britain-and-norway-share-poseidon-training-and-maintenance/",
+   "date": "2026-12-23T06:00:33Z",
+   "desc": "Britain and Norway collaborate closely on P-8A Poseidon maritime patrol aircraft, including joint aircrew training, shared resources and reciprocal maintenance, according to an answer given in Parliament . Ben Obese-Ject",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Babcock and Skyral model whether Army can sustain a fight",
+   "link": "https://ukdefencejournal.org.uk/babcock-and-skyral-model-whether-army-can-sustain-a-fight/",
+   "date": "2026-12-23T05:00:33Z",
+   "desc": "Babcock and simulation specialist Skyral have demonstrated a digital tool designed to show whether the British Army can sustain combat power through a campaign, from mobilisation to regeneration, according to Babcock . M",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Nuclear attack submarine disappears at Rosyth",
    "link": "https://ukdefencejournal.org.uk/nuclear-attack-submarine-disappears-at-rosyth/",
@@ -338,12 +442,28 @@
    "source": "rusi"
   },
   {
+   "title": "Episode 137: The New Global Security Stakeholders",
+   "link": "https://www.rusi.org/podcasts/global-security-briefing/episode-137-new-global-security-stakeholders",
+   "date": "2026-12-23T00:00:00Z",
+   "desc": "This joint episode with Radio Davos, the World Economic Forum's podcast, explores how governments and the private sector can collaborate to strengthen global security.",
+   "img": null,
+   "source": "rusi"
+  },
+  {
    "title": "Happy Holidays, Airmen: Wilsbach Authorizes Extra Day Off to Start 2027",
    "link": "https://www.airandspaceforces.com/happy-holidays-airmen-extra-day-off-2027/",
    "date": "2026-12-22T23:21:57Z",
    "desc": "Christmas came early for Airmen this year—with the promise of an extra day or two off. In a holiday message to the force, Chief of Staff Gen. Kenneth S. Wilsbach announced he is authorizing a one-day pass for every Total",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/261217-F-QE874-1140-900x600.jpeg",
    "source": "afmag"
+  },
+  {
+   "title": "RAF Protector Drone Ditches in the Mediterranean Sea",
+   "link": "https://theaviationist.com/2026/12/23/raf-protector-rg1-ditching-reports/",
+   "date": "2026-12-22T23:11:26Z",
+   "desc": "The Ministry of Defence has confirmed that a Royal Air Force MQ-9B Protector RG1 uncrewed aerial vehicle was ditched into the Mediterranean Sea on Dec. 21, 2026 after suffering a technical fault. The incident was first r",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/ProtectorRG1Ditches_1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
@@ -370,12 +490,36 @@
    "source": "afmag"
   },
   {
+   "title": "Shield AI’s X-BAT Prototype Runs Engine in Vertical Position on Launch Platform",
+   "link": "https://theaviationist.com/2026/12/22/x-bat-runs-engine-in-vertical-position/",
+   "date": "2026-12-22T21:49:55Z",
+   "desc": "The test marks another step in the development of the VTOL strike drone, as Shield AI prepares to test the aircraft with its F110 engine equipped with the AVEN thrust-vectoring nozzle. Shield AI took a major step forward",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Shield-AI-XBAT-1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Congress Faces Busy January with Oversight Hearings, NDAA Still to Do",
    "link": "https://www.airandspaceforces.com/congress-faces-busy-january-with-oversight-hearings-ndaa-still-to-do/",
    "date": "2026-12-22T21:08:45Z",
    "desc": "The first month of 2027 is shaping up to be a blockbuster one for defense issues in Congress, as lawmakers will convene Jan. 3 with work to do on the fiscal 2027 National Defense Authorization bill and a series of oversi",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/02/2560px-United_States_Capitol_-_west_front_EL-900x600.jpg",
    "source": "afmag"
+  },
+  {
+   "title": "White House tells agencies to enforce existing laws on AI",
+   "link": "https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/",
+   "date": "2026-12-22T20:29:00Z",
+   "desc": "Amid calls for new regulations on artificial intelligence, the White House is instructing agencies to apply current laws to protect Americans from threats such as cyber hacks. “As SI models and SI-enabled applications ar",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2305151258/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Italy “Categorically Denies” Transfer of Eurofighters to Ukraine",
+   "link": "https://theaviationist.com/2026/12/22/italy-categorically-denies-transfer-of-eurofighters-to-ukraine/",
+   "date": "2026-12-22T20:07:19Z",
+   "desc": "The Italian Ministry of Defense denied the transfer of 12 Tranche 1 Eurofighters to Ukraine reported by Bloomberg. The Italian Ministry of Defense “categorically denied” the information in a report by Bloomberg which men",
+   "img": "https://theaviationist.com/wp-content/uploads/2024/07/Italy_Eurofighter_Typhoon__Tranche_4_2.jpg",
+   "source": "aviationist"
   },
   {
    "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
@@ -458,14 +602,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Turkish pilots fly first solo Typhoon sorties with the RAF",
-   "link": "https://ukdefencejournal.org.uk/turkish-pilots-fly-first-solo-typhoon-sorties-with-the-raf/",
-   "date": "2026-12-22T16:00:20Z",
-   "desc": "Two Turkish Air Force pilots have completed their first solo flights in Typhoons with the RAF’s 29 Squadron Operational Conversion Unit, the first from Turkey to do so, according to the Royal Air Force . The RAF said the",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
    "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
    "date": "2026-12-22T15:48:32Z",
@@ -490,36 +626,12 @@
    "source": "defensenews"
   },
   {
-   "title": "US Army in Europe lends drones to units without their own",
-   "link": "https://ukdefencejournal.org.uk/us-army-in-europe-lends-drones-to-units-without-their-own/",
-   "date": "2026-12-22T15:00:27Z",
-   "desc": "Units across US Army Europe and Africa can borrow small uncrewed aircraft from a lending closet at Balli Airfield in Vilseck, Germany, to cover gaps left by procurement delays, according to the US Army . The 7th Army Tra",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
    "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
    "date": "2026-12-22T14:42:00Z",
    "desc": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
    "img": "https://cdn.jwplayer.com/videos/pnAdLNz6-5ZsksG4j.mp4",
    "source": "defensenews"
-  },
-  {
-   "title": "Four men cleared in RAF Fairford investigation",
-   "link": "https://ukdefencejournal.org.uk/four-men-cleared-in-raf-fairford-investigation/",
-   "date": "2026-12-22T14:16:13Z",
-   "desc": "Four men arrested near RAF Fairford in Gloucestershire in September will face no further action and their bail conditions have been lifted, while two other men remain charged under the National Security Act, according to",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Ajax support deal will not replace Army REME mechanics",
-   "link": "https://ukdefencejournal.org.uk/ajax-support-deal-will-not-replace-army-reme-mechanics/",
-   "date": "2026-12-22T14:00:46Z",
-   "desc": "The wider support package agreed for the Ajax armoured vehicle will not replace the maintenance work carried out by Royal Electrical and Mechanical Engineers soldiers, according to an answer given in Parliament. Ben Obes",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
@@ -546,36 +658,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Reserve gunship crews train with U.S. Marines in Steel Knight",
-   "link": "https://ukdefencejournal.org.uk/reserve-gunship-crews-train-with-u-s-marines-in-steel-knight/",
-   "date": "2026-12-22T13:00:26Z",
-   "desc": "Reserve Air Commandos flying the AC-130J Ghostrider gunship have trained alongside US Marines in Exercise Steel Knight 26 at Twentynine Palms in California, including live-fire events, according to the US Air Force . Ste",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "STARK unveils layered counter-drone system with lasers",
-   "link": "https://ukdefencejournal.org.uk/stark-unveils-layered-counter-drone-system-with-lasers/",
-   "date": "2026-12-22T12:30:56Z",
-   "desc": "German defence technology company STARK has unveiled an integrated counter-drone system that links sensors and weapons from different manufacturers under its Minerva command software, including interceptor drones, a lase",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Then Attorney General warned Cabinet on Trident speculation",
-   "link": "https://ukdefencejournal.org.uk/then-attorney-general-warned-cabinet-on-trident-speculation/",
-   "date": "2026-12-22T12:00:56Z",
-   "desc": "Lord Goldsmith, then Attorney General, told Cabinet not to speculate on when Britain might use nuclear weapons, warning it could invite judicial review and undermine deterrence, at the meeting that agreed to renew Triden",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "RAF secretly doubled alert fighters after New York attacks",
-   "link": "https://ukdefencejournal.org.uk/raf-secretly-doubled-alert-fighters-after-new-york-attacks/",
-   "date": "2026-12-22T11:00:55Z",
-   "desc": "The RAF doubled the Tornado F3 fighters on 15-minute alert from two to four on 11 September 2001 without making it public, and ministers were told shooting down an airliner would be a last resort, according to papers rel",
-   "img": null,
-   "source": "ukdj"
+   "title": "Drone-Fragment Damage Seen on Ukrainian F-16 at Belgian Repair Facility",
+   "link": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16/",
+   "date": "2026-12-22T11:07:40Z",
+   "desc": "A news feature by Belgium’s VRT News showed a Ukrainian Air Force F-16 being repaired at Sabena Engineering, with damage caused by debris from a close-range interception of a Russian kamikaze drone. A news segment by Bel",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Ukraine-F-16-Battle-Damaged-1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "ROKETSAN’dan Kritik Teslimat: TAYFUN BLOK-3 Envanterde",
@@ -714,6 +802,14 @@
    "source": "twz"
   },
   {
+   "title": "MQ-25A Stingray Arrives at NAS Patuxent River",
+   "link": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/",
+   "date": "2026-12-21T18:09:33Z",
+   "desc": "The MQ-25A Stingray completed its first ferry flight from MidAmerica Airport to NAS Patuxent River, flying 875 miles nonstop. The U.S. Navy announced that the MQ-25A Stingray uncrewed tanker completed its first ferry fli",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/MQ-25_Pax_River_10171805.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
    "link": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
    "date": "2026-12-21T18:02:39Z",
@@ -762,6 +858,14 @@
    "source": "breakingdefense"
   },
   {
+   "title": "Royal Air Force Begins Trials of New Aerial Firefighting Capability",
+   "link": "https://theaviationist.com/2026/12/21/raf-trials-firefighting-capability/",
+   "date": "2026-12-21T15:33:15Z",
+   "desc": "On Dec. 17, 2026, JADTEU commenced live test drops of the Caylym Guardian firefighting system from an A400M Atlas C1. Using pallet-loaded cardboard crates, the system could also be carried by the RAF’s C-17s and Chinooks",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/UK_AerialFirefighting_1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Brazil orders 16 additional Gripen E fighters from Saab",
    "link": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
    "date": "2026-12-21T15:23:28Z",
@@ -776,6 +880,14 @@
    "desc": "Rocket Lab has carried out the opening flight in a $266m suborbital launch programme for the US Space Force, marking the start of what the company says is its biggest launch deal.",
    "img": null,
    "source": "airforcetech"
+  },
+  {
+   "title": "Fourth T-7A Red Hawk Arrives at Randolph as Questions Remain Over Training Readiness",
+   "link": "https://theaviationist.com/2026/12/21/fourth-t-7a-red-hawk-arrives-at-randolph/",
+   "date": "2026-12-21T14:37:07Z",
+   "desc": "The delivery marks progress in the long-delayed program, although technical deficiencies and proposed congressional restrictions could still affect the start of student pilot training. Boeing has delivered another T-7A R",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/10168493.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
@@ -799,22 +911,6 @@
    "date": "2026-12-21T12:57:54Z",
    "desc": "BAYKAR üretimi 2 adet Bayraktar KIZILELMA, yurt içindeki bir kullanıcıya 22 Aralık’ta teslim edilecek. Türkiye’nin envanterindeki KIZILELMA sayısı 5’e yükselecek. Türkiye, insansız savaş uçağını operasyonel olarak envant",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Bayraktar-KIZILELMA.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
-   "link": "https://www.savunmasanayist.com/dunyanin-ilk-hibrit-itkili-fuzesi-f1in-testleri-suruyor/",
-   "date": "2026-12-21T11:23:36Z",
-   "desc": "DELTAV tarafından geliştirilen taktik balistik sınıftaki hibrit itkili F1 füzesinin uçuş testleri sürüyor. SSB Başkanı Prof. Dr. Haluk Görgün, bu gelişmeyle hibrit roket motoru teknolojisinin askeri uygulamalarda kullanı",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/DELTAV-F1-2.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "İrlanda, 150 Araçlık Savunma Paketi İçin Fransa ile Masada",
-   "link": "https://www.savunmasanayist.com/irlanda-150-araclik-savunma-paketi-icin-fransa-ile-masada/",
-   "date": "2026-12-21T10:23:18Z",
-   "desc": "İrlanda, Fransa’nın SCORPION programı kapsamında 144 zırhlı araç ve 6 adet 155 mm CAESAR Mk2 kundağı motorlu obüs tedarik etmeyi planlıyor. İrlanda, kara kuvvetlerinin modernizasyonu kapsamında Fransa ile yürüttüğü zırhl",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/VBMR-Serval-4x4-1.jpg",
    "source": "savunmasanayist"
   },
   {
@@ -978,14 +1074,6 @@
    "source": "twz"
   },
   {
-   "title": "Romania and Turkey Scrambled F-16s Four Times in One Day After Black Sea Radar Contacts",
-   "link": "https://theaviationist.com/2026/12/18/romania-turkey-scrambled-f-16s-four-times/",
-   "date": "2026-12-18T22:09:16Z",
-   "desc": "Four separate episodes involving unidentified aerial targets were reported near Romania’s Black Sea coast on Dec. 18, including one in which two targets entered Romanian airspace, triggering repeated fighter scrambles an",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Romania-F-16-Drone-Alert-1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
    "link": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
    "date": "2026-12-18T21:39:15Z",
@@ -1024,14 +1112,6 @@
    "desc": "Boeing Defence Australia has completed construction of a production facility for its MQ-28 Ghost Bat autonomous aircraft at the Wellcamp Defence and Aerospace Precinct in Toowoomba, Queensland.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Boeing Australia Ready to Start MQ-28 Production in 2027",
-   "link": "https://theaviationist.com/2026/12/18/boeing-australia-mq-28-production-in-2027/",
-   "date": "2026-12-18T12:39:23Z",
-   "desc": "Boeing completed a new 10,000 square meters MQ-28 Production Facility in Australia, where production of the Ghost Bat is planned to begin in early 2027. Boeing Australia has announced on Dec. 17, 2026 , the completion of",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/07/9774108.jpg",
-   "source": "aviationist"
   },
   {
    "title": "North Korea’s Emerging Drone-Enabled Way of War",
@@ -1122,14 +1202,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Leonardo Team Up With Babcock to Offer M-346 for UK Jet Trainer Requirement",
-   "link": "https://theaviationist.com/2026/12/17/leonardo-babcock-m346-uk/",
-   "date": "2026-12-17T10:33:31Z",
-   "desc": "Leonardo and UK firm Babcock have signed an MoU setting out a joint bid for the UK’s new jet trainer requirement, offering the M-346 Block 20 for advanced pilot training and for the Red Arrows display team. New productio",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/m346ukbid_1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Forecast: Israel defence market data (2026-2035)",
    "link": "https://www.airforce-technology.com/features/forecast-israel-defence-market-data-2026-2035/",
    "date": "2026-12-17T10:26:46Z",
@@ -1142,14 +1214,6 @@
    "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
    "date": "2026-12-17T09:00:12Z",
    "desc": "In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fe",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
-   "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
-   "link": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
-   "date": "2026-12-17T08:30:43Z",
-   "desc": "Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain ",
    "img": null,
    "source": "warontherocks"
   },
@@ -1168,22 +1232,6 @@
    "desc": "In the age of AI, it’s not enough for the Army to just keep track of how many munitions it has and how many it’s using downrange and in training. So when it came time to sunset the 20-year-old Total Ammunitions Managemen",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/16/10161381/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "The estimated cost of the Sentinel ICBM program has doubled",
-   "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
-   "date": "2026-12-17T02:47:23Z",
-   "desc": "The Sentinel intercontinental ballistic missile program could cost $185 billion over the coming decades, Pentagon officials said Wednesday, more than double what the Air Force had expected to spend in 2020. The officials",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/16/9523938/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "USAF Officer Becomes First Known Conscientious Objector to Leave Service Over U.S.-Iran War",
-   "link": "https://theaviationist.com/2026/12/17/usaf-conscientious-objector-iran-war/",
-   "date": "2026-12-17T01:03:32Z",
-   "desc": "26 year old 2nd Lt. Alejandro Muniz applied to be discharged from the U.S. Air Force in May 2026 citing moral objections to the U.S.-Iran conflict, a request which was finally approved by SECAF on Dec. 15. Becoming the f",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/usafconscientiousobjector_1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "Europe Seized Shadow-Fleet Ships in 2026 but Missed an Opportunity",
@@ -1226,14 +1274,6 @@
    "source": "rusi"
   },
   {
-   "title": "Italy Celebrates Ten Years of F-35 Service",
-   "link": "https://theaviationist.com/2026/12/16/f-35-10-years-italy/",
-   "date": "2026-12-16T22:46:04Z",
-   "desc": "Ten years after the first two F-35As arrived at Amendola Air Base, Italy is operating both conventional and STOVL variants while contributing to the global production and sustainment network. Dec. 12, 2026, marked ten ye",
-   "img": "https://theaviationist.com/wp-content/uploads/2025/11/IMG_2629.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
    "link": "https://www.airforce-technology.com/news/marshall-aerospace-france-c-130h/",
    "date": "2026-12-16T16:24:12Z",
@@ -1248,14 +1288,6 @@
    "desc": "General Atomics Aeronautical Systems (GA-ASI) is using its own funds to restart MQ-9A Reaper production and expand repair capacity, as the US Air Force seeks to replenish aircraft lost during sustained operations.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "F-35 Lightning II Celebrates 20 Years From First Flight",
-   "link": "https://theaviationist.com/2026/12/16/f-35-20-years/",
-   "date": "2026-12-16T15:53:05Z",
-   "desc": "In the last 20 years, the F-35 has evolved from an ambitious and development program into a cornerstone of allied airpower, reshaping military aviation while continuing to face significant challenges. Dec. 15, 2026, mark",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/IMG_2220.jpg",
-   "source": "aviationist"
   },
   {
    "title": "Technology to Attribute Mysterious Outbreaks Already Exists. The Political Will to Enable It Doesn't",
@@ -1274,44 +1306,12 @@
    "source": "rand"
   },
   {
-   "title": "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
-   "link": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
-   "date": "2026-12-16T09:00:06Z",
-   "desc": "On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not ",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
-   "title": "How Sudan’s Conflict Explains the World",
-   "link": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
-   "date": "2026-12-16T08:30:46Z",
-   "desc": "A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned ",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
    "title": "Editorial: RUSI Journal, Issue 7, 2026",
    "link": "https://www.rusi.org/explore-our-research/publications/rusi-journal/editorial-rusi-journal-issue-7-2026",
    "date": "2026-12-16T00:00:00Z",
    "desc": "Kevin Rowlands, Editor of the RUSI Journal, introduces 2026's Issue 7.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Recording: RUSI/Atlantic Council Cloud Sovereignty",
-   "link": "https://www.rusi.org/research-event-recordings/recording-rusiatlantic-council-cloud-sovereignty",
-   "date": "2026-12-16T00:00:00Z",
-   "desc": "A webinar discussing the launch of the RUSI/Atlantic Council Cloud Sovereignty Dataset.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "China’s Massive ‘GJ-X’ Flying Wing Drone Emerges in New Images",
-   "link": "https://theaviationist.com/2026/12/15/china-gj-x-flying-wing-drone-new-images/",
-   "date": "2026-12-15T19:50:21Z",
-   "desc": "Satellite images from 2025 to 2026, analyzed by the Mitchell Institute for Aerospace Studies, show in clearer detail the ‘GJ-X’ drone at Malan Air Base, alongside other drones and frontline aircraft. The article has been",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-GJ-X-Drone-1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "2026 RAND Wrap-Up: Research That Defined Our Year",
