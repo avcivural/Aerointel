@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:24:27Z",
+ "generated": "2026-12-23T03:28:02Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-22T18:00:00Z",
    "error": null,
-   "ms": 171
+   "ms": 380
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-22T20:00:00Z",
    "error": null,
-   "ms": 137
+   "ms": 102
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-22T18:59:01Z",
    "error": null,
-   "ms": 541
+   "ms": 635
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-22T23:21:57Z",
    "error": null,
-   "ms": 203
+   "ms": 115
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-21T15:23:28Z",
    "error": null,
-   "ms": 82
+   "ms": 143
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-22T22:34:51Z",
    "error": null,
-   "ms": 192
+   "ms": 177
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-22T19:08:45Z",
    "error": null,
-   "ms": 340
+   "ms": 547
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 193
+   "ms": 241
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-22T17:00:22Z",
+   "latest": "2026-12-23T00:01:19Z",
    "error": null,
-   "ms": 787
+   "ms": 1929
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-20T20:44:09Z",
    "error": null,
-   "ms": 74
+   "ms": 97
   },
   {
    "id": "rusi",
@@ -268,15 +268,14 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 57
+   "ms": 274
   },
   {
    "id": "eurosd",
-   "status": "ok",
-   "count": 6,
-   "latest": "2026-12-22T07:17:24Z",
-   "error": null,
-   "ms": 551
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 520: <none>"
   },
   {
    "id": "savunmasanayist",
@@ -284,15 +283,14 @@
    "count": 10,
    "latest": "2026-12-22T19:17:01Z",
    "error": null,
-   "ms": 500
+   "ms": 473
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-22T14:05:03Z",
-   "error": null,
-   "ms": 1845
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
@@ -307,22 +305,30 @@
    "sources": 4
   },
   {
-   "term": "F-35",
-   "n": 5,
-   "sources": 4
-  },
-  {
    "term": "Europe",
    "n": 5,
    "sources": 4
   },
   {
-   "term": "ABD",
-   "n": 5,
+   "term": "Senate",
+   "n": 4,
+   "sources": 3
+  },
+  {
+   "term": "RAF",
+   "n": 4,
    "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Nuclear attack submarine disappears at Rosyth",
+   "link": "https://ukdefencejournal.org.uk/nuclear-attack-submarine-disappears-at-rosyth/",
+   "date": "2026-12-23T00:01:19Z",
+   "desc": "More than 90 per cent of the former Royal Navy submarine Swiftsure has been recycled in what Babcock and the Ministry of Defence call a world first, after its reactor compartment was taken apart at Rosyth, according to r",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Episode 9: Sanctions in 2026: A Few Lessons and a Wish List",
    "link": "https://www.rusi.org/podcasts/suspicious-transaction-report/episode-9-sanctions-2026-few-lessons-and-wish-list",
@@ -508,14 +514,6 @@
    "source": "ukdj"
   },
   {
-   "title": "Suudi Arabistan Devlet Bakanı Bandar bin Ibrahim Al-Khorayef, FNSS tesislerini ziyaret etti",
-   "link": "https://defensehere.com/tr/suudi-arabistan-devlet-bakani-bandar-bin-ibrahim-al-khorayef-fnss-tesislerini-ziyaret-etti/",
-   "date": "2026-12-22T14:05:03Z",
-   "desc": "FNSS Savunma, Suudi Arabistan Devlet Bakanı ve Askeri Sanayiler Genel Otoritesi (GAMI) Başkan Vekili Bandar bin Ibrahim Al-Khorayef’i tesislerinde ağırladı. FNSS, sosyal medya hesabından yaptığı paylaşımda, Al-Khorayef v",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Ajax support deal will not replace Army REME mechanics",
    "link": "https://ukdefencejournal.org.uk/ajax-support-deal-will-not-replace-army-reme-mechanics/",
    "date": "2026-12-22T14:00:46Z",
@@ -540,36 +538,12 @@
    "source": "defensenews"
   },
   {
-   "title": "Yerli ve millî ASBOT, Deniz Polisi emrinde görev yapıyor",
-   "link": "https://defensehere.com/tr/yerli-ve-milli-asbot-deniz-polisi-emrinde-gorev-yapiyor/",
-   "date": "2026-12-22T13:37:22Z",
-   "desc": "Yerli ve millî imkânlarla geliştirilen ASBOT, Emniyet Genel Müdürlüğü Deniz Polisi emrinde görevlerini sürdürüyor. ASFAT, sosyal medya hesabından yaptığı paylaşımda, ASBOT’un yüksek manevra kabiliyeti ve süratiyle denizl",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "F-35 alımı ABD ile Belçika arasında egemenlik tartışmasına yol açtı",
-   "link": "https://defensehere.com/tr/f-35-alimi-abd-ile-belcika-arasinda-egemenlik-tartismasina-yol-acti/",
-   "date": "2026-12-22T13:22:08Z",
-   "desc": "Belçika’da hükümet krizi nedeniyle 11 ilave F-35 savaş uçağının satın alınmasına ilişkin kararın ertelenmesi, Brüksel ile Washington arasında tartışmaya yol açarken Belçika Dışişleri Bakanı Maxime Prevot, ABD’nin alımın ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "TUSAŞ Vites Yükseltiyor: 2027 Hedefleri",
    "link": "https://www.savunmasanayist.com/tusas-vites-yukseltiyor-2027-hedefleri/",
    "date": "2026-12-22T13:19:38Z",
    "desc": "TUSAŞ, 2027’de T925 Genel Maksat Helikopteri’nin ilk uçuşunu ve yerli TS1400 turboşaft motoruyla donatılan ilk seri üretim GÖKBEY helikopterini seri üretim hattın dan çıkarmayı planlıyor. Türk Havacılık ve Uzay Sanayii (",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2020/12/TS1400.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Japonya’daki ankete göre, halkın yarısından fazlası hükümetin savunma yatırımlarını destekliyor",
-   "link": "https://defensehere.com/tr/japonyadaki-ankete-gore-halkin-yarisindan-fazlasi-hukumetin-savunma-yatirimlarini-destekliyor/",
-   "date": "2026-12-22T13:17:57Z",
-   "desc": "Japonya’da yapılan ankette, halkın yarısından fazlasının hükümetin savunma harcamalarının artırılması politikalarını desteklediği ortaya çıktı. Tokyo merkezli ulusal Nikkei gazetesi ve TV Tokyo tarafından 18-20 Aralık ta",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Reserve gunship crews train with U.S. Marines in Steel Knight",
@@ -596,14 +570,6 @@
    "source": "ukdj"
   },
   {
-   "title": "ASELSAN, yerli tedarikçileriyle üretim ekosistemini güçlendiriyor",
-   "link": "https://defensehere.com/tr/aselsan-yerli-tedarikcileriyle-uretim-ekosistemini-guclendiriyor/",
-   "date": "2026-12-22T11:01:23Z",
-   "desc": "ASELSAN, teleskopik yükseltme sistemlerinde uzmanlaşan yerli tedarikçisi MASTTECH ile işbirliği yaparak millî üretim ekosistemini güçlendirmeye devam ediyor. ASELSAN, sosyal medya hesabından yaptığı paylaşımda, mühendisl",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "RAF secretly doubled alert fighters after New York attacks",
    "link": "https://ukdefencejournal.org.uk/raf-secretly-doubled-alert-fighters-after-new-york-attacks/",
    "date": "2026-12-22T11:00:55Z",
@@ -618,46 +584,6 @@
    "desc": "ROKETSAN Genel Müdürü Murat İkinci, TAYFUN BLOK 3 Balistik Füzesi’nin envantere teslimatlarının başladığını açıkladı. Arayıcı başlık ve delici harp başlığıyla donatılan gemisavar kabiliyetli füzenin ardından TAYFUN BLOK ",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/07/TAYFUN-BLOK-3-FUZESI.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "GKRY, büyük ABD uçakları için Baf hava üssünü genişletecek",
-   "link": "https://defensehere.com/tr/gkry-buyuk-abd-ucaklari-icin-baf-hava-ussunu-genisletecek/",
-   "date": "2026-12-22T10:20:47Z",
-   "desc": "Güney Kıbrıs Rum Yönetimi’nin (GKRY) büyük ABD uçaklarını ağırlayabilmek için Baf hava üssünü genişleteceği belirtildi. Kathimerini gazetesinin haberine göre, GKRY daha büyük ABD uçaklarını ağırlayabilmesi için Baf’taki ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Scrapping Trident would end UK sub building, ministers heard",
-   "link": "https://ukdefencejournal.org.uk/scrapping-trident-would-end-uk-sub-building-ministers-heard/",
-   "date": "2026-12-22T10:00:05Z",
-   "desc": "Ministers were warned in November 2006 that if Britain did not build new submarines to carry Trident, it would probably lose the ability to build nuclear-powered submarines at all, according to Cabinet minutes released a",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "GES Mühendislik, yerli mühendislik çözümlerini küresel pazarlara taşımaya hazırlanıyor",
-   "link": "https://defensehere.com/tr/ges-muhendislik-yerli-muhendislik-cozumlerini-kuresel-pazarlara-tasimaya-hazirlaniyor/",
-   "date": "2026-12-22T09:10:10Z",
-   "desc": "2013 yılında Ankara’da kurulan GES Mühendislik, savunma sanayisine yönelik entegre sistemlerin tasarım ve üretimini gerçekleştirerek sektördeki faaliyetlerini sürdürüyor. Teleskopik mastlardan treyler sistemlerine, seviy",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Pegasus, Boeing 737-10 uçaklarını 2028’de filosuna katmaya başlayacak",
-   "link": "https://defensehere.com/tr/pegasus-boeing-737-10-ucaklarini-2028de-filosuna-katmaya-baslayacak/",
-   "date": "2026-12-22T09:04:30Z",
-   "desc": "Pegasus Hava Yolları Üst Yöneticisi (CEO) Güliz Öztürk, yılın 9 ayında yolcu sayısını 33,4 milyona, toplam gelirleri ise yüzde 8 artışla 2,8 milyar avroya çıkardıklarını belirterek, 2027’de yeni hatlar ve kapasite artışı",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "ABD ordusu, Küba civarında askeri tatbikat yaptı",
-   "link": "https://defensehere.com/tr/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti/",
-   "date": "2026-12-22T08:59:59Z",
-   "desc": "ABD ordusu, Washington yönetiminin Küba’ya baskıyı artırdığı bir dönemde Karayipler civarında askeri tatbikat düzenledi. ABD Güney Saha Komutanlığı (SOUTHCOM) sözcüsü, CNN’e Karayipler’de yürütülen eğitim faaliyetlerine ",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Belçika F-35 Alımını Durdurdu: ABD Baskı Yapıyor",
@@ -676,28 +602,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Milli füze SUNGUR’a Avrupa yolu göründü",
-   "link": "https://defensehere.com/tr/milli-fuze-sungura-avrupa-yolu-gorundu/",
-   "date": "2026-12-22T07:52:06Z",
-   "desc": "Türk savunma sanayisinin lider füze, roket ve mühimmat üreticisi ROKETSAN, ihracat başarılarına Slovakya ile yeni bir halka eklemeye hazırlanıyor. ROKETSAN tarafından geliştirilen SUNGUR Hava Savunma Füze Sistemi’nin, om",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "ABD’den Suudi Arabistan’a Onay: 12 Milyar Dolarlık Sistem",
    "link": "https://www.savunmasanayist.com/abdden-suudi-arabistana-onay-12-milyar-dolarlik-sistem/",
    "date": "2026-12-22T07:27:27Z",
    "desc": "ABD, Suudi Arabistan’a balistik füze erken ihbar uyduları, uydu yer kontrol istasyonları ve sistemlerini kapsayan 12 milyar dolarlık olası satışa onay verdi. Tedarik, Riyad’ın balistik füze tehditlerini daha erken tespit",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/fuze-erken-ihbar-uydusu.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Philipp E. Müller will be the new Chief Financial Officer",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55037/philipp-e-muller/",
-   "date": "2026-12-22T07:17:24Z",
-   "desc": "The Supervisory Board of Rheinmetall AG has appointed Philipp E. Müller (48) as Chief Financial Officer (CFO). Müller will assume … mehr... The post Philipp E. Müller will be the new Chief Financial Officer appeared firs",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/04/rheinmetall-logo-300x160.jpg",
-   "source": "eurosd"
   },
   {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
@@ -892,14 +802,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
-   "link": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800/",
-   "date": "2026-12-21T12:28:55Z",
-   "desc": "HII’s Newport News Shipbuilding division delivered Virginia -class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follows … mehr... The post HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) ",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/DCS_26_262_855_d2b7b265be-300x200.webp",
-   "source": "eurosd"
-  },
-  {
    "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
    "link": "https://www.savunmasanayist.com/dunyanin-ilk-hibrit-itkili-fuzesi-f1in-testleri-suruyor/",
    "date": "2026-12-21T11:23:36Z",
@@ -922,14 +824,6 @@
    "desc": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/11/manama-dialgoue-scaled-e1763127211672-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Is France Burning?",
-   "link": "https://euro-sd.com/2026/12/articles/exclusive/54963/france/",
-   "date": "2026-12-21T09:26:26Z",
-   "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
@@ -1012,14 +906,6 @@
    "source": "afmag"
   },
   {
-   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
-   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
-   "date": "2026-12-20T07:57:36Z",
-   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
-   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "A warning from tomorrow",
    "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
    "date": "2026-12-19T20:56:45Z",
@@ -1058,14 +944,6 @@
    "desc": "The new contract will bring Brazil’s planned Gripen fleet to 52 aircraft, including 44 single-seat Gripen Es and eight two-seat Gripen Fs. Brazil signed on Dec. 18, 2026, a contract with Swedish defense company Saab for ",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Brazil-More-Gripens-1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
-   "date": "2026-12-19T07:57:59Z",
-   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
@@ -1154,14 +1032,6 @@
    "desc": "Boeing completed a new 10,000 square meters MQ-28 Production Facility in Australia, where production of the Ghost Bat is planned to begin in early 2027. Boeing Australia has announced on Dec. 17, 2026 , the completion of",
    "img": "https://theaviationist.com/wp-content/uploads/2026/07/9774108.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Enforce Tac 2027 combines growth with new momentum",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
-   "date": "2026-12-18T10:10:54Z",
-   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "North Korea’s Emerging Drone-Enabled Way of War",
