@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:55:42Z",
+ "generated": "2026-12-24T21:45:12Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,17 +186,17 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T11:53:30Z",
+   "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 332
+   "ms": 154
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-24T15:00:00Z",
+   "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 257
+   "ms": 146
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 275
+   "ms": 86
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 298
+   "ms": 193
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 173
+   "ms": 142
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-23T21:30:47Z",
+   "latest": "2026-12-24T18:02:23Z",
    "error": null,
-   "ms": 239
+   "ms": 138
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-24T09:00:45Z",
    "error": null,
-   "ms": 227
+   "ms": 159
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 251
+   "ms": 122
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T16:21:52Z",
+   "latest": "2026-12-24T21:00:12Z",
    "error": null,
-   "ms": 725
+   "ms": 1094
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 116
+   "ms": 61
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 236
+   "ms": 457
   },
   {
    "id": "eurosd",
@@ -276,33 +276,33 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 422
+   "ms": 369
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T15:56:25Z",
+   "latest": "2026-12-24T17:22:13Z",
    "error": null,
-   "ms": 771
+   "ms": 344
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T07:09:50Z",
+   "latest": "2026-12-24T18:07:47Z",
    "error": null,
-   "ms": 1552
+   "ms": 1335
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
-   "n": 7,
-   "sources": 4
+   "n": 5,
+   "sources": 3
   },
   {
-   "term": "Pentagon",
+   "term": "KAAN",
    "n": 5,
    "sources": 2
   },
@@ -312,17 +312,145 @@
    "sources": 4
   },
   {
-   "term": "SpaceX",
+   "term": "Christmas",
    "n": 4,
-   "sources": 4
+   "sources": 2
   },
   {
-   "term": "Gripen",
+   "term": "China",
    "n": 4,
-   "sources": 3
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Al-Qaeda-inspired attack plotter jailed for twenty years",
+   "link": "https://ukdefencejournal.org.uk/al-qaeda-inspired-attack-plotter-jailed-for-twenty-years/",
+   "date": "2026-12-24T21:00:12Z",
+   "desc": "A 22-year-old man who travelled to targets in Windsor and Slough more than 70 times intending to carry out attacks on civilians and military targets has been sentenced to 20 years in prison, according to Counter Terroris",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Culdrose to help train Norway’s new Merlin crews",
+   "link": "https://ukdefencejournal.org.uk/culdrose-to-help-train-norways-new-merlin-crews/",
+   "date": "2026-12-24T20:00:58Z",
+   "desc": "Royal Naval Air Station Culdrose will help train Norway’s next generation of anti-submarine aviators and engineers after Oslo bought Leonardo AW101 Merlin helicopters to fly from its new Type 26 frigates, according to th",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Five videos, and video programs, of note: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
+   "date": "2026-12-24T20:00:00Z",
+   "desc": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/old-timey-camera-scaled-e1797387956260-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "American supercarrier heads in for major refit",
+   "link": "https://ukdefencejournal.org.uk/american-supercarrier-heads-in-for-major-refit/",
+   "date": "2026-12-24T19:00:37Z",
+   "desc": "The Nimitz-class aircraft carrier USS Abraham Lincoln has arrived at Naval Base Kitsap in Bremerton, Washington, changing home port to begin a long-planned docking maintenance period at Puget Sound Naval Shipyard, accord",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Hegseth authorizes more military flights for ICE deportations",
+   "link": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+   "date": "2026-12-24T18:20:26Z",
+   "desc": "The Pentagon has signed off on a request from the Department of Homeland Security’s Immigration and Customs Enforcement for hundreds of hours of military flights to transport “illegal aliens” between facilities inside th",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2195715523.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
+   "link": "https://defensehere.com/tr/kaan-1-ilk-ucusunu-basariyla-gerceklestirdi/",
+   "date": "2026-12-24T18:07:47Z",
+   "desc": "Türkiye’nin millî muharip uçak projesinde önemli bir aşama daha geride bırakıldı. KAAN’ın seri üretime esas teşkil edecek ilk prototipi KAAN-1, ilk uçuşunu gerçekleştirdi. Cumhurbaşkanı Recep Tayyip Erdoğan, sosyal medya",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Bunker Talk: Keep An Eye On The Chimney Edition",
+   "link": "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
+   "date": "2026-12-24T18:02:23Z",
+   "desc": "Ho! Ho! Ho! Welcome to Bunker Talk! I want to wish all our readers Merry Christmas and happy holidays! Thank you all for supporting what we do here by reading, commenting, sharing links and grabbing a shirt or two. We li",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/F16-Santa.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Cadet sites beyond economic repair not counted centrally",
+   "link": "https://ukdefencejournal.org.uk/cadet-sites-beyond-economic-repair-not-counted-centrally/",
+   "date": "2026-12-24T18:00:53Z",
+   "desc": "The Ministry of Defence does not hold a central figure for how many cadet sites are uneconomic to repair, and a survey of the cadet estate has yet to begin beyond a planned pilot in the North West, according to answers g",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Mısır ve Hindistan savunma sanayii işbirliğini güçlendirmeyi görüştü",
+   "link": "https://defensehere.com/tr/misir-ve-hindistan-savunma-sanayii-isbirligini-guclendirmeyi-gorustu/",
+   "date": "2026-12-24T17:42:36Z",
+   "desc": "Mısır Savunma Bakanı Eşref Zahir, Hindistan’a gerçekleştirdiği iki günlük ziyaret kapsamında Hindistan Savunma Bakanı Rajnath Singh ve diğer üst düzey yetkililerle bir araya geldi. Mısır ordusundan yapılan yazılı açıklam",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "İşte Görüntüler: KAAN P1 Gökyüzünde",
+   "link": "https://www.savunmasanayist.com/iste-goruntuler-kaan-p1-gokyuzunde/",
+   "date": "2026-12-24T17:22:13Z",
+   "desc": "Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen Türkiye’nin 5’inci nesil savaş uçağı KAAN’ın P1 prototipi, yer ve taksi testlerinin ardından ilk uçuşunu başarıyla gerçekleştirdi. Ankara’daki TUSAŞ tesisler",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/turkiyenin-milli-muharip-ucagi-kaanin-ilk-ucusu.webp",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Belçika, 10 F-16 savaş uçağının Ukrayna’ya devri için anlaşmayı imzaladı",
+   "link": "https://defensehere.com/tr/belcika-10-f-16-savas-ucaginin-ukraynaya-devri-icin-anlasmayi-imzaladi/",
+   "date": "2026-12-24T17:18:41Z",
+   "desc": "Belçika Savunma Bakanı Theo Francken, 10 F-16 savaş uçağının Ukrayna’ya devredilmesini öngören anlaşmayı imzaladığını duyurdu. Francken, sosyal medya hesabından yaptığı açıklamada, imza törenine Ukrayna’nın Brüksel Büyük",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "CTech, millî savaş uçağı KAAN’ın kritik teknolojilerinde görev alıyor",
+   "link": "https://defensehere.com/tr/ctech-milli-savas-ucagi-kaanin-kritik-teknolojilerinde-gorev-aliyor/",
+   "date": "2026-12-24T17:12:33Z",
+   "desc": "CTech , Türkiye’nin millî muharip uçağı KAAN projesinde geliştirdiği kritik teknolojilerle yer alıyor. Şirket, KAAN’ın kara kutusu ve görüş hattı haberleşme çözümlerini geliştirdiğini açıkladı. CTech, sosyal medya hesabı",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HaUT14cXYAA1MXR.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "link": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+   "date": "2026-12-24T17:10:56Z",
+   "desc": "Work has started to remove the four arrays for the AN/SPY-1D radar on the U.S. Navy’s Arleigh Burke class destroyer USS Pinckney . A quartet of distinctly different arrays will take their place as part of the integration",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/USS-Pinckney-radar-refit-underway.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Defence civil servants cleared to build AI agents",
+   "link": "https://ukdefencejournal.org.uk/defence-civil-servants-cleared-to-build-ai-agents/",
+   "date": "2026-12-24T17:00:25Z",
+   "desc": "Civil servants at the Ministry of Defence can use AI agents, with most such tools still in trial or beta stages and delivered through Microsoft Copilot, and users must complete training before creating them, according to",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/",
+   "date": "2026-12-24T17:00:00Z",
+   "desc": "A look at the stories that caught the eyes of our European audience.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/eu-nato-flag-scaled-e1777490434397-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Siemens, HAB OSB ile iş birliğini genişletiyor: 400 sanayi kuruluşuna kesintisiz enerji",
+   "link": "https://defensehere.com/tr/siemens-hab-osb-ile-is-birligini-genisletiyor-400-sanayi-kurulusuna-kesintisiz-enerji/",
+   "date": "2026-12-24T16:59:07Z",
+   "desc": "Siemens, Ankara Uzay ve Havacılık İhtisas Organize Sanayi Bölgesi (HAB OSB) ile 2021 yılında başlattığı iş birliğini yeni bir anlaşmayla genişletiyor. Projenin üçüncü fazıyla bölgenin enerji altyapısının güçlendirilmesi ",
+   "img": null,
+   "source": "defensehere"
+  },
   {
    "title": "American nuke sub back at sea after Scotland pit stop",
    "link": "https://ukdefencejournal.org.uk/american-nuke-sub-back-at-sea-after-scotland-pit-stop/",
@@ -372,6 +500,14 @@
    "source": "defenseone"
   },
   {
+   "title": "TSKGV mağazasında KAAN temalı hediye setleri satışta",
+   "link": "https://defensehere.com/tr/tskgv-magazasinda-kaan-temali-hediye-setleri-satista/",
+   "date": "2026-12-24T14:57:16Z",
+   "desc": "Türk Silahlı Kuvvetlerini Güçlendirme Vakfı (TSKGV) mağazası Vakıf Mağaza, milli muharip uçak KAAN’dan ilham alınarak hazırlanan hediye setlerini tanıttı. Maket, özel tasarım kravat ve anahtarlıktan oluşan setler hem anl",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Sweden orders more upgrades for its older Gripen fighters",
    "link": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters/",
    "date": "2026-12-24T14:00:51Z",
@@ -396,20 +532,12 @@
    "source": "ukdj"
   },
   {
-   "title": "STARK to open electronic warfare centre in Germany",
-   "link": "https://ukdefencejournal.org.uk/stark-to-open-electronic-warfare-centre-in-germany/",
-   "date": "2026-12-24T13:00:36Z",
-   "desc": "German defence technology company STARK is developing electronic warfare systems to detect, locate and jam enemy signals from the ground to space, and is opening a €14 million development centre in Germany, according to ",
+   "title": "Sterling Ammunition, Türk Tipi TUSAŞ TUSAT Turnuvası’na sponsor oldu",
+   "link": "https://defensehere.com/tr/sterling-ammunition-turk-tipi-tusas-tusat-turnuvasina-sponsor-oldu/",
+   "date": "2026-12-24T13:27:21Z",
+   "desc": "Sterling Ammunition, Konya’nın Beyşehir ilçesinde düzenlenen Türk Tipi TUSAŞ TUSAT Turnuvası’na sponsor oldu. Şirketin sosyal medya hesabından yapılan paylaşımda, organizasyona sponsor olarak destek verildiği belirtilere",
    "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Poland buys Vector reconnaissance drones used in Ukraine",
-   "link": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine/",
-   "date": "2026-12-24T12:00:24Z",
-   "desc": "Poland’s armed forces are taking delivery of Vector AI reconnaissance drones from German manufacturer Quantum Systems after testing the system under operational conditions, marking the company’s entry into the Polish def",
-   "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
   },
   {
    "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
@@ -428,20 +556,28 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Britain pays for two of Ukraine’s sixteen new Gripen jets",
-   "link": "https://ukdefencejournal.org.uk/britain-pays-for-two-of-ukraines-sixteen-new-gripen-jets/",
-   "date": "2026-12-24T11:33:10Z",
-   "desc": "Britain has paid for two of the sixteen new Gripen fighters bought by Ukraine, with the other fourteen funded by the European Union’s defence loan, according to the Ukrainian Ministry of Defence . The ministry said Ukrai",
+   "title": "Havada kurallar değişti: KIZILELMA’nın dönüştürücü etkisi",
+   "link": "https://defensehere.com/tr/havada-kurallar-degisti-kizilelmanin-donusturucu-etkisi/",
+   "date": "2026-12-24T10:28:10Z",
+   "desc": "Hudson Enstitüsü Kıdemli Savunma Analisti Dr. Can Kasapoğlu, Bayraktar KIZILELMA insansız savaş uçağının güvenlik güçlerine teslim edilmesinin Türk hava gücü açısından taşıdığı stratejik önemi değerlendirdi. Kasapoğlu, A",
    "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
   },
   {
-   "title": "RAF Jupiter helicopters cleared to fight Cyprus wildfires",
-   "link": "https://ukdefencejournal.org.uk/raf-jupiter-helicopters-cleared-to-fight-cyprus-wildfires/",
-   "date": "2026-12-24T11:00:22Z",
-   "desc": "The RAF’s new Jupiter helicopters in Cyprus have been cleared to carry a Bambi Bucket and will fight wildfires from RAF Akrotiri from spring 2027, letting Chinooks sent from the UK return home, according to the Royal Air",
+   "title": "Almanya’nın askeri reform çabaları yapısal engellerle karşılaşıyor",
+   "link": "https://defensehere.com/tr/almanyanin-askeri-reform-cabalari-yapisal-engellerle-karsilasiyor/",
+   "date": "2026-12-24T10:21:30Z",
+   "desc": "Rusya-Ukrayna savaşının ardından başlattığı kapsamlı askeri dönüşümü Başbakan Friedrich Merz döneminde hızlandıran Almanya, Silahlı Kuvvetlerini (Bundeswehr) olası bir savaşa hazırlama hedefinde yapısal engellerle karşıl",
    "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
+  },
+  {
+   "title": "MSB: S-400’lerin sahipliğinden çıkma süreci başlatıldı",
+   "link": "https://defensehere.com/tr/msb-s-400lerin-sahipliginden-cikma-sureci-baslatildi/",
+   "date": "2026-12-24T10:16:44Z",
+   "desc": "Milli Savunma Bakanlığı (MSB), S-400 Hava Savunma Sistemlerinin sahipliğinden çıkma sürecinin başlatıldığını duyurdu. MSB Sözcüsü Tuğamiral Zeki Aktürk, haftalık basın bilgilendirme toplantısında Türkiye’nin S-400 Hava S",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "MİLGEM Fırkateynlerine HAVELSAN Dokunuşu",
@@ -450,14 +586,6 @@
    "desc": "HAVELSAN, MİLGEM 6-12 projesi kapsamında inşası devam eden İ Sınıfı Fırkateynlerin savaş yönetiminden veri dağıtımına kadar kritik sistemlerini sağlıyor. Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıf",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/MILGEM-2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Rocket Lab to launch Lockheed missile defence test",
-   "link": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test/",
-   "date": "2026-12-24T10:00:07Z",
-   "desc": "Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defence demonstration on one of its suborbital HASTE rockets from Wallops Island, Virginia, in February, according to the company . Rocket Lab said the mis",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "S-400 Düğümü Çözüldü: Yeni Adres Endonezya",
@@ -490,14 +618,6 @@
    "desc": "Türkiye, Romanya Deniz Kuvvetleri için ikinci bir savaş gemisi inşa edecek. İki ülke arasındaki iş birliği kapsamında İHA tehditlerine karşı radar ve elektronik karıştırma sistemlerinin de Romanya’ya tedarik edilmesi bek",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/12/TCG-AKHISAR.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "HAVELSAN sistemleriyle donatılan MİLGEM İ Sınıfı fırkateynlerin inşası üç tersanede sürüyor",
-   "link": "https://defensehere.com/tr/havelsan-sistemleriyle-donatilan-milgem-i-sinifi-firkateynlerin-insasi-uc-tersanede-suruyor/",
-   "date": "2026-12-24T07:09:50Z",
-   "desc": "Milli Savaş Gemisi Projesi (MİLGEM) kapsamında geliştirilen İ Sınıfı fırkateynlerin inşa ve test çalışmaları, üç farklı tersanede eş zamanlı olarak devam ediyor. MİLGEM 6-12 projesi kapsamında Anadolu Tersanesi’nde 6’ncı",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/HVL_MIL2.png",
-   "source": "defensehere"
   },
   {
    "title": "Space Force Debuts New Badge Every Officer Will Earn After Training Course",
@@ -612,14 +732,6 @@
    "source": "defenseone"
   },
   {
-   "title": "SpaceX, uzay aracı ve itici roketiyle “çifte yakalama” gerçekleştirdi",
-   "link": "https://defensehere.com/tr/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/",
-   "date": "2026-12-23T17:48:29Z",
-   "desc": "ABD merkezli uzay aracı ve roket üreticisi SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini, fırlatma kulesinin mekanik kollarıyla yakaladı. SpaceX’in Starship uzay aracı, yörüngedeki yolculuğunun ardında",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
    "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
    "date": "2026-12-23T17:43:52Z",
@@ -660,36 +772,12 @@
    "source": "defensenews"
   },
   {
-   "title": "Patria ve BAE Systems, Finlandiya’ya CV90 MkIV zırhlı muharebe araçları teslim edecek",
-   "link": "https://defensehere.com/tr/patria-ve-bae-systems-finlandiyaya-cv90-mkiv-zirhli-muharebe-araclari-teslim-edecek/",
-   "date": "2026-12-23T14:53:43Z",
-   "desc": "Patria ve BAE Systems, CV9035 MkIV Nordic Edition zırhlı muharebe araçlarının kule montajı ve entegrasyonunun Patria tarafından gerçekleştirilmesini ve araçların bütün hâlinde Finlandiya Savunma Kuvvetlerine ve uluslarar",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Air Force, Navy, Marines Test Ways to Automate the Sharing of Targeting Data",
    "link": "https://www.airandspaceforces.com/air-force-navy-marines-test-automate-shared-targeting-data/",
    "date": "2026-12-23T14:41:19Z",
    "desc": "The Air Force’s battle management testbed unit at Nellis Air Force Base, Nev., ran a series of a dozen experiments in recent months to work on passing targeting data using machine-to-machine interfaces between USAF, Navy",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/261028-F-YN766-1018-900x600.jpg",
    "source": "afmag"
-  },
-  {
-   "title": "L3Harris, Virginia’da 1 milyar dolarlık roket motoru tesisinin temelini attı",
-   "link": "https://defensehere.com/tr/l3harris-virginiada-1-milyar-dolarlik-roket-motoru-tesisinin-temelini-atti/",
-   "date": "2026-12-23T14:35:11Z",
-   "desc": "L3Harris Technologies, federal, eyalet ve yerel yönetim temsilcilerinin katılımıyla Virginia eyaletinin Orange County bölgesinde Virginia Advanced Propulsion Facilities’in (VAPF) temel atma törenini gerçekleştirdi. Tören",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Danimarka, Saab’dan Arthur D radarları tedarik edecek",
-   "link": "https://defensehere.com/tr/danimarka-saabdan-arthur-d-radarlari-tedarik-edecek/",
-   "date": "2026-12-23T14:13:50Z",
-   "desc": "Saab, Danimarka Savunma Bakanlığı Tedarik ve Lojistik Organizasyonu (DALO) ile Arthur D topçu tespit radarlarının tedarikine yönelik 700 milyon İsveç kronu değerinde sözleşme imzaladı. Teslimatların 2028 yılında başlamas",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "In space, riding the (solar) storm: 2026 in review",
@@ -700,14 +788,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "TOYCA-05, TCG KEMALREİS’ten havalanarak hedefini vurdu",
-   "link": "https://defensehere.com/tr/toyca-05-tcg-kemalreisten-havalanarak-hedefini-vurdu/",
-   "date": "2026-12-23T13:39:55Z",
-   "desc": "SKYDAGGER tarafından geliştirilen sabit kanatlı kamikaze insansız hava aracı (İHA) TOYCA-05, Türk Deniz Kuvvetleri envanterindeki TCG KEMALREİS (F-247) fırkateyninden gerçekleştirilen uçuşta hedefini tam isabetle vurdu. ",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/skyy-scaled.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "ABD’den Belçika’ya F-35 Uyarısı: Ateşle Oynuyorsunuz",
    "link": "https://www.savunmasanayist.com/abdden-belcikaya-f-35-uyarisi-atesle-oynuyorsunuz/",
    "date": "2026-12-23T13:37:28Z",
@@ -716,44 +796,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "ABD, F-35 alımı konusunda Belçika üzerindeki baskısını artırıyor",
-   "link": "https://defensehere.com/tr/abd-f-35-alimi-konusunda-belcika-uzerindeki-baskisini-artiriyor/",
-   "date": "2026-12-23T12:53:24Z",
-   "desc": "ABD, Belçika’da hükümetin istifası nedeniyle 11 ilave F-35 savaş uçağının satın alınmasına ilişkin kararın ertelenmesinin ardından ekonomik ve askeri sonuçlara işaret ederek Brüksel üzerindeki baskısını artırıyor. White,",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "TAYFUN BLOK-3 Atina’nın Planını Değiştirdi: GlobalEye Gündemde",
    "link": "https://www.savunmasanayist.com/tayfun-blok-3-atinanin-planini-degistirdi-globaleye-gundemde/",
    "date": "2026-12-23T12:45:02Z",
    "desc": "ROKETSAN’ın TAYFUN BLOK-3 balistik füzesinin teslimatlarına başlamasının ardından, Yunanistan mevcut havadan erken ihbar ve kontrol uçaklarını yenilemek için Saab GlobalEye tedarikini değerlendiriyor. Atina, eski EMB-145",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2024/08/saab-2000-Erieye-2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "TSK Güçlendirme Vakfı Genel Müdürü Bilal Topçu’dan üniversitelere ziyaret",
-   "link": "https://defensehere.com/tr/tsk-guclendirme-vakfi-genel-muduru-bilal-topcudan-universitelere-ziyaret/",
-   "date": "2026-12-23T11:16:28Z",
-   "desc": "Türk Silahlı Kuvvetlerini Güçlendirme Vakfı (TSKGV) Genel Müdürü Bilal Topçu, Türk-Japon Bilim ve Teknoloji Üniversitesi Rektörü Prof. Dr. Mustafa Verşan Kök ile Ankara Müzik ve Güzel Sanatlar Üniversitesi Rektörü Prof. ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Belçika, 2027’de İzlanda’ya 6 F35 savaş uçağı konuşlandıracak",
-   "link": "https://defensehere.com/tr/belcika-2027de-izlandaya-6-f35-savas-ucagi-konuslandiracak/",
-   "date": "2026-12-23T11:12:33Z",
-   "desc": "Belçika, NATO’nun kuzey kanadının güvenliğinin güçlendirilmesi kapsamında 2027’de İzlanda’ya 6 F35 savaş uçağı konuşlandıracak. Belçika basınına göre Bakanlar Kurulu, Savunma Bakanlığının 2027’ye ilişkin askeri operasyon",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Japonya Öz Savunma Kuvvetleri’nin ikinci askeri nakliye gemisi HINATA denize indirildi",
-   "link": "https://defensehere.com/tr/japonya-oz-savunma-kuvvetlerinin-ikinci-askeri-nakliye-gemisi-hinata-denize-indirildi/",
-   "date": "2026-12-23T11:05:53Z",
-   "desc": "Japonya Öz Savunma Kuvvetleri’nin ikinci MSV tipi nakliye gemisi HINATA için denize indirme töreni, Japonya’nın Yokohama kentindeki Tsurumi tersanesinde düzenlendi. Geminin 2027 mali yılında Japonya Öz Savunma Kuvvetleri",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261223-43434615-43434600-JAPONYA_OZ_SAVUNMA_KUVVETLERININ_IKINCI_ASKERI_NAKLIYE_GEMISI_HINATA_DENIZE_INDIRILDI.jpg",
-   "source": "defensehere"
   },
   {
    "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
@@ -916,14 +964,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "5 KIZILELMA Aynı Karede: 2 Uçak Daha Envantere Girdi",
-   "link": "https://www.savunmasanayist.com/5-kizilelma-ayni-karede/",
-   "date": "2026-12-22T19:17:01Z",
-   "desc": "Baykar’ın milli ve özgün olarak geliştirdiği Türkiye’nin ilk insansız savaş uçağı KIZILELMA’dan kabul testlerini başarıyla tamamlayan 2 uçak daha 22 Aralık’ta güvenlik güçlerinin envanterine girdi. 19 Kasım’da teslim edi",
-   "img": null,
-   "source": "savunmasanayist"
-  },
-  {
    "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
    "link": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
    "date": "2026-12-22T19:13:55Z",
@@ -1004,22 +1044,6 @@
    "source": "defensenews"
   },
   {
-   "title": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
-   "link": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
-   "date": "2026-12-22T15:22:12Z",
-   "desc": "VIENNA — Germany has placed an order for an additional 75 Leopard 2 A8 tanks, bringing the total ordered by Berlin up to 198. The European arms giant KNDS, which was formed by a merger between Krauss-Maffei Wegmann and N",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2246880475.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
-   "link": "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review/",
-   "date": "2026-12-22T14:00:00Z",
-   "desc": "A look at some of the top stories that defined the air beat this year.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/07/9520904-scaled-e1797370910365-1024x461.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Drone-Fragment Damage Seen on Ukrainian F-16 at Belgian Repair Facility",
    "link": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16/",
    "date": "2026-12-22T11:07:40Z",
@@ -1066,14 +1090,6 @@
    "desc": "For the third time in less than a year, the deployment of the USS George H.W. Bush has been extended. In a letter sent to families on December 17, the commanding officer broke the news as open hostilities against Iran ne",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-As-Of-December-21-2026.png?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
-   "link": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
-   "date": "2026-12-21T20:00:00Z",
-   "desc": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber’s role in operations over the last year.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/10/241017_DVIDS_soldier_computers_7758907-scaled-e1729191253630-1024x577.jpg",
-   "source": "breakingdefense"
   },
   {
    "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
@@ -1204,14 +1220,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
-   "link": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
-   "date": "2026-12-20T18:54:33Z",
-   "desc": "Significant new aviation developments regularly emerge in China in December , especially around the 26th , which is the birthday of Mao Zedong, the founder of the People’s Republic. The tradition may have started a littl",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/new-chinese-single-engine-fighter.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
    "link": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
    "date": "2026-12-20T18:35:08Z",
@@ -1258,14 +1266,6 @@
    "desc": "Lockheed Martin and the Republic of Singapore Air Force have unveiled the first F-35B destined for Singapore in Fort Worth, Texas. The Republic of Singapore Air Force (RSAF) has officially unveiled its first Lockheed Mar",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/rsaff35cover.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
-   "link": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
-   "date": "2026-12-19T18:04:16Z",
-   "desc": "The man set to be the next chairman of the House Armed Services Committee has warned that continued pursuit of the LGM-35A Sentinel intercontinental ballistic missile (ICBM) could lead to budget cuts to other programs. T",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/sentinel-program-congress-cost-fight-on-the-horizon.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "Brazil Orders 16 More Gripen E Fighters",
