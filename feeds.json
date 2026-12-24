@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:38:38Z",
+ "generated": "2026-12-24T16:55:42Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,25 +186,25 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-23T22:54:56Z",
+   "latest": "2026-12-24T11:53:30Z",
    "error": null,
-   "ms": 261
+   "ms": 332
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-23T20:42:43Z",
+   "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 119
+   "ms": 257
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-23T18:19:09Z",
+   "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 290
+   "ms": 275
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 355
+   "ms": 298
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 184
+   "ms": 173
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-23T21:30:47Z",
    "error": null,
-   "ms": 227
+   "ms": 239
   },
   {
    "id": "warontherocks",
@@ -236,23 +236,23 @@
    "count": 12,
    "latest": "2026-12-24T09:00:45Z",
    "error": null,
-   "ms": 232
+   "ms": 227
   },
   {
    "id": "rand",
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 294
+   "ms": 251
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T09:00:59Z",
+   "latest": "2026-12-24T16:21:52Z",
    "error": null,
-   "ms": 1190
+   "ms": 725
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 83
+   "ms": 116
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 625
+   "ms": 236
   },
   {
    "id": "eurosd",
@@ -276,15 +276,15 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 455
+   "ms": 422
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T09:05:15Z",
+   "latest": "2026-12-24T15:56:25Z",
    "error": null,
-   "ms": 437
+   "ms": 771
   },
   {
    "id": "defensehere",
@@ -292,14 +292,19 @@
    "count": 10,
    "latest": "2026-12-24T07:09:50Z",
    "error": null,
-   "ms": 1520
+   "ms": 1552
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
+   "n": 7,
+   "sources": 4
+  },
+  {
+   "term": "Pentagon",
    "n": 5,
-   "sources": 3
+   "sources": 2
   },
   {
    "term": "Ukrainian",
@@ -307,22 +312,153 @@
    "sources": 4
   },
   {
-   "term": "Trump",
-   "n": 4,
-   "sources": 2
-  },
-  {
    "term": "SpaceX",
    "n": 4,
    "sources": 4
   },
   {
-   "term": "Pentagon",
+   "term": "Gripen",
    "n": 4,
-   "sources": 2
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "American nuke sub back at sea after Scotland pit stop",
+   "link": "https://ukdefencejournal.org.uk/american-nuke-sub-back-at-sea-after-scotland-pit-stop/",
+   "date": "2026-12-24T16:21:52Z",
+   "desc": "The American nuclear-powered attack submarine USS Delaware has left HM Naval Base Clyde at Faslane after a scheduled stop for maintenance and supplies, according to the US Navy . The Virginia-class boat departed on 22 De",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "UK declines to comment on Estonian landmine plans",
+   "link": "https://ukdefencejournal.org.uk/uk-declines-to-comment-on-estonian-landmine-plans/",
+   "date": "2026-12-24T16:00:09Z",
+   "desc": "The Ministry of Defence has declined to say what assessment it has made of Estonia’s use of landmines to defend its territory alongside British forces, restating Britain’s commitment to the treaty banning anti-personnel ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "KAAN’da Kritik Adım: P1 İlk Uçuşunu Gerçekleştirdi",
+   "link": "https://www.savunmasanayist.com/kaanda-kritik-adim-p1-ilk-ucusunu-gerceklestirdi/",
+   "date": "2026-12-24T15:56:25Z",
+   "desc": "Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen Millî Muharip Uçak KAAN’ın P1 prototipi ilk uçuşunu başarıyla gerçekleştirdi. Türkiye’nin 5’inci nesil savaş uçağı Millî Muharip Uçak KAAN programında yeni b",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/kaan.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Britain not in Helmand to search and destroy, then CDS said",
+   "link": "https://ukdefencejournal.org.uk/britain-not-in-helmand-to-search-and-destroy-then-cds-said-2/",
+   "date": "2026-12-24T15:00:03Z",
+   "desc": "Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, told General Peter Pace, America’s top officer, in May 2006 that British troops were not in Helmand to search and destroy the Taliban, according to pap",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
+   "link": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/",
+   "date": "2026-12-24T15:00:00Z",
+   "desc": "The new strategy, the first since 2023, seeks to end a “defensive-centric” posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/6762559-scaled-e1782151740819-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+   "link": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
+   "date": "2026-12-24T15:00:00Z",
+   "desc": "The Pentagon’s new cybersecurity strategy calls for tying cyber operations more closely to other military functions, hiring companies to help confront U.S. adversaries in cyberspace, and building the Defense Department’s",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Sweden orders more upgrades for its older Gripen fighters",
+   "link": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters/",
+   "date": "2026-12-24T14:00:51Z",
+   "desc": "Sweden’s Defence Materiel Administration has ordered around SEK 1.1 billion of further Gripen C/D development from Saab, including weapons integration preparations and more radar systems, according to the company . Saab ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/",
+   "date": "2026-12-24T14:00:00Z",
+   "desc": "We don’t live and die by metrics, but it’s still fun to watch the numbers go up.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/211222_bd_on_soldier_comp_GFX-1024x576.png",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Satellite images reveal inside China’s secretive spaceplane",
+   "link": "https://ukdefencejournal.org.uk/satellite-images-reveal-inside-chinas-secretive-spaceplane/",
+   "date": "2026-12-24T13:30:44Z",
+   "desc": "US satellite company Vantor has released images it says show inside the open payload bay of China’s reusable test spacecraft for the first time, as it launched software to monitor satellites and identify threats in orbit",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "STARK to open electronic warfare centre in Germany",
+   "link": "https://ukdefencejournal.org.uk/stark-to-open-electronic-warfare-centre-in-germany/",
+   "date": "2026-12-24T13:00:36Z",
+   "desc": "German defence technology company STARK is developing electronic warfare systems to detect, locate and jam enemy signals from the ground to space, and is opening a €14 million development centre in Germany, according to ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Poland buys Vector reconnaissance drones used in Ukraine",
+   "link": "https://ukdefencejournal.org.uk/poland-buys-vector-reconnaissance-drones-used-in-ukraine/",
+   "date": "2026-12-24T12:00:24Z",
+   "desc": "Poland’s armed forces are taking delivery of Vector AI reconnaissance drones from German manufacturer Quantum Systems after testing the system under operational conditions, marking the company’s entry into the Polish def",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+   "link": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+   "date": "2026-12-24T11:53:30Z",
+   "desc": "ROME — The Italian government increased the use of its so-called “Golden Power” authority over the Italian defense and aerospace industry by 71% in 2026, reflecting increasing state monitoring of the sector as mergers an",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2278905765.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Bangladeş 20 Uçak İçin Anlaştı: 2,3 Milyar Dolar",
+   "link": "https://www.savunmasanayist.com/banglades-20-ucak-icin-anlasti-23-milyar-dolar/",
+   "date": "2026-12-24T11:49:00Z",
+   "desc": "Bangladeş, Çin ile 20 adet J-10CE çok rollü savaş uçağının tedarikine yönelik hükümetler arası anlaşma imzaladı. Tedarik paketinin toplam maliyetinin 2,302 milyar dolar olması bekleniyor. Bangladeş, hava kuvvetlerinin mo",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/08/ozz.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Britain pays for two of Ukraine’s sixteen new Gripen jets",
+   "link": "https://ukdefencejournal.org.uk/britain-pays-for-two-of-ukraines-sixteen-new-gripen-jets/",
+   "date": "2026-12-24T11:33:10Z",
+   "desc": "Britain has paid for two of the sixteen new Gripen fighters bought by Ukraine, with the other fourteen funded by the European Union’s defence loan, according to the Ukrainian Ministry of Defence . The ministry said Ukrai",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "RAF Jupiter helicopters cleared to fight Cyprus wildfires",
+   "link": "https://ukdefencejournal.org.uk/raf-jupiter-helicopters-cleared-to-fight-cyprus-wildfires/",
+   "date": "2026-12-24T11:00:22Z",
+   "desc": "The RAF’s new Jupiter helicopters in Cyprus have been cleared to carry a Bambi Bucket and will fight wildfires from RAF Akrotiri from spring 2027, letting Chinooks sent from the UK return home, according to the Royal Air",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "MİLGEM Fırkateynlerine HAVELSAN Dokunuşu",
+   "link": "https://www.savunmasanayist.com/milgem-firkateynlerine-havelsan-dokunusu/",
+   "date": "2026-12-24T10:11:49Z",
+   "desc": "HAVELSAN, MİLGEM 6-12 projesi kapsamında inşası devam eden İ Sınıfı Fırkateynlerin savaş yönetiminden veri dağıtımına kadar kritik sistemlerini sağlıyor. Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıf",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/MILGEM-2.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Rocket Lab to launch Lockheed missile defence test",
+   "link": "https://ukdefencejournal.org.uk/rocket-lab-to-launch-lockheed-missile-defence-test/",
+   "date": "2026-12-24T10:00:07Z",
+   "desc": "Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defence demonstration on one of its suborbital HASTE rockets from Wallops Island, Virginia, in February, according to the company . Rocket Lab said the mis",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "S-400 Düğümü Çözüldü: Yeni Adres Endonezya",
    "link": "https://www.savunmasanayist.com/s-400-dugumu-cozuldu-yeni-adres-endonezya/",
@@ -330,14 +466,6 @@
    "desc": "Türkiye’nin Rusya’dan tedarik ettiği S-400 hava savunma sistemlerinin yeni adresi Endonezya oldu. Ankara, F-35 programına yeniden dahil olabilmek ve ABD ile yaşanan savunma anlaşmazlığını çözebilmek amacıyla S-400’leri e",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2024/11/S-400.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Shield signs Dutch industrial deal on drones",
-   "link": "https://ukdefencejournal.org.uk/shield-signs-dutch-industrial-deal-on-drones/",
-   "date": "2026-12-24T09:00:59Z",
-   "desc": "American defence technology company Shield has signed its first formal industrial participation agreement with the Netherlands, covering local manufacture of components for its V-BAT drone, research on its autonomy softw",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
@@ -356,14 +484,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Secret mission launches tonight as RAF tracks cargo aircraft",
-   "link": "https://ukdefencejournal.org.uk/secret-mission-launches-tonight-as-raf-tracks-cargo-aircraft/",
-   "date": "2026-12-24T08:24:29Z",
-   "desc": "Royal Air Force Quick Reaction Alert crews are at readiness tonight as an unregistered cargo aircraft from the Arctic region prepares for its annual sortie over the United Kingdom, as we reported last month . The aircraf",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Romanya’ya İkinci Türk Savaş Gemisi Yolda",
    "link": "https://www.savunmasanayist.com/romanyaya-ikinci-turk-savas-gemisi-yolda/",
    "date": "2026-12-24T08:10:24Z",
@@ -372,44 +492,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "UK won’t say where Lakenheath drones came from",
-   "link": "https://ukdefencejournal.org.uk/uk-wont-say-where-lakenheath-drones-came-from/",
-   "date": "2026-12-24T08:00:32Z",
-   "desc": "The Ministry of Defence has refused to say where reported drones over RAF Lakenheath came from or why they were not tracked, recovered or destroyed, saying it does not comment on security operations, according to an answ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "HAVELSAN sistemleriyle donatılan MİLGEM İ Sınıfı fırkateynlerin inşası üç tersanede sürüyor",
    "link": "https://defensehere.com/tr/havelsan-sistemleriyle-donatilan-milgem-i-sinifi-firkateynlerin-insasi-uc-tersanede-suruyor/",
    "date": "2026-12-24T07:09:50Z",
    "desc": "Milli Savaş Gemisi Projesi (MİLGEM) kapsamında geliştirilen İ Sınıfı fırkateynlerin inşa ve test çalışmaları, üç farklı tersanede eş zamanlı olarak devam ediyor. MİLGEM 6-12 projesi kapsamında Anadolu Tersanesi’nde 6’ncı",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/HVL_MIL2.png",
    "source": "defensehere"
-  },
-  {
-   "title": "Germany orders missile warning satellites from Airbus",
-   "link": "https://ukdefencejournal.org.uk/germany-orders-missile-warning-satellites-from-airbus/",
-   "date": "2026-12-24T07:00:22Z",
-   "desc": "Germany has awarded Airbus Defence and Space a contract for two geostationary infrared early-warning satellites to detect ballistic missile launches, giving Europe its first sovereign space-based missile detection capabi",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "France launches upgrade of Storm Shadow’s twin SCALP",
-   "link": "https://ukdefencejournal.org.uk/france-launches-upgrade-of-storm-shadows-twin-scalp/",
-   "date": "2026-12-24T06:00:19Z",
-   "desc": "OCCAR and France’s Directorate General of Armaments have notified MBDA to begin development and production of SCALP Mk2, an upgraded version of the air-launched cruise missile that Britain operates as Storm Shadow, accor",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Anti-drone zones cover over a hundred more defence sites",
-   "link": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
-   "date": "2026-12-24T00:01:32Z",
-   "desc": "Personnel guarding more than 150 defence sites across the UK can now take immediate action against drones that enter new restricted airspace over them, including destroying them by force if necessary and without first ca",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Space Force Debuts New Badge Every Officer Will Earn After Training Course",
@@ -452,7 +540,7 @@
    "source": "afmag"
   },
   {
-   "title": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+   "title": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
    "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
    "date": "2026-12-23T20:42:43Z",
    "desc": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
@@ -524,14 +612,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Crewless ship starts ninety-day US Army cargo mission",
-   "link": "https://ukdefencejournal.org.uk/crewless-ship-starts-ninety-day-us-army-cargo-mission/",
-   "date": "2026-12-23T18:00:18Z",
-   "desc": "Saronic’s Marauder autonomous ship has begun a 90-day mission carrying US Army cargo from Charleston, South Carolina, to ports in the Caribbean and Central America, the first operational use of an autonomous ship by US A",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "SpaceX, uzay aracı ve itici roketiyle “çifte yakalama” gerçekleştirdi",
    "link": "https://defensehere.com/tr/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/",
    "date": "2026-12-23T17:48:29Z",
@@ -554,30 +634,6 @@
    "desc": "Nearly a year ago, Pete Hegseth issued a six-page strategy to infuse the Defense Department with artificial intelligence. His memo called for “unleashing experimentation” and “aggressively identifying and eliminating bur",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/23/hegseth_desk_250220_D_PM193_1192-1/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Ten months on, Belfast’s shipyard is a different place",
-   "link": "https://ukdefencejournal.org.uk/ten-months-on-belfasts-shipyard-is-a-different-place/",
-   "date": "2026-12-23T17:12:33Z",
-   "desc": "When I last walked through Harland & Wolff’s Belfast yard in February, much of it was still being planned, things are very different there today. Peter Rusk, the yard’s recapitalisation manager, showed me around Resurgen",
-   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/vlcsnap-2026-12-21-10h54m58s523-scaled.png",
-   "source": "ukdj"
-  },
-  {
-   "title": "Britain’s new support ship work ramping up in Belfast",
-   "link": "https://ukdefencejournal.org.uk/britains-new-support-ship-work-ramping-up-in-belfast/",
-   "date": "2026-12-23T17:11:36Z",
-   "desc": "Adrian Driscoll, the new director of the Fleet Solid Support programme at Harland & Wolff, told me in Belfast on Monday that the support ships have spent 2026 laying foundations and that next year will bring the first re",
-   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/20261214_125723-scaled.jpg",
-   "source": "ukdj"
-  },
-  {
-   "title": "Al Carns has gallantry medals stolen",
-   "link": "https://ukdefencejournal.org.uk/al-carns-has-gallantry-medals-stolen/",
-   "date": "2026-12-23T17:06:08Z",
-   "desc": "Al Carns, the former Minister for the Armed Forces and a former Royal Marines officer, has had his Distinguished Service Order, OBE, Military Cross and Mention in Dispatches stolen in a burglary at his home, according to",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
@@ -956,14 +1012,6 @@
    "source": "defensenews"
   },
   {
-   "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-   "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-   "date": "2026-12-22T14:42:00Z",
-   "desc": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-   "img": "https://cdn.jwplayer.com/videos/pnAdLNz6-5ZsksG4j.mp4",
-   "source": "defensenews"
-  },
-  {
    "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review/",
    "date": "2026-12-22T14:00:00Z",
@@ -972,36 +1020,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "TUSAŞ Vites Yükseltiyor: 2027 Hedefleri",
-   "link": "https://www.savunmasanayist.com/tusas-vites-yukseltiyor-2027-hedefleri/",
-   "date": "2026-12-22T13:19:38Z",
-   "desc": "TUSAŞ, 2027’de T925 Genel Maksat Helikopteri’nin ilk uçuşunu ve yerli TS1400 turboşaft motoruyla donatılan ilk seri üretim GÖKBEY helikopterini seri üretim hattın dan çıkarmayı planlıyor. Türk Havacılık ve Uzay Sanayii (",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2020/12/TS1400.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Drone-Fragment Damage Seen on Ukrainian F-16 at Belgian Repair Facility",
    "link": "https://theaviationist.com/2026/12/22/drone-fragment-damage-ukrainian-f-16/",
    "date": "2026-12-22T11:07:40Z",
    "desc": "A news feature by Belgium’s VRT News showed a Ukrainian Air Force F-16 being repaired at Sabena Engineering, with damage caused by debris from a close-range interception of a Russian kamikaze drone. A news segment by Bel",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Ukraine-F-16-Battle-Damaged-1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "ROKETSAN’dan Kritik Teslimat: TAYFUN BLOK-3 Envanterde",
-   "link": "https://www.savunmasanayist.com/roketsandan-kritik-teslimat-tayfun-blok-3-envanterde/",
-   "date": "2026-12-22T10:52:58Z",
-   "desc": "ROKETSAN Genel Müdürü Murat İkinci, TAYFUN BLOK 3 Balistik Füzesi’nin envantere teslimatlarının başladığını açıkladı. Arayıcı başlık ve delici harp başlığıyla donatılan gemisavar kabiliyetli füzenin ardından TAYFUN BLOK ",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/07/TAYFUN-BLOK-3-FUZESI.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Belçika F-35 Alımını Durdurdu: ABD Baskı Yapıyor",
-   "link": "https://www.savunmasanayist.com/belcika-f-35-alimini-durdurdu-abd-baski-yapiyor/",
-   "date": "2026-12-22T08:57:55Z",
-   "desc": "ABD’nin Brüksel Büyükelçisi Bill White, Belçika’nın 11 ilave F-35A savaş uçağı satın alma kararını hükümet krizi nedeniyle ertelemesine tepki gösterdi. White, Belçika Başbakanı Bart De Wever ve koalisyon ortaklarına gönd",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Belcika-F-35A-3.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Philipp E. Müller will be the new Chief Financial Officer",
@@ -1090,22 +1114,6 @@
    "desc": "The MQ-25A Stingray completed its first ferry flight from MidAmerica Airport to NAS Patuxent River, flying 875 miles nonstop. The U.S. Navy announced that the MQ-25A Stingray uncrewed tanker completed its first ferry fli",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/MQ-25_Pax_River_10171805.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
-   "link": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
-   "date": "2026-12-21T17:00:00Z",
-   "desc": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
-   "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
-   "date": "2026-12-21T15:38:03Z",
-   "desc": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
-   "source": "breakingdefense"
   },
   {
    "title": "Royal Air Force Begins Trials of New Aerial Firefighting Capability",
@@ -1364,14 +1372,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Judge: Trump admin cannot tie security grants to election-rule changes",
-   "link": "https://www.defenseone.com/policy/2026/12/judge-trump-security-grants-election-changes/417871/",
-   "date": "2026-12-17T19:00:00Z",
-   "desc": "A federal judge ruled this week that the Trump administration cannot force states to make election and immigration rule changes before they receive counterterrorism and homeland security grants. Chief U.S. ‌District Judg",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/20261217_FEMA_Dragos_Condrea-2/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "Regulation Tightened and Gun Deaths Fell. Now Rules Are Looser. Will the Toll Grow Again?",
    "link": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
    "date": "2026-12-17T18:35:00Z",
@@ -1480,14 +1480,6 @@
    "link": "https://www.rand.org/pubs/commentary/2026/11/a-perfect-storm-of-security-risks-qa-with-anu-narayanan.html",
    "date": "2026-11-30T20:15:00Z",
    "desc": "Anu Narayanan is a vice president at RAND and director of the National Security Research Division. In this interview, she discusses homeland defense and how RAND is helping the United States address some of its most crit",
-   "img": null,
-   "source": "rand"
-  },
-  {
-   "title": "A Chance to Help the Many Angelenos Living Out of Vehicles",
-   "link": "https://www.rand.org/pubs/commentary/2026/11/a-chance-to-help-the-many-angelenos-living-out-of-vehicles.html",
-   "date": "2026-11-24T16:50:00Z",
-   "desc": "Los Angeles should treat vehicle dwellers as a distinct population with a high capacity to exit homelessness. Reaching more of them earlier—while their jobs, families, and cars still connect them to stability—is one way ",
    "img": null,
    "source": "rand"
   }
