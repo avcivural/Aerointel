@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:50:07Z",
+ "generated": "2026-12-24T09:38:38Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-23T22:54:56Z",
    "error": null,
-   "ms": 143
+   "ms": 261
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-23T20:42:43Z",
    "error": null,
-   "ms": 139
+   "ms": 119
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-23T18:19:09Z",
    "error": null,
-   "ms": 357
+   "ms": 290
   },
   {
    "id": "afmag",
@@ -212,15 +212,15 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 459
+   "ms": 355
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-22T16:25:56Z",
+   "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 129
+   "ms": 184
   },
   {
    "id": "twz",
@@ -228,15 +228,15 @@
    "count": 12,
    "latest": "2026-12-23T21:30:47Z",
    "error": null,
-   "ms": 271
+   "ms": 227
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-23T09:00:31Z",
+   "latest": "2026-12-24T09:00:45Z",
    "error": null,
-   "ms": 205
+   "ms": 232
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 280
+   "ms": 294
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T00:01:32Z",
+   "latest": "2026-12-24T09:00:59Z",
    "error": null,
-   "ms": 1093
+   "ms": 1190
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 112
+   "ms": 83
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 265
+   "ms": 625
   },
   {
    "id": "eurosd",
@@ -276,23 +276,23 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 360
+   "ms": 455
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-23T13:37:28Z",
+   "latest": "2026-12-24T09:05:15Z",
    "error": null,
-   "ms": 384
+   "ms": 437
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-23T17:48:29Z",
+   "latest": "2026-12-24T07:09:50Z",
    "error": null,
-   "ms": 1337
+   "ms": 1520
   }
  ],
  "trending": [
@@ -324,8 +324,88 @@
  ],
  "items": [
   {
+   "title": "S-400 Düğümü Çözüldü: Yeni Adres Endonezya",
+   "link": "https://www.savunmasanayist.com/s-400-dugumu-cozuldu-yeni-adres-endonezya/",
+   "date": "2026-12-24T09:05:15Z",
+   "desc": "Türkiye’nin Rusya’dan tedarik ettiği S-400 hava savunma sistemlerinin yeni adresi Endonezya oldu. Ankara, F-35 programına yeniden dahil olabilmek ve ABD ile yaşanan savunma anlaşmazlığını çözebilmek amacıyla S-400’leri e",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2024/11/S-400.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Shield signs Dutch industrial deal on drones",
+   "link": "https://ukdefencejournal.org.uk/shield-signs-dutch-industrial-deal-on-drones/",
+   "date": "2026-12-24T09:00:59Z",
+   "desc": "American defence technology company Shield has signed its first formal industrial participation agreement with the Netherlands, covering local manufacture of components for its V-BAT drone, research on its autonomy softw",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+   "link": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
+   "date": "2026-12-24T09:00:45Z",
+   "desc": "As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering o",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "“NUTS!” — McAuliffe’s 1944 Christmas Letter",
+   "link": "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/",
+   "date": "2026-12-24T08:30:50Z",
+   "desc": "Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read th",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Secret mission launches tonight as RAF tracks cargo aircraft",
+   "link": "https://ukdefencejournal.org.uk/secret-mission-launches-tonight-as-raf-tracks-cargo-aircraft/",
+   "date": "2026-12-24T08:24:29Z",
+   "desc": "Royal Air Force Quick Reaction Alert crews are at readiness tonight as an unregistered cargo aircraft from the Arctic region prepares for its annual sortie over the United Kingdom, as we reported last month . The aircraf",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Romanya’ya İkinci Türk Savaş Gemisi Yolda",
+   "link": "https://www.savunmasanayist.com/romanyaya-ikinci-turk-savas-gemisi-yolda/",
+   "date": "2026-12-24T08:10:24Z",
+   "desc": "Türkiye, Romanya Deniz Kuvvetleri için ikinci bir savaş gemisi inşa edecek. İki ülke arasındaki iş birliği kapsamında İHA tehditlerine karşı radar ve elektronik karıştırma sistemlerinin de Romanya’ya tedarik edilmesi bek",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/12/TCG-AKHISAR.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "UK won’t say where Lakenheath drones came from",
+   "link": "https://ukdefencejournal.org.uk/uk-wont-say-where-lakenheath-drones-came-from/",
+   "date": "2026-12-24T08:00:32Z",
+   "desc": "The Ministry of Defence has refused to say where reported drones over RAF Lakenheath came from or why they were not tracked, recovered or destroyed, saying it does not comment on security operations, according to an answ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "HAVELSAN sistemleriyle donatılan MİLGEM İ Sınıfı fırkateynlerin inşası üç tersanede sürüyor",
+   "link": "https://defensehere.com/tr/havelsan-sistemleriyle-donatilan-milgem-i-sinifi-firkateynlerin-insasi-uc-tersanede-suruyor/",
+   "date": "2026-12-24T07:09:50Z",
+   "desc": "Milli Savaş Gemisi Projesi (MİLGEM) kapsamında geliştirilen İ Sınıfı fırkateynlerin inşa ve test çalışmaları, üç farklı tersanede eş zamanlı olarak devam ediyor. MİLGEM 6-12 projesi kapsamında Anadolu Tersanesi’nde 6’ncı",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HVL_MIL2.png",
+   "source": "defensehere"
+  },
+  {
+   "title": "Germany orders missile warning satellites from Airbus",
+   "link": "https://ukdefencejournal.org.uk/germany-orders-missile-warning-satellites-from-airbus/",
+   "date": "2026-12-24T07:00:22Z",
+   "desc": "Germany has awarded Airbus Defence and Space a contract for two geostationary infrared early-warning satellites to detect ballistic missile launches, giving Europe its first sovereign space-based missile detection capabi",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "France launches upgrade of Storm Shadow’s twin SCALP",
+   "link": "https://ukdefencejournal.org.uk/france-launches-upgrade-of-storm-shadows-twin-scalp/",
+   "date": "2026-12-24T06:00:19Z",
+   "desc": "OCCAR and France’s Directorate General of Armaments have notified MBDA to begin development and production of SCALP Mk2, an upgraded version of the air-launched cruise missile that Britain operates as Storm Shadow, accor",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
    "title": "Anti-drone zones cover over a hundred more defence sites",
-   "link": "https://ukdefencejournal.org.uk/?p=75922",
+   "link": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
    "date": "2026-12-24T00:01:32Z",
    "desc": "Personnel guarding more than 150 defence sites across the UK can now take immediate action against drones that enter new restricted airspace over them, including destroying them by force if necessary and without first ca",
    "img": null,
@@ -378,6 +458,22 @@
    "desc": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/ukraine_starlink-scaled-e1675884833187-1024x575.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Belgium delays purchase of 11 more F-35 jets following coalition collapse",
+   "link": "https://www.airforce-technology.com/news/belgium-f35-jets-delay/",
+   "date": "2026-12-23T20:23:08Z",
+   "desc": "Belgium’s caretaker government has postponed a multibillion-euro decision to acquire 11 additional F-35 fighter jets, prompting pushback from Washington over Nato readiness and military aid to Ukraine.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "Indian Air Force inducts HAL-built HTT-40 Ankur trainer at Tambaram",
+   "link": "https://www.airforce-technology.com/news/indian-air-force-htt-40-ankur/",
+   "date": "2026-12-23T20:21:42Z",
+   "desc": "The Indian Air Force (IAF) has formally inducted the Hindustan Aeronautics Limited (HAL)-developed HTT-40 basic trainer aircraft into its training fleet at Air Force Station Tambaram on 22 December 2026.",
+   "img": null,
+   "source": "airforcetech"
   },
   {
    "title": "A major weapons buildup and a blue wave: 2026 in review",
@@ -484,14 +580,6 @@
    "source": "ukdj"
   },
   {
-   "title": "Thales welcomes end of UK and French bribery investigation",
-   "link": "https://ukdefencejournal.org.uk/thales-welcomes-end-of-uk-and-french-bribery-investigation/",
-   "date": "2026-12-23T17:04:09Z",
-   "desc": "Britain’s Serious Fraud Office and France’s National Financial Prosecutor’s Office have closed their joint investigation into suspected bribery and corruption at Thales without taking further action. The investigation, a",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
    "date": "2026-12-23T17:00:00Z",
@@ -508,28 +596,12 @@
    "source": "defensenews"
   },
   {
-   "title": "Ministers were told China sought satellite killers in 2002",
-   "link": "https://ukdefencejournal.org.uk/ministers-were-told-china-sought-satellite-killers-in-2002/",
-   "date": "2026-12-23T16:00:10Z",
-   "desc": "Ministers were told in 2002 that China was actively seeking anti-satellite weapons and could develop ground-based laser, kinetic energy and nuclear systems within five years, according to a paper on the military use of s",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Japan to fortify Iwo Jima with new military base",
    "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
    "date": "2026-12-23T15:43:34Z",
    "desc": "Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi after the Japanese government’s recent approval of new military fortifications on Iwo Jima. Japan is expected to build a base to",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/7255385.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "Britain stages largest cyber exercise around port attack",
-   "link": "https://ukdefencejournal.org.uk/britain-stages-largest-cyber-exercise-around-port-attack/",
-   "date": "2026-12-23T15:00:43Z",
-   "desc": "More than 200 specialists from law enforcement and government have taken part in the largest cyber attack exercise of its kind ever held in the UK, built around a simulated intrusion at a maritime port that escalated int",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Patria ve BAE Systems, Finlandiya’ya CV90 MkIV zırhlı muharebe araçları teslim edecek",
@@ -564,14 +636,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Hyper-velocity shells weighed for British air defence",
-   "link": "https://ukdefencejournal.org.uk/hyper-velocity-shells-weighed-for-british-air-defence/",
-   "date": "2026-12-23T14:00:13Z",
-   "desc": "Hyper-velocity projectiles could help intercept missiles and drones, but their suitability for Britain’s ground-based air defence depends on cost per engagement, maturity and how well they fit existing systems, according",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "In space, riding the (solar) storm: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review/",
    "date": "2026-12-23T14:00:00Z",
@@ -594,14 +658,6 @@
    "desc": "Belçika’da hükümetin istifasının ardından 11 adet ilave F-35 savaş uçağı alımının ertelenmesi, Washington ile Brüksel arasında diplomatik krize dönüştü. ABD’nin Brüksel Büyükelçisi Bill White, kararı geciktirmenin Belçik",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Belcika-F-35A-2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Four allies order Patriot GEM-T missiles through NATO",
-   "link": "https://ukdefencejournal.org.uk/four-allies-order-patriot-gem-t-missiles-through-nato/",
-   "date": "2026-12-23T13:00:34Z",
-   "desc": "The NATO Support and Procurement Agency has awarded COMLOG a €2.42 billion contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, according to NATO . The award is the first under a",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "ABD, F-35 alımı konusunda Belçika üzerindeki baskısını artırıyor",
@@ -641,14 +697,6 @@
    "date": "2026-12-23T11:05:53Z",
    "desc": "Japonya Öz Savunma Kuvvetleri’nin ikinci MSV tipi nakliye gemisi HINATA için denize indirme töreni, Japonya’nın Yokohama kentindeki Tsurumi tersanesinde düzenlendi. Geminin 2027 mali yılında Japonya Öz Savunma Kuvvetleri",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261223-43434615-43434600-JAPONYA_OZ_SAVUNMA_KUVVETLERININ_IKINCI_ASKERI_NAKLIYE_GEMISI_HINATA_DENIZE_INDIRILDI.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Almanya ordusunu dönüştürüyor: Silahlanma programları ve askerlik sistemi adımları",
-   "link": "https://defensehere.com/tr/almanya-ordusunu-donusturuyor-silahlanma-programlari-ve-askerlik-sistemi-adimlari/",
-   "date": "2026-12-23T09:56:09Z",
-   "desc": "Birçok Avrupa ülkesi gibi Almanya’yı da savunma alanında yeni yaklaşıma iten Rusya-Ukrayna savaşı, dönemin Başbakanı Olaf Scholz’un Federal Meclis’te ilan ettiği “dönüm noktası” (Zeitenwende) kavramını da beraberinde get",
-   "img": null,
    "source": "defensehere"
   },
   {
@@ -953,22 +1001,6 @@
    "date": "2026-12-22T08:57:55Z",
    "desc": "ABD’nin Brüksel Büyükelçisi Bill White, Belçika’nın 11 ilave F-35A savaş uçağı satın alma kararını hükümet krizi nedeniyle ertelemesine tepki gösterdi. White, Belçika Başbakanı Bart De Wever ve koalisyon ortaklarına gönd",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Belcika-F-35A-3.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "GÖKSUR Dikey Atış Kabiliyetini Gece Şartlarında Sergiledi",
-   "link": "https://www.savunmasanayist.com/goksur-dikey-atis-kabiliyetini-gece-sartlarinda-sergiledi/",
-   "date": "2026-12-22T07:52:24Z",
-   "desc": "ASELSAN ve TÜBİTAK SAGE iş birliğiyle geliştirilen GÖKSUR Yakın Hava Savunma Sistemi, gece şartlarında dikey atış testi gerçekleştirdi. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, testin görüntülerini paylaşarak dikey",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/02/GOKSUR-Test-Atisi.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "ABD’den Suudi Arabistan’a Onay: 12 Milyar Dolarlık Sistem",
-   "link": "https://www.savunmasanayist.com/abdden-suudi-arabistana-onay-12-milyar-dolarlik-sistem/",
-   "date": "2026-12-22T07:27:27Z",
-   "desc": "ABD, Suudi Arabistan’a balistik füze erken ihbar uyduları, uydu yer kontrol istasyonları ve sistemlerini kapsayan 12 milyar dolarlık olası satışa onay verdi. Tedarik, Riyad’ın balistik füze tehditlerini daha erken tespit",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/fuze-erken-ihbar-uydusu.jpg",
    "source": "savunmasanayist"
   },
   {
@@ -1316,14 +1348,6 @@
    "source": "rusi"
   },
   {
-   "title": "Outcomes from the G20 Summit",
-   "link": "https://warontherocks.com/outcomes-from-the-g20-summit/",
-   "date": "2026-12-17T21:05:42Z",
-   "desc": "The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properti",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
    "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
    "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
    "date": "2026-12-17T20:32:11Z",
@@ -1370,30 +1394,6 @@
    "desc": "Defence and security elements of the new Hope for Britain plan leave large multi-year gaps, where more immediate answers are needed.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Babcock and Leonardo propose M-346 system for RAF training and Red Arrows",
-   "link": "https://www.airforce-technology.com/news/babcock-leonardo-m-346-aircraft/",
-   "date": "2026-12-17T13:42:10Z",
-   "desc": "Babcock has signed an MoU with Leonardo to offer the UK Royal Air Force an M-346-based system for advanced pilot training and the Red Arrows.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
-   "title": "Forecast: Israel defence market data (2026-2035)",
-   "link": "https://www.airforce-technology.com/features/forecast-israel-defence-market-data-2026-2035/",
-   "date": "2026-12-17T10:26:46Z",
-   "desc": "Israel will double its spending in missile defence and ammunition recapitalisation over the next decade following recent expenditure.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
-   "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
-   "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
-   "date": "2026-12-17T09:00:12Z",
-   "desc": "In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fe",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "Europe Seized Shadow-Fleet Ships in 2026 but Missed an Opportunity",
