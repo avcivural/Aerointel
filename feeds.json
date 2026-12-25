@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:40:05Z",
+ "generated": "2026-12-25T16:06:37Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 337
+   "ms": 534
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 143
+   "ms": 387
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 507
+   "ms": 401
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 325
+   "ms": 419
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 97
+   "ms": 433
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-24T18:02:23Z",
    "error": null,
-   "ms": 301
+   "ms": 524
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 339
+   "ms": 118
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 241
+   "ms": 254
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-25T08:00:13Z",
+   "latest": "2026-12-25T13:19:21Z",
    "error": null,
-   "ms": 1443
+   "ms": 1081
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-22T23:11:26Z",
+   "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 161
+   "ms": 117
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 191
+   "ms": 234
   },
   {
    "id": "eurosd",
@@ -276,15 +276,15 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 557
+   "ms": 184
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-25T08:06:03Z",
+   "latest": "2026-12-25T12:27:15Z",
    "error": null,
-   "ms": 924
+   "ms": 567
   },
   {
    "id": "defensehere",
@@ -292,19 +292,19 @@
    "count": 10,
    "latest": "2026-12-25T06:28:36Z",
    "error": null,
-   "ms": 1931
+   "ms": 1321
   }
  ],
  "trending": [
   {
+   "term": "Ukraine",
+   "n": 6,
+   "sources": 3
+  },
+  {
    "term": "KAAN",
    "n": 6,
    "sources": 2
-  },
-  {
-   "term": "Ukraine",
-   "n": 5,
-   "sources": 3
   },
   {
    "term": "Christmas",
@@ -317,12 +317,44 @@
    "sources": 4
   },
   {
-   "term": "Test",
-   "n": 3,
-   "sources": 2
+   "term": "F-16",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Finland shootdown shows Putin’s risk appetite, Downie warns",
+   "link": "https://ukdefencejournal.org.uk/finland-shootdown-shows-putins-risk-appetite-downie-warns/",
+   "date": "2026-12-25T13:19:21Z",
+   "desc": "The downing of a suspected Russian cruise missile over central Finland shows the Russian President’s growing willingness to take risks against NATO, and the UK must be honest with the public about what that aggression co",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Finnish jets shot down likely Russian cruise missile",
+   "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
+   "date": "2026-12-25T12:33:28Z",
+   "desc": "President Alexander Stubb said there was no evidence so far that the explosive-carrying missile had been deliberately aimed at Finland. Finnish President Alexander Stubb has said that the object shot down by the Finnish ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Sudan’da AKINCI Rüzgarı: FK-2000’i Vurdu",
+   "link": "https://www.savunmasanayist.com/sudanda-akinci-ruzgari-fk-2000i-vurdu/",
+   "date": "2026-12-25T12:27:15Z",
+   "desc": "Sudan Ordusu’nun AKINCI İHA’sı, RSF güçlerine ait Çin yapımı FK-2000 hava savunma sistemini imha etti. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI , Sudan’daki operasyonel faaliyetlerindeki başarılarına",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/03/AKINCI-TIHA.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Türk Savunma Sanayii Zirveye Yürüyor: 2026 Başarıları",
+   "link": "https://www.savunmasanayist.com/turk-savunma-sanayii-zirveye-yuruyor-2026-basarilari/",
+   "date": "2026-12-25T09:48:16Z",
+   "desc": "Türk savunma sanayisi, 2026 yılında havacılık, insansız sistemler, hava savunma, füze ve deniz platformlarında önemli gelişmelere imza attı. KAAN’ın P1 prototipinin ilk uçuşundan KIZILELMA’nın envantere girmesine, TAYFUN",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/KAAN-P1.jpg",
+   "source": "savunmasanayist"
+  },
   {
    "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
    "link": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
@@ -508,14 +540,6 @@
    "source": "ukdj"
   },
   {
-   "title": "UK declines to comment on Estonian landmine plans",
-   "link": "https://ukdefencejournal.org.uk/uk-declines-to-comment-on-estonian-landmine-plans/",
-   "date": "2026-12-24T16:00:09Z",
-   "desc": "The Ministry of Defence has declined to say what assessment it has made of Estonia’s use of landmines to defend its territory alongside British forces, restating Britain’s commitment to the treaty banning anti-personnel ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "KAAN’da Kritik Adım: P1 İlk Uçuşunu Gerçekleştirdi",
    "link": "https://www.savunmasanayist.com/kaanda-kritik-adim-p1-ilk-ucusunu-gerceklestirdi/",
    "date": "2026-12-24T15:56:25Z",
@@ -524,12 +548,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Britain not in Helmand to search and destroy, then CDS said",
-   "link": "https://ukdefencejournal.org.uk/britain-not-in-helmand-to-search-and-destroy-then-cds-said-2/",
-   "date": "2026-12-24T15:00:03Z",
-   "desc": "Air Chief Marshal Sir Jock Stirrup, then Chief of the Defence Staff, told General Peter Pace, America’s top officer, in May 2006 that British troops were not in Helmand to search and destroy the Taliban, according to pap",
-   "img": null,
-   "source": "ukdj"
+   "title": "Future Norwegian Merlin ASW Crews Will Train Side By Side With Royal Navy Experts",
+   "link": "https://theaviationist.com/2026/12/24/norway-merlin-asw-crews/",
+   "date": "2026-12-24T15:03:55Z",
+   "desc": "Norwegian personnel due to fly newly ordered anti-submarine Merlin helicopters will train with experienced British crews at RNAS Culdrose, over 50 years after prospective Norwegian Sea King crews made the same trip. In a",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/NorwegianMerlinCrewTraining_1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
@@ -636,6 +660,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "The Italian Air Force Retires Its Tornado ECRs As The SEAD Mission Moves To The F-35A",
+   "link": "https://theaviationist.com/2026/12/24/italian-tornado-ecr-retirement/",
+   "date": "2026-12-23T23:20:44Z",
+   "desc": "The type served for almost 29 years with the 155° Gruppo, flying combat missions over the Balkans and Libya. On Dec. 16, 2026, the last two operational Tornado ECR (Electronic Combat Reconnaissance) aircraft of the 155° ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/ECR_160222_0905_logo.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Space Force Debuts New Badge Every Officer Will Earn After Training Course",
    "link": "https://www.airandspaceforces.com/space-force-new-badge-officer-training-course-grads/",
    "date": "2026-12-23T23:11:07Z",
@@ -658,6 +690,14 @@
    "desc": "Shortly after the real possibility that NASA was attempting to bring an SR-71 back into service, in one form or another, became clear, we reached out to museums we knew had Blackbirds in good condition. All the responses",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Finnish F/A-18 Hornets Shoot Down Unidentified Aerial Threat Over Finland",
+   "link": "https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat/",
+   "date": "2026-12-23T21:28:06Z",
+   "desc": "The Finnish Air Force intercepted an unidentified aerial target, assessed as likely to be an unmanned aerial vehicle (UAV), that violated the country’s airspace. The Finnish Air Force said it has shot down an unidentifie",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/FinnishHornetCover.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Rotations to Puerto Rico Help USAF Refine New Deployment Model",
@@ -740,6 +780,14 @@
    "source": "defensenews"
   },
   {
+   "title": "U.S. Lawmakers Call for Sale of at Least 100 F-16s to Ukraine",
+   "link": "https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine/",
+   "date": "2026-12-23T19:04:08Z",
+   "desc": "More than 60 bipartisan members of Congress are calling for the sale of up to 100 F-16s Fighting Falcons to Ukraine, with at least 17 aircraft proposed for delivery in 2027. More than 60 members of the U.S. Congress are ",
+   "img": "https://theaviationist.com/wp-content/uploads/2025/11/image-2-Ukrainian-Air-Force-Photo.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "New counter-drone handbook lays out lessons—and unsolved problems",
    "link": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
    "date": "2026-12-23T18:19:09Z",
@@ -812,14 +860,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "TAYFUN BLOK-3 Atina’nın Planını Değiştirdi: GlobalEye Gündemde",
-   "link": "https://www.savunmasanayist.com/tayfun-blok-3-atinanin-planini-degistirdi-globaleye-gundemde/",
-   "date": "2026-12-23T12:45:02Z",
-   "desc": "ROKETSAN’ın TAYFUN BLOK-3 balistik füzesinin teslimatlarına başlamasının ardından, Yunanistan mevcut havadan erken ihbar ve kontrol uçaklarını yenilemek için Saab GlobalEye tedarikini değerlendiriyor. Atina, eski EMB-145",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2024/08/saab-2000-Erieye-2.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
    "link": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
    "date": "2026-12-23T09:00:31Z",
@@ -834,14 +874,6 @@
    "desc": "What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evo",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Litvanya’dan Dev Zırhlı Hamlesi: 936 Araçlık Sipariş",
-   "link": "https://www.savunmasanayist.com/litvanyadan-dev-zirhli-hamlesi-936-araclik-siparis/",
-   "date": "2026-12-23T08:16:39Z",
-   "desc": "Litvanya, Finlandiya merkezli Patria’dan 936 adet 6×6 zırhlı araç alımı için Finlandiya liderliğindeki Ortak Zırhlı Araç Sistemi (CAVS) programına katıldı. Tedarik planı kapsamında üretimin önemli bir bölümünün Litvanya’",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/02/Patria-NEMO-120-mm-taretli-havan-sistemiyle-donatilmis-Patria-6x6-platformuna-dayanan-CAVS-NEMO.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "The First U.S. Army Christmas: Washington and the Hessians",
@@ -1236,22 +1268,6 @@
    "source": "defenseone"
   },
   {
-   "title": "France Orders SCALP Mk II Cruise Missile Development and Production",
-   "link": "https://theaviationist.com/2026/12/20/france-orders-scalp-mk-ii-cruise-missile/",
-   "date": "2026-12-20T16:25:19Z",
-   "desc": "Featuring improved range, navigation, target acquisition and a powerful warhead, the new missile is expected to enter French service by 2029. France’s Direction Générale de l’Armement (Directorate General of Armaments – ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/04/France-Rafale-Rocket-Pod-1.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "AV-8B Harrier II+ Linked to Jessica Lynch Rescue Finds New Home at Kentucky Aviation Museum",
-   "link": "https://theaviationist.com/2026/12/20/av-8b-harrier-ii-kentucky-aviation-museum/",
-   "date": "2026-12-20T13:31:09Z",
-   "desc": "Three retired Harriers have found new homes as museum and outdoor displays, following the Marine Corps’ June 2026 retirement of the iconic jump jet. Three more U.S. Marine Corps (USMC) AV-8B Harrier II airframes which ha",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Marine-Harrier-Retired-Iraq-1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "The Netherlands Becomes a New User of the M3 Bridge System",
    "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
    "date": "2026-12-20T07:57:36Z",
@@ -1266,22 +1282,6 @@
    "desc": "Cyber threats to our basic infrastructure have always advanced more quickly than legislation to mitigate them or, better yet, ward them off. But the gap between threat and action is widening with the swift integration of",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/19/Defense_One_UF_Warning_From_Tomorrow_Image_11_23_26/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Singapore Rolls Out Its First F-35B Lightning II",
-   "link": "https://theaviationist.com/2026/12/19/singapore-rolls-out-its-first-f-35b-lightning-ii/",
-   "date": "2026-12-19T18:36:32Z",
-   "desc": "Lockheed Martin and the Republic of Singapore Air Force have unveiled the first F-35B destined for Singapore in Fort Worth, Texas. The Republic of Singapore Air Force (RSAF) has officially unveiled its first Lockheed Mar",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/rsaff35cover.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "Brazil Orders 16 More Gripen E Fighters",
-   "link": "https://theaviationist.com/2026/12/19/brazil-orders-16-more-gripen-e-fighters/",
-   "date": "2026-12-19T14:36:05Z",
-   "desc": "The new contract will bring Brazil’s planned Gripen fleet to 52 aircraft, including 44 single-seat Gripen Es and eight two-seat Gripen Fs. Brazil signed on Dec. 18, 2026, a contract with Swedish defense company Saab for ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Brazil-More-Gripens-1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "Raytheon Supplies Mobile Patriot Units to Germany",
