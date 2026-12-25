@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:45:12Z",
+ "generated": "2026-12-25T01:59:04Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 154
+   "ms": 394
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 146
+   "ms": 147
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 86
+   "ms": 565
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 193
+   "ms": 421
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 142
+   "ms": 172
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-24T18:02:23Z",
    "error": null,
-   "ms": 138
+   "ms": 610
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-24T09:00:45Z",
    "error": null,
-   "ms": 159
+   "ms": 402
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 122
+   "ms": 382
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T21:00:12Z",
+   "latest": "2026-12-24T22:00:44Z",
    "error": null,
-   "ms": 1094
+   "ms": 1335
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 61
+   "ms": 104
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 457
+   "ms": 373
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 369
+   "ms": 530
   },
   {
    "id": "savunmasanayist",
@@ -284,15 +284,15 @@
    "count": 10,
    "latest": "2026-12-24T17:22:13Z",
    "error": null,
-   "ms": 344
+   "ms": 815
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T18:07:47Z",
+   "latest": "2026-12-24T20:18:34Z",
    "error": null,
-   "ms": 1335
+   "ms": 2160
   }
  ],
  "trending": [
@@ -317,12 +317,20 @@
    "sources": 2
   },
   {
-   "term": "China",
-   "n": 4,
-   "sources": 4
+   "term": "Test",
+   "n": 3,
+   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Canada buys hundreds of FPV drones for Army testing",
+   "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
+   "date": "2026-12-24T22:00:44Z",
+   "desc": "Canada has awarded C$7.6 million in contracts to Fredericton-based Aerial Vehicle Safety Solutions for 840 Canadian-made first-person-view drones, the largest drone purchase for testing by the Canadian Armed Forces to da",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Al-Qaeda-inspired attack plotter jailed for twenty years",
    "link": "https://ukdefencejournal.org.uk/al-qaeda-inspired-attack-plotter-jailed-for-twenty-years/",
@@ -330,6 +338,22 @@
    "desc": "A 22-year-old man who travelled to targets in Windsor and Slough more than 70 times intending to carry out attacks on civilians and military targets has been sentenced to 20 years in prison, according to Counter Terroris",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "MSB: KAAN-1’in bu ilk uçuşu tarihî bir dönüm noktası",
+   "link": "https://defensehere.com/tr/msb-kaan-1in-bu-ilk-ucusu-tarihi-bir-donum-noktasi/",
+   "date": "2026-12-24T20:18:34Z",
+   "desc": "Millî Muharip Uçak KAAN’ın ilk prototipi KAAN-1, Mürted Hava Meydan Komutanlığında ilk uçuşunu başarıyla tamamladı. Millî Savunma Bakanlığı (MSB), tarihî uçuşa ilişkin gelişmeyi sosyal medya hesabından duyurdu. MSB’nin p",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Belçika, 10 F-16 savaş uçağının Ukrayna’ya devri için anlaşmayı imzaladı",
+   "link": "https://defensehere.com/tr/belcika-10-f-16-savas-ucaginin-ukraynaya-devri-icin-anlasmayi-imzaladi/",
+   "date": "2026-12-24T20:17:48Z",
+   "desc": "Belçika Savunma Bakanı Theo Francken, 10 F-16 savaş uçağının Ukrayna’ya devredilmesini öngören anlaşmayı imzaladığını duyurdu. Francken, sosyal medya hesabından yaptığı açıklamada, imza törenine Ukrayna’nın Brüksel Büyük",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Culdrose to help train Norway’s new Merlin crews",
@@ -404,14 +428,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Belçika, 10 F-16 savaş uçağının Ukrayna’ya devri için anlaşmayı imzaladı",
-   "link": "https://defensehere.com/tr/belcika-10-f-16-savas-ucaginin-ukraynaya-devri-icin-anlasmayi-imzaladi/",
-   "date": "2026-12-24T17:18:41Z",
-   "desc": "Belçika Savunma Bakanı Theo Francken, 10 F-16 savaş uçağının Ukrayna’ya devredilmesini öngören anlaşmayı imzaladığını duyurdu. Francken, sosyal medya hesabından yaptığı açıklamada, imza törenine Ukrayna’nın Brüksel Büyük",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "CTech, millî savaş uçağı KAAN’ın kritik teknolojilerinde görev alıyor",
    "link": "https://defensehere.com/tr/ctech-milli-savas-ucagi-kaanin-kritik-teknolojilerinde-gorev-aliyor/",
    "date": "2026-12-24T17:12:33Z",
@@ -420,7 +436,7 @@
    "source": "defensehere"
   },
   {
-   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "title": "USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
    "link": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
    "date": "2026-12-24T17:10:56Z",
    "desc": "Work has started to remove the four arrays for the AN/SPY-1D radar on the U.S. Navy’s Arleigh Burke class destroyer USS Pinckney . A quartet of distinctly different arrays will take their place as part of the integration",
@@ -508,6 +524,14 @@
    "source": "defensehere"
   },
   {
+   "title": "Türkiye’nin Savunma Sanayii Gündemi | 22-28 Haziran 2026",
+   "link": "https://defensehere.com/tr/turkiyenin-savunma-sanayii-gundemi-22-28-haziran-2026/",
+   "date": "2026-12-24T14:00:59Z",
+   "desc": "• KAAN programında kullanılması planlanan F110 jet motorlarının Türkiye’ye satış kararı ABD yönetimince Kongreye bildirildi. • ASELSAN, süper iletken kuantum işlemci birimini yerli ve milla imkânlarla geliştireceğini duy",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Sweden orders more upgrades for its older Gripen fighters",
    "link": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters/",
    "date": "2026-12-24T14:00:51Z",
@@ -522,14 +546,6 @@
    "desc": "We don’t live and die by metrics, but it’s still fun to watch the numbers go up.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/211222_bd_on_soldier_comp_GFX-1024x576.png",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Satellite images reveal inside China’s secretive spaceplane",
-   "link": "https://ukdefencejournal.org.uk/satellite-images-reveal-inside-chinas-secretive-spaceplane/",
-   "date": "2026-12-24T13:30:44Z",
-   "desc": "US satellite company Vantor has released images it says show inside the open payload bay of China’s reusable test spacecraft for the first time, as it launched software to monitor satellites and identify threats in orbit",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Sterling Ammunition, Türk Tipi TUSAŞ TUSAT Turnuvası’na sponsor oldu",
@@ -556,26 +572,10 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Havada kurallar değişti: KIZILELMA’nın dönüştürücü etkisi",
-   "link": "https://defensehere.com/tr/havada-kurallar-degisti-kizilelmanin-donusturucu-etkisi/",
-   "date": "2026-12-24T10:28:10Z",
-   "desc": "Hudson Enstitüsü Kıdemli Savunma Analisti Dr. Can Kasapoğlu, Bayraktar KIZILELMA insansız savaş uçağının güvenlik güçlerine teslim edilmesinin Türk hava gücü açısından taşıdığı stratejik önemi değerlendirdi. Kasapoğlu, A",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Almanya’nın askeri reform çabaları yapısal engellerle karşılaşıyor",
-   "link": "https://defensehere.com/tr/almanyanin-askeri-reform-cabalari-yapisal-engellerle-karsilasiyor/",
-   "date": "2026-12-24T10:21:30Z",
-   "desc": "Rusya-Ukrayna savaşının ardından başlattığı kapsamlı askeri dönüşümü Başbakan Friedrich Merz döneminde hızlandıran Almanya, Silahlı Kuvvetlerini (Bundeswehr) olası bir savaşa hazırlama hedefinde yapısal engellerle karşıl",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "MSB: S-400’lerin sahipliğinden çıkma süreci başlatıldı",
-   "link": "https://defensehere.com/tr/msb-s-400lerin-sahipliginden-cikma-sureci-baslatildi/",
-   "date": "2026-12-24T10:16:44Z",
-   "desc": "Milli Savunma Bakanlığı (MSB), S-400 Hava Savunma Sistemlerinin sahipliğinden çıkma sürecinin başlatıldığını duyurdu. MSB Sözcüsü Tuğamiral Zeki Aktürk, haftalık basın bilgilendirme toplantısında Türkiye’nin S-400 Hava S",
+   "title": "Türkiye’nin Savunma Sanayii Gündemi | 15–21 Haziran 2026",
+   "link": "https://defensehere.com/tr/turkiyenin-savunma-sanayii-gundemi-15-21-haziran-2026/",
+   "date": "2026-12-24T11:00:26Z",
+   "desc": "• Milli Savunma Bakanlığı, ASELSAN üretimi SİPER Blok 2 Hava Savunma Sistemi’nin hava hedefini başarıyla vurduğu anlara ait görüntüleri paylaştı. • KAAN projesi dahil olmak üzere milli hava platformları için geliştirilen",
    "img": null,
    "source": "defensehere"
   },
