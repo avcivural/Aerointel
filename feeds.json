@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:59:04Z",
+ "generated": "2026-12-25T08:40:05Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 394
+   "ms": 337
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 147
+   "ms": 143
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 565
+   "ms": 507
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 421
+   "ms": 325
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 172
+   "ms": 97
   },
   {
    "id": "twz",
@@ -228,15 +228,15 @@
    "count": 12,
    "latest": "2026-12-24T18:02:23Z",
    "error": null,
-   "ms": 610
+   "ms": 301
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-24T09:00:45Z",
+   "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 402
+   "ms": 339
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 382
+   "ms": 241
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T22:00:44Z",
+   "latest": "2026-12-25T08:00:13Z",
    "error": null,
-   "ms": 1335
+   "ms": 1443
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-22T23:11:26Z",
    "error": null,
-   "ms": 104
+   "ms": 161
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 373
+   "ms": 191
   },
   {
    "id": "eurosd",
@@ -276,33 +276,38 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 530
+   "ms": 557
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T17:22:13Z",
+   "latest": "2026-12-25T08:06:03Z",
    "error": null,
-   "ms": 815
+   "ms": 924
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T20:18:34Z",
+   "latest": "2026-12-25T06:28:36Z",
    "error": null,
-   "ms": 2160
+   "ms": 1931
   }
  ],
  "trending": [
+  {
+   "term": "KAAN",
+   "n": 6,
+   "sources": 2
+  },
   {
    "term": "Ukraine",
    "n": 5,
    "sources": 3
   },
   {
-   "term": "KAAN",
+   "term": "Christmas",
    "n": 5,
    "sources": 2
   },
@@ -312,17 +317,44 @@
    "sources": 4
   },
   {
-   "term": "Christmas",
-   "n": 4,
-   "sources": 2
-  },
-  {
    "term": "Test",
    "n": 3,
    "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
+   "link": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
+   "date": "2026-12-25T08:30:44Z",
+   "desc": "Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most imp",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "KAAN P1 Manşetlerde: Atina’da Endişe, Küresel Basında Övgü",
+   "link": "https://www.savunmasanayist.com/kaan-p1-mansetlerde-atinada-endise-kuresel-basinda-ovgu/",
+   "date": "2026-12-25T08:06:03Z",
+   "desc": "Türkiye’nin beşinci nesil Milli Muharip Uçağı KAAN’ın seri üretime en yakın konfigürasyona sahip yeni prototipi P1, Ankara semalarındaki ilk uçuşuyla dünya basınında geniş yankı uyandırdı. Özellikle Yunan medyası, uçuşu ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/BankingNews.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Massive aerial operation in British skies overnight",
+   "link": "https://ukdefencejournal.org.uk/massive-aerial-operation-in-british-skies-overnight/",
+   "date": "2026-12-25T08:00:13Z",
+   "desc": "Royal Air Force Typhoon jets and Voyager tanker aircraft took part in a massive aerial operation over the United Kingdom overnight, escorting a heavily laden cargo aircraft from the Arctic, the UK Defence Journal underst",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "İran: ABD’ye ait MQ-9 Reaper İHA’sı elektronik harp operasyonuyla etkisiz hale getirildi",
+   "link": "https://defensehere.com/tr/iran-abdye-ait-mq-9-reaper-ihasi-elektronik-harp-operasyonuyla-etkisiz-hale-getirildi/",
+   "date": "2026-12-25T06:28:36Z",
+   "desc": "İran Devrim Muhafızları Ordusu, Basra Körfezi’nin kuzeybatısında ABD’ye ait MQ-9 Reaper tipi bir insansız hava aracının (İHA) elektronik harp sistemiyle denize indirildiğini, ardından ABD ordusunun bölgeye gönderdiği 2 M",
+   "img": null,
+   "source": "defensehere"
+  },
   {
    "title": "Canada buys hundreds of FPV drones for Army testing",
    "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
@@ -532,14 +564,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Sweden orders more upgrades for its older Gripen fighters",
-   "link": "https://ukdefencejournal.org.uk/sweden-orders-more-upgrades-for-its-older-gripen-fighters/",
-   "date": "2026-12-24T14:00:51Z",
-   "desc": "Sweden’s Defence Materiel Administration has ordered around SEK 1.1 billion of further Gripen C/D development from Saab, including weapons integration preparations and more radar systems, according to the company . Saab ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/",
    "date": "2026-12-24T14:00:00Z",
@@ -570,14 +594,6 @@
    "desc": "Bangladeş, Çin ile 20 adet J-10CE çok rollü savaş uçağının tedarikine yönelik hükümetler arası anlaşma imzaladı. Tedarik paketinin toplam maliyetinin 2,302 milyar dolar olması bekleniyor. Bangladeş, hava kuvvetlerinin mo",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/08/ozz.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Türkiye’nin Savunma Sanayii Gündemi | 15–21 Haziran 2026",
-   "link": "https://defensehere.com/tr/turkiyenin-savunma-sanayii-gundemi-15-21-haziran-2026/",
-   "date": "2026-12-24T11:00:26Z",
-   "desc": "• Milli Savunma Bakanlığı, ASELSAN üretimi SİPER Blok 2 Hava Savunma Sistemi’nin hava hedefini başarıyla vurduğu anlara ait görüntüleri paylaştı. • KAAN projesi dahil olmak üzere milli hava platformları için geliştirilen",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "MİLGEM Fırkateynlerine HAVELSAN Dokunuşu",
@@ -834,14 +850,6 @@
    "desc": "Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Cont",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Sırbistan’daki Fabrika Patlamasında Rusya Şüphesi",
-   "link": "https://www.savunmasanayist.com/sirbistandaki-fabrika-patlamasinda-rusya-suphesi/",
-   "date": "2026-12-23T07:12:09Z",
-   "desc": "Sırbistan’daki Prva Iskra patlayıcı fabrikasında 20 kişinin hayatını kaybettiği patlamaların arkasında Rus istihbaratının olabileceği öne sürüldü. Batılı istihbarat kaynakları, başkent Belgrad’ın güneybatısındaki Barič b",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Sirbistan-patlama-2.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Russian Media Threaten to Nuke UK 'Off the World Map'",
@@ -1330,14 +1338,6 @@
    "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
    "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
    "source": "eurosd"
-  },
-  {
-   "title": "North Korea’s Emerging Drone-Enabled Way of War",
-   "link": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
-   "date": "2026-12-18T08:30:12Z",
-   "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence",
