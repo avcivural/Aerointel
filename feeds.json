@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:34:15Z",
+ "generated": "2026-12-26T14:34:15Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 191
+   "ms": 211
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 124
+   "ms": 151
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-24T15:00:00Z",
+   "latest": "2026-12-26T08:36:47Z",
    "error": null,
-   "ms": 321
+   "ms": 280
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 185
+   "ms": 362
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 103
+   "ms": 169
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 215
+   "ms": 257
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 231
+   "ms": 267
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 258
+   "ms": 232
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-26T07:00:04Z",
+   "latest": "2026-12-26T14:00:08Z",
    "error": null,
-   "ms": 911
+   "ms": 582
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 136
+   "ms": 125
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 560
+   "ms": 438
   },
   {
    "id": "eurosd",
@@ -276,30 +276,35 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 412
+   "ms": 461
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-25T12:27:15Z",
+   "latest": "2026-12-26T12:38:14Z",
    "error": null,
-   "ms": 753
+   "ms": 685
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-25T21:23:02Z",
+   "latest": "2026-12-26T08:12:52Z",
    "error": null,
-   "ms": 2019
+   "ms": 1654
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
-   "n": 6,
-   "sources": 3
+   "n": 7,
+   "sources": 4
+  },
+  {
+   "term": "KAAN",
+   "n": 5,
+   "sources": 2
   },
   {
    "term": "Christmas",
@@ -312,38 +317,129 @@
    "sources": 4
   },
   {
-   "term": "KAAN",
+   "term": "P1",
    "n": 4,
-   "sources": 2
-  },
-  {
-   "term": "Test",
-   "n": 3,
    "sources": 2
   }
  ],
  "items": [
   {
+   "title": "Baykar drone takes off from a road and drops live bombs",
+   "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
+   "date": "2026-12-26T14:00:08Z",
+   "desc": "Turkish drone maker Baykar says its K2 GÖZÜKARA drone has taken off from an unprepared road in 250 metres and struck targets with live munitions, in tests for when runways are destroyed or unavailable, according to the c",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "British drone boat MARS drops sonobuoy in payload trial",
+   "link": "https://ukdefencejournal.org.uk/british-drone-boat-mars-drops-sonobuoy-in-payload-trial/",
+   "date": "2026-12-26T13:00:05Z",
+   "desc": "Portsmouth-based SubSea Craft has deployed a sonobuoy from its MARS uncrewed boat, adding anti-submarine sensing to the range of payloads it has shown it can carry in its interchangeable cassette system, according to the",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "MKE’den Atak: Yüzde 5 Bin 900 Kapasite Artışı",
+   "link": "https://www.savunmasanayist.com/mkeden-atak-yuzde-5-bin-900-kapasite-artisi/",
+   "date": "2026-12-26T12:38:14Z",
+   "desc": "MKE Genel Müdürü İlhami Keleş, 2027 yılında şirketin üretim kapasitesinin tam seviyeye ulaşacağını, patlayıcı üretiminde yüzde 5 bin 900 kapasite artışı sağlanacağını duyurdu. Makine ve Kimya Endüstrisi (MKE) Genel Müdür",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/05/DENIZHAN-76.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "AKINCI, ŞAHİN-SOM-B1 ile Tam İsabetle Vurdu",
+   "link": "https://www.savunmasanayist.com/akinci-sahin-som-b1-ile-tam-isabetle-vurdu/",
+   "date": "2026-12-26T12:01:45Z",
+   "desc": "Bayraktar AKINCI TİHA, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI, test kap",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/KTJ-3200.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "German-Ukrainian factory finishes ten thousand drone order",
+   "link": "https://ukdefencejournal.org.uk/german-ukrainian-factory-finishes-ten-thousand-drone-order/",
+   "date": "2026-12-26T12:00:16Z",
+   "desc": "Quantum Frontline Industries, a joint venture between German drone maker Quantum Systems and Ukraine’s Frontline Robotics, has finished producing its first order of 10,000 Linza 3.0 drones for Ukraine within ten months o",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Germany starts building TerMIT ground robots for Ukraine",
+   "link": "https://ukdefencejournal.org.uk/germany-starts-building-termit-ground-robots-for-ukraine/",
+   "date": "2026-12-26T11:00:55Z",
+   "desc": "Quantum Tencore Industries, a joint venture between German drone maker Quantum Systems and Ukrainian firm TENCORE, has started building TerMIT uncrewed ground vehicles in Germany for Ukraine’s armed forces under an initi",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "U.S. Air Force surges air force tanker aircraft near Cuba",
+   "link": "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba/",
+   "date": "2026-12-26T10:45:28Z",
+   "desc": "The U.S. Air Force has moved at least 16 aerial refuelling tankers into Florida over the past 24 hours, taking the number of tankers at MacDill Air Force Base in Tampa to an estimated 33, as Washington weighs military op",
+   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1ec-1f1e7.png",
+   "source": "ukdj"
+  },
+  {
+   "title": "Alman Basını: Türkiye KIZILELMA ile Öncü Konumda",
+   "link": "https://www.savunmasanayist.com/alman-basini-turkiye-kizilelma-ile-oncu-konumda/",
+   "date": "2026-12-26T10:14:31Z",
+   "desc": "Alman havacılık ve savunma dergisi Flug Revue, Bayraktar KIZILELMA’yı dünyanın hizmete giren ilk tam teşekküllü insansız savaş uçağı olarak nitelendirdi. Türkiye’nin envanterindeki BayraktarKIZILELMA sayısını 5’e çıkardı",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Bayraktar-KIZILELMA.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Finnish space intelligence project finishes two years early",
+   "link": "https://ukdefencejournal.org.uk/finnish-space-intelligence-project-finishes-two-years-early/",
+   "date": "2026-12-26T10:00:54Z",
+   "desc": "A consortium led by Finnish satellite company ICEYE has completed its project in Finland’s F-35 industrial participation programme two years ahead of schedule, the first in the programme to be finished, according to the ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Lockheed’s Stinger replacement hits target in guided test",
+   "link": "https://ukdefencejournal.org.uk/lockheeds-stinger-replacement-hits-target-in-guided-test/",
+   "date": "2026-12-26T09:00:52Z",
+   "desc": "Lockheed Martin’s QuadStar missile, its candidate to replace the Stinger shoulder-launched air defence missile for the US Army, has hit a target in its first guided flight test at Dugway Proving Ground in Utah, according",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!",
+   "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
+   "date": "2026-12-26T08:36:47Z",
+   "desc": "Martac plans to debut a 92-foot drone boat by summer 2027, and expects “pretty good demand,” CEO Tony Smeraglinolo told Defense One . “I think that's the right part of the market for us,” he said. The 92-footer grew from",
+   "img": null,
+   "source": "defenseone"
+  },
+  {
+   "title": "British portable broadband kit ships to NATO militaries",
+   "link": "https://ukdefencejournal.org.uk/british-portable-broadband-kit-ships-to-nato-militaries/",
+   "date": "2026-12-26T08:30:38Z",
+   "desc": "UK Connect Defence has shipped the first 100 of its Rapid Broadband Kits to several unnamed NATO military customers within months of launching the product, according to the company. The kit combines 5G and low Earth orbi",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "HAVELSAN’ın geliştirdiği millî grafik kütüphanesi KAAN P1’in ilk uçuşunda kullanıldı",
+   "link": "https://defensehere.com/tr/havelsanin-gelistirdigi-milli-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/",
+   "date": "2026-12-26T08:12:52Z",
+   "desc": "HAVELSAN tarafından millîleştirilen Grafik Kütüphanesi başta olmak üzere şirketin geliştirdiği birçok yerli yazılım, Millî Muharip Uçak KAAN P1’in ilk uçuşunda kullanıldı. HAVELSAN’dan yapılan açıklamaya göre, millî graf",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "NATO agency opens route for allies to buy Twister drones",
+   "link": "https://ukdefencejournal.org.uk/nato-agency-opens-route-for-allies-to-buy-twister-drones/",
+   "date": "2026-12-26T08:00:28Z",
+   "desc": "The NATO Support and Procurement Agency has awarded German drone maker Quantum Systems a multi-year framework contract for its Twister short-range reconnaissance drone, allowing NATO nations and other eligible customers ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
    "title": "Terma buys Danish satellite builder Space Inventor",
    "link": "https://ukdefencejournal.org.uk/terma-buys-danish-satellite-builder-space-inventor/",
    "date": "2026-12-26T07:00:04Z",
    "desc": "Danish defence company Terma has completed its acquisition of Aalborg satellite manufacturer Space Inventor, combining satellite platforms with its own space electronics, mission control software and artificial intellige",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Royal Navy order tops record year for HII underwater drones",
-   "link": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones/",
-   "date": "2026-12-26T06:00:07Z",
-   "desc": "HII has described a $186 million Royal Navy order for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems as the largest international order in its 25-year unmanned systems history, according to the company .",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Canada names second new navy supply ship Preserver",
-   "link": "https://ukdefencejournal.org.uk/canada-names-second-new-navy-supply-ship-preserver/",
-   "date": "2026-12-26T05:00:30Z",
-   "desc": "Canada has formally named the future HMCS Preserver, the second of two new Joint Support Ships that will restore the Royal Canadian Navy’s ability to refuel and resupply warships at sea, at Seaspan’s Vancouver Shipyards ",
    "img": null,
    "source": "ukdj"
   },
@@ -428,30 +524,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Rusya, Starlink’e alternatif uydu internet ağını 2028’e kadar tamamlamayı hedefliyor",
-   "link": "https://defensehere.com/tr/rusya-starlinke-alternatif-uydu-internet-agini-2028e-kadar-tamamlamayi-hedefliyor/",
-   "date": "2026-12-25T13:44:27Z",
-   "desc": "Rusya Dijital Kalkınma Bakanı Maksut Şadayev, ABD’li uzay şirketi SpaceX’in Starlink sistemine alternatif olarak geliştirilen Rassvet uydu internet ağını 2028’e kadar tamamlamayı hedeflediklerini bildirdi. Şadayev, başke",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Finland shootdown shows Putin’s risk appetite, Downie warns",
-   "link": "https://ukdefencejournal.org.uk/finland-shootdown-shows-putins-risk-appetite-downie-warns/",
-   "date": "2026-12-25T13:19:21Z",
-   "desc": "The downing of a suspected Russian cruise missile over central Finland shows the Russian President’s growing willingness to take risks against NATO, and the UK must be honest with the public about what that aggression co",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Finnish jets shot down likely Russian cruise missile",
-   "link": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
-   "date": "2026-12-25T12:33:28Z",
-   "desc": "President Alexander Stubb said there was no evidence so far that the explosive-carrying missile had been deliberately aimed at Finland. Finnish President Alexander Stubb has said that the object shot down by the Finnish ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Sudan’da AKINCI Rüzgarı: FK-2000’i Vurdu",
    "link": "https://www.savunmasanayist.com/sudanda-akinci-ruzgari-fk-2000i-vurdu/",
    "date": "2026-12-25T12:27:15Z",
@@ -484,52 +556,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Massive aerial operation in British skies overnight",
-   "link": "https://ukdefencejournal.org.uk/massive-aerial-operation-in-british-skies-overnight/",
-   "date": "2026-12-25T08:00:13Z",
-   "desc": "Royal Air Force Typhoon jets and Voyager tanker aircraft took part in a massive aerial operation over the United Kingdom overnight, escorting a heavily laden cargo aircraft from the Arctic, the UK Defence Journal underst",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Canada buys hundreds of FPV drones for Army testing",
-   "link": "https://ukdefencejournal.org.uk/canada-buys-hundreds-of-fpv-drones-for-army-testing/",
-   "date": "2026-12-24T22:00:44Z",
-   "desc": "Canada has awarded C$7.6 million in contracts to Fredericton-based Aerial Vehicle Safety Solutions for 840 Canadian-made first-person-view drones, the largest drone purchase for testing by the Canadian Armed Forces to da",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Al-Qaeda-inspired attack plotter jailed for twenty years",
-   "link": "https://ukdefencejournal.org.uk/al-qaeda-inspired-attack-plotter-jailed-for-twenty-years/",
-   "date": "2026-12-24T21:00:12Z",
-   "desc": "A 22-year-old man who travelled to targets in Windsor and Slough more than 70 times intending to carry out attacks on civilians and military targets has been sentenced to 20 years in prison, according to Counter Terroris",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Culdrose to help train Norway’s new Merlin crews",
-   "link": "https://ukdefencejournal.org.uk/culdrose-to-help-train-norways-new-merlin-crews/",
-   "date": "2026-12-24T20:00:58Z",
-   "desc": "Royal Naval Air Station Culdrose will help train Norway’s next generation of anti-submarine aviators and engineers after Oslo bought Leonardo AW101 Merlin helicopters to fly from its new Type 26 frigates, according to th",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Five videos, and video programs, of note: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
    "date": "2026-12-24T20:00:00Z",
    "desc": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/old-timey-camera-scaled-e1797387956260-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "American supercarrier heads in for major refit",
-   "link": "https://ukdefencejournal.org.uk/american-supercarrier-heads-in-for-major-refit/",
-   "date": "2026-12-24T19:00:37Z",
-   "desc": "The Nimitz-class aircraft carrier USS Abraham Lincoln has arrived at Naval Base Kitsap in Bremerton, Washington, changing home port to begin a long-planned docking maintenance period at Puget Sound Naval Shipyard, accord",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Hegseth authorizes more military flights for ICE deportations",
@@ -636,14 +668,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "S-400 Düğümü Çözüldü: Yeni Adres Endonezya",
-   "link": "https://www.savunmasanayist.com/s-400-dugumu-cozuldu-yeni-adres-endonezya/",
-   "date": "2026-12-24T09:05:15Z",
-   "desc": "Türkiye’nin Rusya’dan tedarik ettiği S-400 hava savunma sistemlerinin yeni adresi Endonezya oldu. Ankara, F-35 programına yeniden dahil olabilmek ve ABD ile yaşanan savunma anlaşmazlığını çözebilmek amacıyla S-400’leri e",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2024/11/S-400.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
    "link": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
    "date": "2026-12-24T09:00:45Z",
@@ -658,14 +682,6 @@
    "desc": "Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read th",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Romanya’ya İkinci Türk Savaş Gemisi Yolda",
-   "link": "https://www.savunmasanayist.com/romanyaya-ikinci-turk-savas-gemisi-yolda/",
-   "date": "2026-12-24T08:10:24Z",
-   "desc": "Türkiye, Romanya Deniz Kuvvetleri için ikinci bir savaş gemisi inşa edecek. İki ülke arasındaki iş birliği kapsamında İHA tehditlerine karşı radar ve elektronik karıştırma sistemlerinin de Romanya’ya tedarik edilmesi bek",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/12/TCG-AKHISAR.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "The Italian Air Force Retires Its Tornado ECRs As The SEAD Mission Moves To The F-35A",
@@ -858,14 +874,6 @@
    "desc": "It’s been pretty darn bumpy up there this year.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/Astroscale-new-2-scaled-e1797370422594-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "ABD’den Belçika’ya F-35 Uyarısı: Ateşle Oynuyorsunuz",
-   "link": "https://www.savunmasanayist.com/abdden-belcikaya-f-35-uyarisi-atesle-oynuyorsunuz/",
-   "date": "2026-12-23T13:37:28Z",
-   "desc": "Belçika’da hükümetin istifasının ardından 11 adet ilave F-35 savaş uçağı alımının ertelenmesi, Washington ile Brüksel arasında diplomatik krize dönüştü. ABD’nin Brüksel Büyükelçisi Bill White, kararı geciktirmenin Belçik",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Belcika-F-35A-2.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
@@ -1361,14 +1369,6 @@
    "date": "2026-12-17T20:32:11Z",
    "desc": "A deceptive effort to recruit foreign fighters for Russia’s war on Ukraine used AI and other online tools to sow disinformation despite social-media companies’ efforts to shut them down. The recruiting campaign was run b",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/GettyImages_2309285222/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
-   "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
-   "date": "2026-12-17T19:19:46Z",
-   "desc": "As more research reveals that at least some Chinese AI models can insert vulnerabilities in the code they generate for certain users, concern is growing in Washington about the use of such tools by defense contractors, i",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/GettyImages_2282606694/large.jpg",
    "source": "defenseone"
   },
   {
