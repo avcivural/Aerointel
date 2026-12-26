@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:24:54Z",
+ "generated": "2026-12-26T01:26:50Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 202
+   "ms": 259
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 160
+   "ms": 130
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 654
+   "ms": 328
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 156
+   "ms": 435
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 157
+   "ms": 140
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 212
+   "ms": 178
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 452
+   "ms": 300
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 180
+   "ms": 236
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-25T13:19:21Z",
    "error": null,
-   "ms": 836
+   "ms": 1146
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 87
+   "ms": 118
   },
   {
    "id": "rusi",
@@ -268,14 +268,15 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 275
+   "ms": 197
   },
   {
    "id": "eurosd",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "HTTPError: HTTP Error 520: <none>"
+   "status": "ok",
+   "count": 6,
+   "latest": "2026-12-22T07:17:24Z",
+   "error": null,
+   "ms": 469
   },
   {
    "id": "savunmasanayist",
@@ -283,14 +284,15 @@
    "count": 10,
    "latest": "2026-12-25T12:27:15Z",
    "error": null,
-   "ms": 853
+   "ms": 717
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 165"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-25T21:23:02Z",
+   "error": null,
+   "ms": 1981
   }
  ],
  "trending": [
@@ -310,17 +312,41 @@
    "sources": 4
   },
   {
-   "term": "Test",
-   "n": 3,
+   "term": "KAAN",
+   "n": 4,
    "sources": 2
   },
   {
-   "term": "SpaceX",
+   "term": "Test",
    "n": 3,
-   "sources": 3
+   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Yunan basını KAAN’ın yeni prototipinin ilk uçuşunu gündemine aldı",
+   "link": "https://defensehere.com/tr/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-gundemine-aldi/",
+   "date": "2026-12-25T21:23:02Z",
+   "desc": "Türkiye’nin milli muharip uçağı KAAN’ın P1 prototipinin ilk uçuşunu başarıyla gerçekleştirmesi Yunan basınında geniş yankı uyandırdı. Yunanistan medyasında yer alan haberlerde, KAAN’ın geliştirme sürecindeki ilerleme ve ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/e48d34ea1d6dfd819a081ff00c2abeef.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Türk savunma sanayisi 2026’da yeni başarılara imza attı",
+   "link": "https://defensehere.com/tr/turk-savunma-sanayisi-2026da-yeni-basarilara-imza-atti/",
+   "date": "2026-12-25T21:11:23Z",
+   "desc": "Savunma sanayii yıl boyunca insansız sistemler, hava savunma, füze ve deniz platformları gibi bir dizi alanda kritik eşikleri geride bıraktı, dünyada ilk kez gerçekleştirilen testlere imza attı. Ocak-kasım döneminde savu",
+   "img": "https://web-cdnprod.aa.com.tr/uploads/InfoGraphic/2026/12/25/567faf3eb2e66e42245ab0191428470e.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Teknovatan’ın sınırları girişimcilerin katkısıyla genişliyor",
+   "link": "https://defensehere.com/tr/teknovatanin-sinirlari-girisimcilerin-katkisiyla-genisliyor/",
+   "date": "2026-12-25T20:50:28Z",
+   "desc": "Teknopark İstanbul , HASAT 2026 Büyük Final ve Gala Programı’na ilişkin paylaşımında, Türkiye’nin teknoloji yolculuğunda girişimcilerin rolüne dikkat çekti. Teknopark İstanbul’un açıklamasında, üniversitelerde ve sanayid",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HaZI7fxXwAAKWZT.jpeg",
+   "source": "defensehere"
+  },
   {
    "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
    "link": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
@@ -328,6 +354,62 @@
    "desc": "All the SR-71 enjoyers and aviation aficionados just got a big Christmas gift in the form of yet another cryptic but encouraging message from NASA administrator Jared Isaacman about the SR-71 potentially taking to the sk",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "TUSAŞ’tan KAAN-1 paylaşımı: “Gökyüzüne yeni imzalar atıyoruz”",
+   "link": "https://defensehere.com/tr/tusastan-kaan-1-paylasimi-gokyuzune-yeni-imzalar-atiyoruz/",
+   "date": "2026-12-25T15:43:06Z",
+   "desc": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1’e ilişkin paylaşımında, projenin Türk mühendisliğinin gücünü, çalışanların emeğini ve milletin desteğini yansıttığını belirtti. TUSAŞ’ın sosyal medya hesa",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "HAVELSAN’ın “Mühendis Çocuk Yollarda” projesi Afyonkarahisar’da öğrencilerle buluştu",
+   "link": "https://defensehere.com/tr/havelsanin-muhendis-cocuk-yollarda-projesi-afyonkarahisarda-ogrencilerle-bulustu/",
+   "date": "2026-12-25T15:21:53Z",
+   "desc": "HAVELSAN’ın çocukları mühendislik ve teknoloji alanlarıyla buluşturmayı amaçlayan “Mühendis Çocuk Yollarda” projesi kapsamında, Afyonkarahisar’ın Sandıklı ilçesinde öğrencilere yönelik etkinlikler düzenlendi. HAVELSAN mü",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "SKYDAGGER, TOYCA-05 ve fiber optik FPV makara üretimine ilişkin paylaşım yaptı",
+   "link": "https://defensehere.com/tr/skydagger-toyca-05-ve-fiber-optik-fpv-makara-uretimine-iliskin-paylasim-yapti/",
+   "date": "2026-12-25T15:13:53Z",
+   "desc": "SKYDAGGER, TOYCA-05’e ilişkin “Her platform. Hassas müdahale” mesajını içeren bir paylaşım yayımladı. Şirketin paylaştığı videoda ayrıca test edilmiş ve doğrulanmış olarak tanımlanan fiber optik FPV makaralarının muhareb",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Sabiha Gökçen Havalimanı’nın ikinci pisti 3. yılını doldurdu: Yolcu sayısı yüzde 39,3 arttı",
+   "link": "https://defensehere.com/tr/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu-yolcu-sayisi-yuzde-393-artti/",
+   "date": "2026-12-25T14:36:46Z",
+   "desc": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sabiha Gökçen Havalimanı’nda bu yılın 11 ayında hizmet verilen yolcu sayısının, ikinci pistin henüz hizmete alınmadığı 2023’ün aynı dönemine kıyasla yüzde 39,3 artarak 46 ",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Japonya, ülkede konuşlu ABD güçleri için 5 yıllık katkı payını 10 milyar dolara yükseltiyor",
+   "link": "https://defensehere.com/tr/japonya-ulkede-konuslu-abd-gucleri-icin-5-yillik-katki-payini-10-milyar-dolara-yukseltiyor/",
+   "date": "2026-12-25T14:24:53Z",
+   "desc": "Japonya’nın, 2027 mali yılından itibaren geçerli olacak yeni beş yıllık anlaşma kapsamında, ülkede konuşlu ABD Kuvvetlerine (USFJ) vereceği desteğin toplamda yaklaşık 10 milyar dolar olacağı bildirildi. Kyodo News’un hab",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "SDT Uzay ve Savunma’dan 10,1 milyon dolarlık savunma sözleşmesi",
+   "link": "https://defensehere.com/tr/sdt-uzay-ve-savunmadan-101-milyon-dolarlik-savunma-sozlesmesi/",
+   "date": "2026-12-25T13:53:04Z",
+   "desc": "SDT Uzay ve Savunma Teknolojileri, yurt içindeki bir müşteriyle savunma sanayi alanında 10 milyon 129 bin 997 dolar tutarında sözleşme imzaladı. Şirket tarafından yapılan açıklamada, sözleşme kapsamındaki ürünlerin tesli",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Rusya, Starlink’e alternatif uydu internet ağını 2028’e kadar tamamlamayı hedefliyor",
+   "link": "https://defensehere.com/tr/rusya-starlinke-alternatif-uydu-internet-agini-2028e-kadar-tamamlamayi-hedefliyor/",
+   "date": "2026-12-25T13:44:27Z",
+   "desc": "Rusya Dijital Kalkınma Bakanı Maksut Şadayev, ABD’li uzay şirketi SpaceX’in Starlink sistemine alternatif olarak geliştirilen Rassvet uydu internet ağını 2028’e kadar tamamlamayı hedeflediklerini bildirdi. Şadayev, başke",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Finland shootdown shows Putin’s risk appetite, Downie warns",
@@ -1018,6 +1100,14 @@
    "source": "aviationist"
   },
   {
+   "title": "Philipp E. Müller will be the new Chief Financial Officer",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55037/philipp-e-muller/",
+   "date": "2026-12-22T07:17:24Z",
+   "desc": "The Supervisory Board of Rheinmetall AG has appointed Philipp E. Müller (48) as Chief Financial Officer (CFO). Müller will assume … mehr... The post Philipp E. Müller will be the new Chief Financial Officer appeared firs",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/04/rheinmetall-logo-300x160.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
    "link": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
    "date": "2026-12-22T00:20:15Z",
@@ -1114,6 +1204,22 @@
    "source": "aviationist"
   },
   {
+   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
+   "link": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800/",
+   "date": "2026-12-21T12:28:55Z",
+   "desc": "HII’s Newport News Shipbuilding division delivered Virginia -class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follows … mehr... The post HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) ",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/DCS_26_262_855_d2b7b265be-300x200.webp",
+   "source": "eurosd"
+  },
+  {
+   "title": "Is France Burning?",
+   "link": "https://euro-sd.com/2026/12/articles/exclusive/54963/france/",
+   "date": "2026-12-21T09:26:26Z",
+   "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
    "link": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
    "date": "2026-12-21T09:00:07Z",
@@ -1162,12 +1268,28 @@
    "source": "defenseone"
   },
   {
+   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
+   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
+   "date": "2026-12-20T07:57:36Z",
+   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
+   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
+   "source": "eurosd"
+  },
+  {
    "title": "A warning from tomorrow",
    "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
    "date": "2026-12-19T20:56:45Z",
    "desc": "Cyber threats to our basic infrastructure have always advanced more quickly than legislation to mitigate them or, better yet, ward them off. But the gap between threat and action is widening with the swift integration of",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/19/Defense_One_UF_Warning_From_Tomorrow_Image_11_23_26/large.jpg",
    "source": "defenseone"
+  },
+  {
+   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
+   "date": "2026-12-19T07:57:59Z",
+   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
+   "source": "eurosd"
   },
   {
    "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
@@ -1208,6 +1330,14 @@
    "desc": "Boeing Defence Australia has completed construction of a production facility for its MQ-28 Ghost Bat autonomous aircraft at the Wellcamp Defence and Aerospace Precinct in Toowoomba, Queensland.",
    "img": null,
    "source": "airforcetech"
+  },
+  {
+   "title": "Enforce Tac 2027 combines growth with new momentum",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
+   "date": "2026-12-18T10:10:54Z",
+   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
+   "source": "eurosd"
   },
   {
    "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence",
