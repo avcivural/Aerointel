@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:34:15Z",
+ "generated": "2026-12-26T19:13:00Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-24T18:20:26Z",
+   "latest": "2026-12-26T18:58:15Z",
    "error": null,
-   "ms": 211
+   "ms": 284
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 151
+   "ms": 174
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-26T08:36:47Z",
    "error": null,
-   "ms": 280
+   "ms": 463
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 362
+   "ms": 254
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 169
+   "ms": 112
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 257
+   "ms": 170
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 267
+   "ms": 329
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 232
+   "ms": 193
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-26T14:00:08Z",
+   "latest": "2026-12-26T19:00:00Z",
    "error": null,
-   "ms": 582
+   "ms": 1119
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 125
+   "ms": 145
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 438
+   "ms": 186
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 461
+   "ms": 235
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-26T12:38:14Z",
    "error": null,
-   "ms": 685
+   "ms": 896
   },
   {
    "id": "defensehere",
@@ -292,13 +292,13 @@
    "count": 10,
    "latest": "2026-12-26T08:12:52Z",
    "error": null,
-   "ms": 1654
+   "ms": 1724
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
-   "n": 7,
+   "n": 9,
    "sources": 4
   },
   {
@@ -323,6 +323,62 @@
   }
  ],
  "items": [
+  {
+   "title": "Swiss sensors track drone in three dimensions by sound",
+   "link": "https://ukdefencejournal.org.uk/swiss-sensors-track-drone-in-three-dimensions-by-sound/",
+   "date": "2026-12-26T19:00:00Z",
+   "desc": "Swiss start-up Askalon Industries says four of its JUNO acoustic sensors tracked a drone in three dimensions in real time using sound alone, staying within about five metres of the aircraft’s GPS position, altitude inclu",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+   "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+   "date": "2026-12-26T18:58:15Z",
+   "desc": "The U.S. Navy expeditionary mobile base USS Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible U.S. military strike grip the commun",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-26T060647Z_1_LYNXMPEMBP02L_RTROPTP_4_USA-DEFENCE-CUBA.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "British frigate takes on ‘some water’ at Glasgow shipyard",
+   "link": "https://ukdefencejournal.org.uk/british-frigate-takes-on-some-water-at-glasgow-shipyard/",
+   "date": "2026-12-26T18:05:03Z",
+   "desc": "HMS Glasgow, the first of the Royal Navy’s Type 26 anti-submarine warfare frigates, took on water overnight while fitting out at BAE Systems’ Scotstoun shipyard on the Clyde, prompting the Scottish Fire and Rescue Servic",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ukraine more than doubles drone orders in a year",
+   "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
+   "date": "2026-12-26T18:00:55Z",
+   "desc": "Ukraine’s Defence Procurement Agency contracted on average more than 2.3 times as many drones in 2026 as in the previous year, and orders for interceptor drones rose fivefold, according to the Ukrainian Ministry of Defen",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ukraine says Russian casualties pass one point seven million",
+   "link": "https://ukdefencejournal.org.uk/ukraine-says-russian-casualties-pass-one-point-seven-million/",
+   "date": "2026-12-26T17:00:52Z",
+   "desc": "Ukraine’s General Staff estimates that Russia has lost approximately 1,703,459 personnel since its full-scale invasion in February 2022, including 1,448 on 23 December alone, according to the Ukrainian Ministry of Defenc",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Helmand heroism would go unrecorded, then commander wrote",
+   "link": "https://ukdefencejournal.org.uk/helmand-heroism-would-go-unrecorded-then-commander-wrote/",
+   "date": "2026-12-26T16:00:17Z",
+   "desc": "Brigadier Ed Butler, then commander of British forces in Afghanistan, told Tony Blair in October 2006 that some acts of heroism by his soldiers and airmen in Helmand were witnessed by no one and would go unrecorded, acco",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Eurofighter firms could not manage programme, Blair was told",
+   "link": "https://ukdefencejournal.org.uk/eurofighter-firms-could-not-manage-programme-blair-was-told/",
+   "date": "2026-12-26T15:00:46Z",
+   "desc": "Geoff Hoon’s office told Downing Street in 2002 that industry had “consistently been unable to meet revised programme timescales and to demonstrate effective project management” on Eurofighter, according to a letter rele",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Baykar drone takes off from a road and drops live bombs",
    "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
@@ -372,36 +428,12 @@
    "source": "ukdj"
   },
   {
-   "title": "U.S. Air Force surges air force tanker aircraft near Cuba",
-   "link": "https://ukdefencejournal.org.uk/u-s-air-force-surges-air-force-tanker-aircraft-near-cuba/",
-   "date": "2026-12-26T10:45:28Z",
-   "desc": "The U.S. Air Force has moved at least 16 aerial refuelling tankers into Florida over the past 24 hours, taking the number of tankers at MacDill Air Force Base in Tampa to an estimated 33, as Washington weighs military op",
-   "img": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1ec-1f1e7.png",
-   "source": "ukdj"
-  },
-  {
    "title": "Alman Basını: Türkiye KIZILELMA ile Öncü Konumda",
    "link": "https://www.savunmasanayist.com/alman-basini-turkiye-kizilelma-ile-oncu-konumda/",
    "date": "2026-12-26T10:14:31Z",
    "desc": "Alman havacılık ve savunma dergisi Flug Revue, Bayraktar KIZILELMA’yı dünyanın hizmete giren ilk tam teşekküllü insansız savaş uçağı olarak nitelendirdi. Türkiye’nin envanterindeki BayraktarKIZILELMA sayısını 5’e çıkardı",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Bayraktar-KIZILELMA.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Finnish space intelligence project finishes two years early",
-   "link": "https://ukdefencejournal.org.uk/finnish-space-intelligence-project-finishes-two-years-early/",
-   "date": "2026-12-26T10:00:54Z",
-   "desc": "A consortium led by Finnish satellite company ICEYE has completed its project in Finland’s F-35 industrial participation programme two years ahead of schedule, the first in the programme to be finished, according to the ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Lockheed’s Stinger replacement hits target in guided test",
-   "link": "https://ukdefencejournal.org.uk/lockheeds-stinger-replacement-hits-target-in-guided-test/",
-   "date": "2026-12-26T09:00:52Z",
-   "desc": "Lockheed Martin’s QuadStar missile, its candidate to replace the Stinger shoulder-launched air defence missile for the US Army, has hit a target in its first guided flight test at Dugway Proving Ground in Utah, according",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!",
@@ -412,36 +444,12 @@
    "source": "defenseone"
   },
   {
-   "title": "British portable broadband kit ships to NATO militaries",
-   "link": "https://ukdefencejournal.org.uk/british-portable-broadband-kit-ships-to-nato-militaries/",
-   "date": "2026-12-26T08:30:38Z",
-   "desc": "UK Connect Defence has shipped the first 100 of its Rapid Broadband Kits to several unnamed NATO military customers within months of launching the product, according to the company. The kit combines 5G and low Earth orbi",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "HAVELSAN’ın geliştirdiği millî grafik kütüphanesi KAAN P1’in ilk uçuşunda kullanıldı",
    "link": "https://defensehere.com/tr/havelsanin-gelistirdigi-milli-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/",
    "date": "2026-12-26T08:12:52Z",
    "desc": "HAVELSAN tarafından millîleştirilen Grafik Kütüphanesi başta olmak üzere şirketin geliştirdiği birçok yerli yazılım, Millî Muharip Uçak KAAN P1’in ilk uçuşunda kullanıldı. HAVELSAN’dan yapılan açıklamaya göre, millî graf",
    "img": null,
    "source": "defensehere"
-  },
-  {
-   "title": "NATO agency opens route for allies to buy Twister drones",
-   "link": "https://ukdefencejournal.org.uk/nato-agency-opens-route-for-allies-to-buy-twister-drones/",
-   "date": "2026-12-26T08:00:28Z",
-   "desc": "The NATO Support and Procurement Agency has awarded German drone maker Quantum Systems a multi-year framework contract for its Twister short-range reconnaissance drone, allowing NATO nations and other eligible customers ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Terma buys Danish satellite builder Space Inventor",
-   "link": "https://ukdefencejournal.org.uk/terma-buys-danish-satellite-builder-space-inventor/",
-   "date": "2026-12-26T07:00:04Z",
-   "desc": "Danish defence company Terma has completed its acquisition of Aalborg satellite manufacturer Space Inventor, combining satellite platforms with its own space electronics, mission control software and artificial intellige",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Yunan basını KAAN’ın yeni prototipinin ilk uçuşunu gündemine aldı",
@@ -1089,14 +1097,6 @@
    "date": "2026-12-22T15:48:32Z",
    "desc": "PARIS — Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post. The government said the syst",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280935931.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
-   "link": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
-   "date": "2026-12-22T15:31:28Z",
-   "desc": "Construction timelines for the U.S. Navy’s newest Virginia-class attack submarines are falling an average of three years behind schedule, according to a Government Accountability Office report published Monday. The delay",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/9608462.jpg",
    "source": "defensenews"
   },
   {
