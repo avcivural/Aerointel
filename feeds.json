@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:26:50Z",
+ "generated": "2026-12-26T07:34:15Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-24T18:20:26Z",
    "error": null,
-   "ms": 259
+   "ms": 191
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 130
+   "ms": 124
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-24T15:00:00Z",
    "error": null,
-   "ms": 328
+   "ms": 321
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 435
+   "ms": 185
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-23T20:23:08Z",
    "error": null,
-   "ms": 140
+   "ms": 103
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 178
+   "ms": 215
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 300
+   "ms": 231
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 236
+   "ms": 258
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-25T13:19:21Z",
+   "latest": "2026-12-26T07:00:04Z",
    "error": null,
-   "ms": 1146
+   "ms": 911
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 118
+   "ms": 136
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 197
+   "ms": 560
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 469
+   "ms": 412
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-25T12:27:15Z",
    "error": null,
-   "ms": 717
+   "ms": 753
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-25T21:23:02Z",
    "error": null,
-   "ms": 1981
+   "ms": 2019
   }
  ],
  "trending": [
@@ -323,6 +323,30 @@
   }
  ],
  "items": [
+  {
+   "title": "Terma buys Danish satellite builder Space Inventor",
+   "link": "https://ukdefencejournal.org.uk/terma-buys-danish-satellite-builder-space-inventor/",
+   "date": "2026-12-26T07:00:04Z",
+   "desc": "Danish defence company Terma has completed its acquisition of Aalborg satellite manufacturer Space Inventor, combining satellite platforms with its own space electronics, mission control software and artificial intellige",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Royal Navy order tops record year for HII underwater drones",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-order-tops-record-year-for-hii-underwater-drones/",
+   "date": "2026-12-26T06:00:07Z",
+   "desc": "HII has described a $186 million Royal Navy order for REMUS 620 uncrewed underwater vehicles and Sea Launcher systems as the largest international order in its 25-year unmanned systems history, according to the company .",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Canada names second new navy supply ship Preserver",
+   "link": "https://ukdefencejournal.org.uk/canada-names-second-new-navy-supply-ship-preserver/",
+   "date": "2026-12-26T05:00:30Z",
+   "desc": "Canada has formally named the future HMCS Preserver, the second of two new Joint Support Ships that will restore the Royal Canadian Navy’s ability to refuel and resupply warships at sea, at Seaspan’s Vancouver Shipyards ",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Yunan basını KAAN’ın yeni prototipinin ilk uçuşunu gündemine aldı",
    "link": "https://defensehere.com/tr/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-gundemine-aldi/",
@@ -524,14 +548,6 @@
    "source": "twz"
   },
   {
-   "title": "Cadet sites beyond economic repair not counted centrally",
-   "link": "https://ukdefencejournal.org.uk/cadet-sites-beyond-economic-repair-not-counted-centrally/",
-   "date": "2026-12-24T18:00:53Z",
-   "desc": "The Ministry of Defence does not hold a central figure for how many cadet sites are uneconomic to repair, and a survey of the cadet estate has yet to begin beyond a planned pilot in the North West, according to answers g",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "İşte Görüntüler: KAAN P1 Gökyüzünde",
    "link": "https://www.savunmasanayist.com/iste-goruntuler-kaan-p1-gokyuzunde/",
    "date": "2026-12-24T17:22:13Z",
@@ -548,28 +564,12 @@
    "source": "twz"
   },
   {
-   "title": "Defence civil servants cleared to build AI agents",
-   "link": "https://ukdefencejournal.org.uk/defence-civil-servants-cleared-to-build-ai-agents/",
-   "date": "2026-12-24T17:00:25Z",
-   "desc": "Civil servants at the Ministry of Defence can use AI agents, with most such tools still in trial or beta stages and delivered through Microsoft Copilot, and users must complete training before creating them, according to",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/",
    "date": "2026-12-24T17:00:00Z",
    "desc": "A look at the stories that caught the eyes of our European audience.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/eu-nato-flag-scaled-e1777490434397-1024x577.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "American nuke sub back at sea after Scotland pit stop",
-   "link": "https://ukdefencejournal.org.uk/american-nuke-sub-back-at-sea-after-scotland-pit-stop/",
-   "date": "2026-12-24T16:21:52Z",
-   "desc": "The American nuclear-powered attack submarine USS Delaware has left HM Naval Base Clyde at Faslane after a scheduled stop for maintenance and supplies, according to the US Navy . The Virginia-class boat departed on 22 De",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "KAAN’da Kritik Adım: P1 İlk Uçuşunu Gerçekleştirdi",
