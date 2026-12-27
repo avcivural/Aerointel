@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T02:07:48Z",
+ "generated": "2026-12-27T09:06:14Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-26T18:58:15Z",
    "error": null,
-   "ms": 277
+   "ms": 120
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 115
+   "ms": 84
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-26T08:36:47Z",
    "error": null,
-   "ms": 454
+   "ms": 225
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 218
+   "ms": 246
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-26T21:05:08Z",
    "error": null,
-   "ms": 93
+   "ms": 150
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 145
+   "ms": 206
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 342
+   "ms": 151
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 118
+   "ms": 266
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-26T22:00:13Z",
+   "latest": "2026-12-27T09:00:48Z",
    "error": null,
-   "ms": 1037
+   "ms": 859
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-24T15:03:55Z",
    "error": null,
-   "ms": 121
+   "ms": 71
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 61
+   "ms": 197
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-22T07:17:24Z",
    "error": null,
-   "ms": 557
+   "ms": 412
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-26T12:38:14Z",
    "error": null,
-   "ms": 485
+   "ms": 611
   },
   {
    "id": "defensehere",
@@ -292,13 +292,13 @@
    "count": 10,
    "latest": "2026-12-26T17:25:09Z",
    "error": null,
-   "ms": 2413
+   "ms": 1914
   }
  ],
  "trending": [
   {
    "term": "Ukraine",
-   "n": 8,
+   "n": 7,
    "sources": 4
   },
   {
@@ -323,6 +323,54 @@
   }
  ],
  "items": [
+  {
+   "title": "Echodyne radar data to feed Airwise drone software",
+   "link": "https://ukdefencejournal.org.uk/echodyne-radar-data-to-feed-airwise-drone-software/",
+   "date": "2026-12-27T09:00:48Z",
+   "desc": "American radar maker Echodyne and drone operations software company Airwise Solutions have signed an agreement to integrate Echodyne radar data into the Airwise Nexus platform for airspace awareness and counter-drone ope",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Firm turning drone frames into batteries joins NATO scheme",
+   "link": "https://ukdefencejournal.org.uk/firm-turning-drone-frames-into-batteries-joins-nato-scheme/",
+   "date": "2026-12-27T08:30:49Z",
+   "desc": "The Structural Battery Company, a Cranfield start-up whose technology lets the frame of a drone or other craft double as its power source, has been selected for the 2027 cohort of NATO’s Defence Innovation Accelerator fo",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Fury drone wingman fires live weapons at Emerald Flag",
+   "link": "https://ukdefencejournal.org.uk/fury-drone-wingman-fires-live-weapons-at-emerald-flag/",
+   "date": "2026-12-27T08:00:18Z",
+   "desc": "Anduril’s Fury uncrewed combat aircraft carried out live weapons employment and destroyed a flying target while being directed by fighter pilots at the US Air Force’s Emerald Flag test event at Eglin Air Force Base in De",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Keel laid for destroyer named after John Lehman",
+   "link": "https://ukdefencejournal.org.uk/keel-laid-for-destroyer-named-after-john-lehman/",
+   "date": "2026-12-27T07:00:06Z",
+   "desc": "HII’s Ingalls Shipbuilding has authenticated the keel of the future USS John F. Lehman, a Flight III Arleigh Burke-class destroyer named after the Secretary of the Navy who served from 1981 to 1987, according to the comp",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "European hypersonic interceptor wins hundred million grant",
+   "link": "https://ukdefencejournal.org.uk/european-hypersonic-interceptor-wins-hundred-million-grant/",
+   "date": "2026-12-27T06:00:36Z",
+   "desc": "An MBDA-led consortium has been selected by the European Commission for a €100 million European Defence Fund grant to design and demonstrate a European interceptor capable of defeating hypersonic and ballistic missiles, ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ukraine moves all planned strikes onto DELTA targeting hub",
+   "link": "https://ukdefencejournal.org.uk/ukraine-moves-all-planned-strikes-onto-delta-targeting-hub/",
+   "date": "2026-12-27T05:00:02Z",
+   "desc": "Ukraine’s armed forces will record planned targets and report strike results only through the Target Hub module of the DELTA combat system from 15 January, under an order signed by the Commander-in-Chief, Mykhailo Drapat",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "BlackSky’s latest spy satellite returns first images",
    "link": "https://ukdefencejournal.org.uk/blackskys-latest-spy-satellite-returns-first-images/",
@@ -372,22 +420,6 @@
    "source": "defensenews"
   },
   {
-   "title": "British frigate takes on ‘some water’ at Glasgow shipyard",
-   "link": "https://ukdefencejournal.org.uk/british-frigate-takes-on-some-water-at-glasgow-shipyard/",
-   "date": "2026-12-26T18:05:03Z",
-   "desc": "HMS Glasgow, the first of the Royal Navy’s Type 26 anti-submarine warfare frigates, took on water overnight while fitting out at BAE Systems’ Scotstoun shipyard on the Clyde, prompting the Scottish Fire and Rescue Servic",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Ukraine more than doubles drone orders in a year",
-   "link": "https://ukdefencejournal.org.uk/ukraine-more-than-doubles-drone-orders-in-a-year/",
-   "date": "2026-12-26T18:00:55Z",
-   "desc": "Ukraine’s Defence Procurement Agency contracted on average more than 2.3 times as many drones in 2026 as in the previous year, and orders for interceptor drones rose fivefold, according to the Ukrainian Ministry of Defen",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "2027 MKE’nin atılım yılı olacak: Hedef küresel savunma sanayisinde büyümek",
    "link": "https://defensehere.com/tr/2027-mkenin-atilim-yili-olacak-hedef-kuresel-savunma-sanayisinde-buyumek/",
    "date": "2026-12-26T17:25:09Z",
@@ -396,44 +428,12 @@
    "source": "defensehere"
   },
   {
-   "title": "Ukraine says Russian casualties pass one point seven million",
-   "link": "https://ukdefencejournal.org.uk/ukraine-says-russian-casualties-pass-one-point-seven-million/",
-   "date": "2026-12-26T17:00:52Z",
-   "desc": "Ukraine’s General Staff estimates that Russia has lost approximately 1,703,459 personnel since its full-scale invasion in February 2022, including 1,448 on 23 December alone, according to the Ukrainian Ministry of Defenc",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Helmand heroism would go unrecorded, then commander wrote",
-   "link": "https://ukdefencejournal.org.uk/helmand-heroism-would-go-unrecorded-then-commander-wrote/",
-   "date": "2026-12-26T16:00:17Z",
-   "desc": "Brigadier Ed Butler, then commander of British forces in Afghanistan, told Tony Blair in October 2006 that some acts of heroism by his soldiers and airmen in Helmand were witnessed by no one and would go unrecorded, acco",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Eurofighter firms could not manage programme, Blair was told",
-   "link": "https://ukdefencejournal.org.uk/eurofighter-firms-could-not-manage-programme-blair-was-told/",
-   "date": "2026-12-26T15:00:46Z",
-   "desc": "Geoff Hoon’s office told Downing Street in 2002 that industry had “consistently been unable to meet revised programme timescales and to demonstrate effective project management” on Eurofighter, according to a letter rele",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "AKINCI TİHA, ŞAHİN-SOM-B1 füzesiyle ilk atış testini başarıyla tamamladı",
    "link": "https://defensehere.com/tr/akinci-tiha-sahin-som-b1-fuzesiyle-ilk-atis-testini-basariyla-tamamladi/",
    "date": "2026-12-26T14:01:22Z",
    "desc": "Baykar tarafından geliştirilen AKINCI Taarruzi İnsansız Hava Aracı (TİHA), TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 füzesiyle gerçekleştirdiği ilk atış testinde hedefi tam isabetle vurdu. Türkiye’",
    "img": null,
    "source": "defensehere"
-  },
-  {
-   "title": "Baykar drone takes off from a road and drops live bombs",
-   "link": "https://ukdefencejournal.org.uk/baykar-drone-takes-off-from-a-road-and-drops-live-bombs/",
-   "date": "2026-12-26T14:00:08Z",
-   "desc": "Turkish drone maker Baykar says its K2 GÖZÜKARA drone has taken off from an unprepared road in 250 metres and struck targets with live munitions, in tests for when runways are destroyed or unavailable, according to the c",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "MKE’den Atak: Yüzde 5 Bin 900 Kapasite Artışı",
