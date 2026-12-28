@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T07:08:55Z",
+ "generated": "2026-12-28T17:59:32Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,25 +186,25 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-26T18:58:15Z",
+   "latest": "2026-12-28T16:32:18Z",
    "error": null,
-   "ms": 117
+   "ms": 225
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-24T20:00:00Z",
+   "latest": "2026-12-28T17:00:00Z",
    "error": null,
-   "ms": 85
+   "ms": 145
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-27T11:00:00Z",
+   "latest": "2026-12-28T16:46:00Z",
    "error": null,
-   "ms": 338
+   "ms": 717
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 129
+   "ms": 174
   },
   {
    "id": "airforcetech",
@@ -220,23 +220,23 @@
    "count": 10,
    "latest": "2026-12-26T21:05:08Z",
    "error": null,
-   "ms": 64
+   "ms": 165
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-25T20:19:31Z",
+   "latest": "2026-12-28T09:30:54Z",
    "error": null,
-   "ms": 140
+   "ms": 194
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-25T08:30:44Z",
+   "latest": "2026-12-28T08:30:11Z",
    "error": null,
-   "ms": 370
+   "ms": 324
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 201
+   "ms": 158
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-28T07:00:10Z",
+   "latest": "2026-12-28T08:00:18Z",
    "error": null,
-   "ms": 701
+   "ms": 578
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-26T23:07:45Z",
    "error": null,
-   "ms": 73
+   "ms": 76
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 379
+   "ms": 657
   },
   {
    "id": "eurosd",
@@ -281,9 +281,9 @@
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-26T12:38:14Z",
+   "latest": "2026-12-28T09:39:20Z",
    "error": null,
-   "ms": 463
+   "ms": 888
   },
   {
    "id": "defensehere",
@@ -295,9 +295,14 @@
  ],
  "trending": [
   {
+   "term": "Cuba",
+   "n": 10,
+   "sources": 6
+  },
+  {
    "term": "Ukraine",
    "n": 6,
-   "sources": 3
+   "sources": 4
   },
   {
    "term": "Christmas",
@@ -305,22 +310,145 @@
    "sources": 2
   },
   {
+   "term": "Trump",
+   "n": 4,
+   "sources": 2
+  },
+  {
    "term": "Russian",
    "n": 4,
    "sources": 4
-  },
-  {
-   "term": "KAAN",
-   "n": 4,
-   "sources": 2
-  },
-  {
-   "term": "USAF",
-   "n": 3,
-   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
+   "date": "2026-12-28T17:00:00Z",
+   "desc": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/260807_turkey_pak_saudi_pact_GettyImages-2288615486-e1786104491503.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
+   "link": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/",
+   "date": "2026-12-28T16:46:00Z",
+   "desc": "U.S. spy agencies alerted the Trump administration to overseas purchases tied to Cuba’s drone program before U.S. forces bombed a naval shipyard in Havana on Monday, Director of National Intelligence Jay Clayton said, th",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/122826ClaytonNG-1/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Trump, officials outline Cuba strikes",
+   "link": "https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/",
+   "date": "2026-12-28T16:32:18Z",
+   "desc": "",
+   "img": "https://cdn.jwplayer.com/videos/AUO3mCTP-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
+  {
+   "title": "Trump, Hegseth post about Cuba strikes",
+   "link": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
+   "date": "2026-12-28T14:49:02Z",
+   "desc": "U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.",
+   "img": "https://cdn.jwplayer.com/videos/8p5RXfYA-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
+  {
+   "title": "From congressional investigations to a new drone command: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+   "date": "2026-12-28T14:00:00Z",
+   "desc": "The Department of Defense will also weigh options for a new homeland base in 2027.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/261030_pentagon_birdseye_GettyImages-2299571686-e1793373399684.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Blasts heard in Havana as US strikes Cuba",
+   "link": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+   "date": "2026-12-28T13:44:43Z",
+   "desc": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba.",
+   "img": "https://cdn.jwplayer.com/videos/YAcjlQou-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
+  {
+   "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+   "link": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/",
+   "date": "2026-12-28T13:14:30Z",
+   "desc": "PARIS – Nathan Lim, a 23-year-old electrical and computer science student, flew here from Edinburgh in late November, slept under an office table and spent the weekend tackling a military technology challenge with people",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/025_EDTH-Paris-Hackathon_November-20-2026_by-Akim-Karpach.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’",
+   "link": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
+   "date": "2026-12-28T13:07:05Z",
+   "desc": "Defense Secretary Pete Hegseth said F-35 fighter jets were used in the attack.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/cuba-port-scaled-e1798463043427-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "2026 in review: Navy",
+   "link": "https://www.defenseone.com/policy/2026/12/2026-review-navy/417992/",
+   "date": "2026-12-28T11:00:00Z",
+   "desc": "Here are some of the most compelling Navy stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Army | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/GettyImages_2309367678/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Trump says US hit military targets in Cuba",
+   "link": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+   "date": "2026-12-28T10:10:20Z",
+   "desc": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba’s capital Havana after long threatening its communist leadership. “Our strike on Cuba was completely succes",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T093246Z_3_LYNXMPEMBR0GU_RTROPTP_4_CUBA-CRISIS-USA.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "TAYFUN’da Yeni Aşama: Blok-3 Görevde, Blok-2 Salvo Yaptı",
+   "link": "https://www.savunmasanayist.com/tayfunda-yeni-asama-blok-3-gorevde-blok-2-salvo-yapti/",
+   "date": "2026-12-28T09:39:20Z",
+   "desc": "ROKETSAN’ın geliştirdiği TAYFUN Blok-2’nin salvo atışlı kafile kabul testi tamamlandı. TAYFUN Blok-3’ün de atışlı kafile kabul testleri başarıyla gerçekleştirildi. Kabul faaliyetlerinde 2 adet TAYFUN Blok-2 balistik füze",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/TAYFUN-Blok-3.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "U.S. Executes Unprecedented Strikes On Cuba (Updated)",
+   "link": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba",
+   "date": "2026-12-28T09:30:54Z",
+   "desc": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and wee",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/F35-Cuba.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+   "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+   "date": "2026-12-28T08:30:11Z",
+   "desc": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethali",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Atina’dan Kritik Karar: Silahlanma Programları İptal Edildi",
+   "link": "https://www.savunmasanayist.com/atinadan-kritik-karar-silahlanma-programlari-iptal-edildi/",
+   "date": "2026-12-28T08:23:28Z",
+   "desc": "Yunanistan hükümetinin mali kısıtlamaları nedeniyle Kara, Deniz ve Hava Kuvvetleri için planlanan modernizasyon ve tedarik planları askıya alındı. Yeni zırhlı muharebe aracı ve denizaltı tedarikinden vazgeçilirken Leopar",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Zirhli-Muharebe-Araci.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "British thermal satellite firm SatVu signs NATO defence deals",
+   "link": "https://ukdefencejournal.org.uk/british-thermal-satellite-firm-satvu-signs-nato-defence-deals/",
+   "date": "2026-12-28T08:00:18Z",
+   "desc": "SatVu, the British thermal satellite company, has signed multi-year data supply contracts worth more than £25 million with defence and intelligence customers and partners in NATO and allied countries including the UK, No",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "United States launches military strikes against Cuba",
+   "link": "https://ukdefencejournal.org.uk/united-states-launches-military-strikes-against-cuba/",
+   "date": "2026-12-28T07:47:43Z",
+   "desc": "The United States has carried out a strike on Cuba targeting what Washington describes as the island’s offensive drone and missile programme, destroying a military facility and naval shipyard in the Port of Havana, accor",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Lockheed fires ramjet PrSM Increment 4 from HIMARS",
    "link": "https://ukdefencejournal.org.uk/lockheed-fires-ramjet-prsm-increment-4-from-himars/",
@@ -382,22 +510,6 @@
    "link": "https://ukdefencejournal.org.uk/new-powerful-american-submarine-joins-u-s-fleet/",
    "date": "2026-12-27T17:00:07Z",
    "desc": "HII’s Newport News Shipbuilding has delivered the Virginia-class attack submarine Arkansas, SSN 800, to the US Navy, its second Virginia-class delivery in 13 months, according to the company . The handover took place on ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "New American assault ship passes sea trials",
-   "link": "https://ukdefencejournal.org.uk/new-american-assault-ship-passes-sea-trials/",
-   "date": "2026-12-27T16:00:13Z",
-   "desc": "Harrisburg, the first Flight II San Antonio-class amphibious transport dock, has completed acceptance trials for the US Navy, one of the last steps before delivery, according to HII . HII’s Ingalls Shipbuilding division ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Then Defence Secretary urged risks with Helmand aid money",
-   "link": "https://ukdefencejournal.org.uk/then-defence-secretary-urged-risks-with-helmand-aid-money/",
-   "date": "2026-12-27T15:00:35Z",
-   "desc": "Des Browne, then Defence Secretary, told Tony Blair in October 2006 that Britain must take risks with aid money in Helmand “much as our soldiers are already doing with their lives” , drawing a rebuttal from Hilary Benn, ",
    "img": null,
    "source": "ukdj"
   },
@@ -650,28 +762,12 @@
    "source": "defensenews"
   },
   {
-   "title": "Bangladeş 20 Uçak İçin Anlaştı: 2,3 Milyar Dolar",
-   "link": "https://www.savunmasanayist.com/banglades-20-ucak-icin-anlasti-23-milyar-dolar/",
-   "date": "2026-12-24T11:49:00Z",
-   "desc": "Bangladeş, Çin ile 20 adet J-10CE çok rollü savaş uçağının tedarikine yönelik hükümetler arası anlaşma imzaladı. Tedarik paketinin toplam maliyetinin 2,302 milyar dolar olması bekleniyor. Bangladeş, hava kuvvetlerinin mo",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/08/ozz.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "2026 in review: Policy",
    "link": "https://www.defenseone.com/policy/2026/12/2026-review-policy/417988/",
    "date": "2026-12-24T11:00:00Z",
    "desc": "Here are some of the most compelling policy stories of the past year. Find the rest of our “2026 in review” lists here: Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/860x394/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "MİLGEM Fırkateynlerine HAVELSAN Dokunuşu",
-   "link": "https://www.savunmasanayist.com/milgem-firkateynlerine-havelsan-dokunusu/",
-   "date": "2026-12-24T10:11:49Z",
-   "desc": "HAVELSAN, MİLGEM 6-12 projesi kapsamında inşası devam eden İ Sınıfı Fırkateynlerin savaş yönetiminden veri dağıtımına kadar kritik sistemlerini sağlıyor. Milli Savaş Gemisi Projesi (MİLGEM) kapsamında inşa edilen İ Sınıf",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/MILGEM-2.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
@@ -826,14 +922,6 @@
    "source": "defenseone"
   },
   {
-   "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
-   "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
-   "date": "2026-12-23T17:43:52Z",
-   "desc": "This week, the Pentagon published a handbook on the fundamentals of counter-drone operations to give military leaders practical guidance for defending against threats posed by small unmanned aircraft systems, or sUAS. In",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/counter-drone-cover.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
    "link": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
    "date": "2026-12-23T17:18:24Z",
@@ -848,22 +936,6 @@
    "desc": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation Fighter, the centerpiece of FCAS, led to cancellation of the multibillion euro combat airc",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/SACEUR-e1791826926453-1024x577.avif",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Analysis: 2027, the year of unfinished wars?",
-   "link": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-   "date": "2026-12-23T16:47:15Z",
-   "desc": "DUBAI — The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting politi",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-23T144634Z_1_LYNXMPEMBM158_RTROPTP_4_IRAN-CRISIS-YEARENDER.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Japan to fortify Iwo Jima with new military base",
-   "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-   "date": "2026-12-23T15:43:34Z",
-   "desc": "Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi after the Japanese government’s recent approval of new military fortifications on Iwo Jima. Japan is expected to build a base to",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/7255385.jpg",
-   "source": "defensenews"
   },
   {
    "title": "Air Force, Navy, Marines Test Ways to Automate the Sharing of Targeting Data",
@@ -1018,22 +1090,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "The changing landscape of military space",
-   "link": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
-   "date": "2026-12-22T19:24:18Z",
-   "desc": "As space becomes increasingly contested, this eBook examines the capabilities, strategies and priorities shaping the future of military operations in orbit.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/breaking_defense_spacepower_square_corners_1920x1080-1024x576.png",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
-   "link": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
-   "date": "2026-12-22T19:13:55Z",
-   "desc": "Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and missile launchers were greenlit for London’s naval vessels.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/02/Screenshot-2025-02-26-at-12.01.23 PM-e1740589957405-1024x575.png",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Key Challenges for U.S. Defense and Security Policy in 2027",
    "link": "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/",
    "date": "2026-12-22T19:08:45Z",
@@ -1058,22 +1114,6 @@
    "source": "twz"
   },
   {
-   "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-   "link": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-   "date": "2026-12-22T18:00:00Z",
-   "desc": "Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy, which relies on fishing and grants from Denmark, as local firms find ways to scale up to cope with rising demand. Gre",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/08/7459705-1.jpg.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review",
-   "link": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
-   "date": "2026-12-22T17:00:00Z",
-   "desc": "The region had an otherwise relatively quiet year against the backdrop of conflict in the Middle East.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/ROCAF_F-16-70_6728_chihhang_2026_9-1024x626.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Asylon Robotics secures over $30m for automated US military inspections",
    "link": "https://www.airforce-technology.com/news/asylon-robotics-us-airforce/",
    "date": "2026-12-22T16:25:56Z",
@@ -1088,14 +1128,6 @@
    "desc": "Singapore has rolled out its first F-35B fighter aircraft at Lockheed Martin’s facility in Fort Worth, Texas, marking a milestone in the Republic of Singapore Air Force’s (RSAF) fleet renewal programme.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
-   "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
-   "date": "2026-12-22T15:48:32Z",
-   "desc": "PARIS — Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post. The government said the syst",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280935931.jpg",
-   "source": "defensenews"
   },
   {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
@@ -1127,14 +1159,6 @@
    "date": "2026-12-21T21:10:18Z",
    "desc": "For the third time in less than a year, the deployment of the USS George H.W. Bush has been extended. In a letter sent to families on December 17, the commanding officer broke the news as open hostilities against Iran ne",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-As-Of-December-21-2026.png?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
-   "link": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
-   "date": "2026-12-21T19:56:33Z",
-   "desc": "Ukrainian defense contractor Fire Point has revealed a new member of its FP-1/2 series of kamikaze drones with a special warhead configuration designed to “cut” through reinforced concrete and metal sections of Russia’s ",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/drones-with-special-warheads-kerch-bridge-strikes.jpg?quality=85",
    "source": "twz"
   },
   {
@@ -1192,30 +1216,6 @@
    "desc": "A popular motto in Turkey and Azerbaijan describes the two countries as 'two states, one nation'. However, Ankara and Baku recently experienced their most serious public rift in years.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
-   "link": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
-   "date": "2026-12-20T19:06:48Z",
-   "desc": "The Senate voted 73–25 early Sunday to send President Donald Trump a bill that would extend Section 702 of the Foreign Intelligence Surveillance Act through June 17, 2027, capping a year-end standoff over long-desired re",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2309996954/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
-   "link": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
-   "date": "2026-12-20T18:35:08Z",
-   "desc": "The Senate wrapped its year-end voting early Sunday without confirming Kirsten Davies, President Donald Trump’s pick to lead the White House Office of the National Cyber Director. Trump could nominate Davies again after ",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/22/GettyImages_2309212003/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "2026 Closes with Summits, Ceasefires, and Risks",
-   "link": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
-   "date": "2026-12-18T20:15:51Z",
-   "desc": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States c",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "US Air Force clears restructured Sentinel ICBM programme at up to $185bn",
