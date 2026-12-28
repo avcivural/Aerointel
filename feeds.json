@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:26:08Z",
+ "generated": "2026-12-28T07:08:55Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-26T18:58:15Z",
    "error": null,
-   "ms": 367
+   "ms": 117
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-24T20:00:00Z",
    "error": null,
-   "ms": 134
+   "ms": 85
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-26T08:36:47Z",
+   "latest": "2026-12-27T11:00:00Z",
    "error": null,
-   "ms": 539
+   "ms": 338
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-23T23:11:07Z",
    "error": null,
-   "ms": 261
+   "ms": 129
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-26T21:05:08Z",
    "error": null,
-   "ms": 134
+   "ms": 64
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-25T20:19:31Z",
    "error": null,
-   "ms": 473
+   "ms": 140
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-25T08:30:44Z",
    "error": null,
-   "ms": 318
+   "ms": 370
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 286
+   "ms": 201
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-27T22:00:52Z",
+   "latest": "2026-12-28T07:00:10Z",
    "error": null,
-   "ms": 600
+   "ms": 701
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-26T23:07:45Z",
    "error": null,
-   "ms": 94
+   "ms": 73
   },
   {
    "id": "rusi",
@@ -268,15 +268,14 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 167
+   "ms": 379
   },
   {
    "id": "eurosd",
-   "status": "ok",
-   "count": 6,
-   "latest": "2026-12-22T07:17:24Z",
-   "error": null,
-   "ms": 688
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "HTTPError: HTTP Error 520: <none>"
   },
   {
    "id": "savunmasanayist",
@@ -284,23 +283,17 @@
    "count": 10,
    "latest": "2026-12-26T12:38:14Z",
    "error": null,
-   "ms": 464
+   "ms": 463
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-27T14:45:54Z",
-   "error": null,
-   "ms": 2561
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
-  {
-   "term": "KAAN",
-   "n": 7,
-   "sources": 3
-  },
   {
    "term": "Ukraine",
    "n": 6,
@@ -312,17 +305,30 @@
    "sources": 2
   },
   {
-   "term": "P1",
+   "term": "Russian",
+   "n": 4,
+   "sources": 4
+  },
+  {
+   "term": "KAAN",
    "n": 4,
    "sources": 2
   },
   {
-   "term": "Russian",
-   "n": 4,
-   "sources": 4
+   "term": "USAF",
+   "n": 3,
+   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Lockheed fires ramjet PrSM Increment 4 from HIMARS",
+   "link": "https://ukdefencejournal.org.uk/lockheed-fires-ramjet-prsm-increment-4-from-himars/",
+   "date": "2026-12-28T07:00:10Z",
+   "desc": "Lockheed Martin has flown its offering for the US Army’s Precision Strike Missile Increment 4 for the first time, launching it from a HIMARS and proving the handover from booster to ramjet, according to the company . The",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "Royal Navy’s Gibraltar facility gets major upgrade",
    "link": "https://ukdefencejournal.org.uk/royal-navys-gibraltar-facility-gets-major-upgrade/",
@@ -396,28 +402,12 @@
    "source": "ukdj"
   },
   {
-   "title": "Çin, Ay’ın güney kutbunu inceleyecek Çang’ı 7 görevini 2027’de başlatacak",
-   "link": "https://defensehere.com/tr/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-gorevini-2027de-baslatacak/",
-   "date": "2026-12-27T14:45:54Z",
-   "desc": "Çin, Ay’ın güney kutbunda su kristalleri ve diğer kritik kaynakları araştıracak Çang’ı 7 keşif aracını 2027 yılında uzaya göndermeyi planlıyor. Görev kapsamında Ay yüzeyine hassas iniş, sıçrama ve daimi gölge altındaki k",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "AI pilot flies Green Wolf radar hunting drones",
-   "link": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/",
-   "date": "2026-12-27T14:00:10Z",
-   "desc": "Shield’s Hivemind autonomy software has flown L3Harris Green Wolf launched effects on a hunt for a simulated enemy air defence radar, replanning their search route in under a second when operators moved the search area, ",
-   "img": "https://shield.ai/wp-content/uploads/2026/12/2026_Dec_14_Greenwolf_Case_Study_SM_3-1024x576.png",
-   "source": "ukdj"
-  },
-  {
-   "title": "SSB: KAAN için geliştirdik, Türkiye’ye kazandırdık",
-   "link": "https://defensehere.com/tr/ssb-kaan-icin-gelistirdik-turkiyeye-kazandirdik/",
-   "date": "2026-12-27T10:03:45Z",
-   "desc": "Savunma Sanayii Başkanlığı (SSB) , milli muharip uçak KAAN’ın geliştirilme sürecinin Türk mühendisliğine ve savunma sanayii ekosistemine kazandırdığı yetkinliklere dikkat çekti. Başkanlık, KAAN için geliştirilen kabiliye",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/1.jpeg",
-   "source": "defensehere"
+   "title": "2026 in review: Army",
+   "link": "https://www.defenseone.com/policy/2026/12/2026-review-army/417991/",
+   "date": "2026-12-27T11:00:00Z",
+   "desc": "Here are some of the most compelling Army stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/9584444/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training",
@@ -452,22 +442,6 @@
    "source": "defensenews"
   },
   {
-   "title": "2027 MKE’nin atılım yılı olacak: Hedef küresel savunma sanayisinde büyümek",
-   "link": "https://defensehere.com/tr/2027-mkenin-atilim-yili-olacak-hedef-kuresel-savunma-sanayisinde-buyumek/",
-   "date": "2026-12-26T17:25:09Z",
-   "desc": "MKE Genel Müdürü İlhami Keleş, 2027 yılının kurum için bir atılım yılı olacağını belirterek 127 milimetrelik milli deniz topu, patlayıcı üretiminde yüzde 5 bin 900 kapasite artışı ve 10 ülkede yürütülen 13 projeye ilişki",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/HadN9CgX0AA_1Cc-1.jpeg",
-   "source": "defensehere"
-  },
-  {
-   "title": "AKINCI TİHA, ŞAHİN-SOM-B1 füzesiyle ilk atış testini başarıyla tamamladı",
-   "link": "https://defensehere.com/tr/akinci-tiha-sahin-som-b1-fuzesiyle-ilk-atis-testini-basariyla-tamamladi/",
-   "date": "2026-12-26T14:01:22Z",
-   "desc": "Baykar tarafından geliştirilen AKINCI Taarruzi İnsansız Hava Aracı (TİHA), TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 füzesiyle gerçekleştirdiği ilk atış testinde hedefi tam isabetle vurdu. Türkiye’",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "MKE’den Atak: Yüzde 5 Bin 900 Kapasite Artışı",
    "link": "https://www.savunmasanayist.com/mkeden-atak-yuzde-5-bin-900-kapasite-artisi/",
    "date": "2026-12-26T12:38:14Z",
@@ -482,6 +456,14 @@
    "desc": "Bayraktar AKINCI TİHA, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI, test kap",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/KTJ-3200.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "2026 in review: Tech",
+   "link": "https://www.defenseone.com/technology/2026/12/2026-review-tech/417990/",
+   "date": "2026-12-26T11:00:00Z",
+   "desc": "Here are some of the most compelling technology stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ide",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/GettyImages_2270800491/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "Alman Basını: Türkiye KIZILELMA ile Öncü Konumda",
@@ -500,14 +482,6 @@
    "source": "defenseone"
   },
   {
-   "title": "HAVELSAN’ın geliştirdiği millî grafik kütüphanesi KAAN P1’in ilk uçuşunda kullanıldı",
-   "link": "https://defensehere.com/tr/havelsanin-gelistirdigi-milli-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/",
-   "date": "2026-12-26T08:12:52Z",
-   "desc": "HAVELSAN tarafından millîleştirilen Grafik Kütüphanesi başta olmak üzere şirketin geliştirdiği birçok yerli yazılım, Millî Muharip Uçak KAAN P1’in ilk uçuşunda kullanıldı. HAVELSAN’dan yapılan açıklamaya göre, millî graf",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Finland Says Object Shot Down by F/A-18s Was Likely Russian Kh-101 Cruise Missile",
    "link": "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/",
    "date": "2026-12-25T22:23:42Z",
@@ -516,36 +490,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Yunan basını KAAN’ın yeni prototipinin ilk uçuşunu gündemine aldı",
-   "link": "https://defensehere.com/tr/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-gundemine-aldi/",
-   "date": "2026-12-25T21:23:02Z",
-   "desc": "Türkiye’nin milli muharip uçağı KAAN’ın P1 prototipinin ilk uçuşunu başarıyla gerçekleştirmesi Yunan basınında geniş yankı uyandırdı. Yunanistan medyasında yer alan haberlerde, KAAN’ın geliştirme sürecindeki ilerleme ve ",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/e48d34ea1d6dfd819a081ff00c2abeef.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Türk savunma sanayisi 2026’da yeni başarılara imza attı",
-   "link": "https://defensehere.com/tr/turk-savunma-sanayisi-2026da-yeni-basarilara-imza-atti/",
-   "date": "2026-12-25T21:11:23Z",
-   "desc": "Savunma sanayii yıl boyunca insansız sistemler, hava savunma, füze ve deniz platformları gibi bir dizi alanda kritik eşikleri geride bıraktı, dünyada ilk kez gerçekleştirilen testlere imza attı. Ocak-kasım döneminde savu",
-   "img": "https://web-cdnprod.aa.com.tr/uploads/InfoGraphic/2026/12/25/567faf3eb2e66e42245ab0191428470e.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "Sweden and Germany Agree on Taurus NEO Development and Procurement",
    "link": "https://theaviationist.com/2026/12/25/sweden-and-germany-taurus-neo-mou/",
    "date": "2026-12-25T21:02:45Z",
    "desc": "Sweden and Germany have signed an MoU to jointly develop and procure the next-gen Taurus NEO through OCCAR, while Germany and Spain have separately approved substantial funding for the program. The Taurus NEO, the next-g",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Taurus-NEO-Development-1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Teknovatan’ın sınırları girişimcilerin katkısıyla genişliyor",
-   "link": "https://defensehere.com/tr/teknovatanin-sinirlari-girisimcilerin-katkisiyla-genisliyor/",
-   "date": "2026-12-25T20:50:28Z",
-   "desc": "Teknopark İstanbul , HASAT 2026 Büyük Final ve Gala Programı’na ilişkin paylaşımında, Türkiye’nin teknoloji yolculuğunda girişimcilerin rolüne dikkat çekti. Teknopark İstanbul’un açıklamasında, üniversitelerde ve sanayid",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/HaZI7fxXwAAKWZT.jpeg",
-   "source": "defensehere"
   },
   {
    "title": "Turkish Kaan Fighter’s Second Prototype Completes Maiden Flight",
@@ -564,28 +514,20 @@
    "source": "twz"
   },
   {
-   "title": "TUSAŞ’tan KAAN-1 paylaşımı: “Gökyüzüne yeni imzalar atıyoruz”",
-   "link": "https://defensehere.com/tr/tusastan-kaan-1-paylasimi-gokyuzune-yeni-imzalar-atiyoruz/",
-   "date": "2026-12-25T15:43:06Z",
-   "desc": "Türk Havacılık ve Uzay Sanayii (TUSAŞ), milli muharip uçak KAAN-1’e ilişkin paylaşımında, projenin Türk mühendisliğinin gücünü, çalışanların emeğini ve milletin desteğini yansıttığını belirtti. TUSAŞ’ın sosyal medya hesa",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "HAVELSAN’ın “Mühendis Çocuk Yollarda” projesi Afyonkarahisar’da öğrencilerle buluştu",
-   "link": "https://defensehere.com/tr/havelsanin-muhendis-cocuk-yollarda-projesi-afyonkarahisarda-ogrencilerle-bulustu/",
-   "date": "2026-12-25T15:21:53Z",
-   "desc": "HAVELSAN’ın çocukları mühendislik ve teknoloji alanlarıyla buluşturmayı amaçlayan “Mühendis Çocuk Yollarda” projesi kapsamında, Afyonkarahisar’ın Sandıklı ilçesinde öğrencilere yönelik etkinlikler düzenlendi. HAVELSAN mü",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Sudan’da AKINCI Rüzgarı: FK-2000’i Vurdu",
    "link": "https://www.savunmasanayist.com/sudanda-akinci-ruzgari-fk-2000i-vurdu/",
    "date": "2026-12-25T12:27:15Z",
    "desc": "Sudan Ordusu’nun AKINCI İHA’sı, RSF güçlerine ait Çin yapımı FK-2000 hava savunma sistemini imha etti. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI , Sudan’daki operasyonel faaliyetlerindeki başarılarına",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/03/AKINCI-TIHA.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "2026 in review: Business",
+   "link": "https://www.defenseone.com/business/2026/12/2026-review-business/417989/",
+   "date": "2026-12-25T11:00:00Z",
+   "desc": "Here are some of the most compelling business stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/GettyImages_2297619001/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "Türk Savunma Sanayii Zirveye Yürüyor: 2026 Başarıları",
@@ -714,6 +656,14 @@
    "desc": "Bangladeş, Çin ile 20 adet J-10CE çok rollü savaş uçağının tedarikine yönelik hükümetler arası anlaşma imzaladı. Tedarik paketinin toplam maliyetinin 2,302 milyar dolar olması bekleniyor. Bangladeş, hava kuvvetlerinin mo",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/08/ozz.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "2026 in review: Policy",
+   "link": "https://www.defenseone.com/policy/2026/12/2026-review-policy/417988/",
+   "date": "2026-12-24T11:00:00Z",
+   "desc": "Here are some of the most compelling policy stories of the past year. Find the rest of our “2026 in review” lists here: Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/860x394/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "MİLGEM Fırkateynlerine HAVELSAN Dokunuşu",
@@ -1148,14 +1098,6 @@
    "source": "defensenews"
   },
   {
-   "title": "Philipp E. Müller will be the new Chief Financial Officer",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55037/philipp-e-muller/",
-   "date": "2026-12-22T07:17:24Z",
-   "desc": "The Supervisory Board of Rheinmetall AG has appointed Philipp E. Müller (48) as Chief Financial Officer (CFO). Müller will assume … mehr... The post Philipp E. Müller will be the new Chief Financial Officer appeared firs",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/04/rheinmetall-logo-300x160.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
    "link": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
    "date": "2026-12-22T00:20:15Z",
@@ -1228,22 +1170,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
-   "link": "https://euro-sd.com/2026/12/news/sea/55032/hii-ssn-800/",
-   "date": "2026-12-21T12:28:55Z",
-   "desc": "HII’s Newport News Shipbuilding division delivered Virginia -class submarine Arkansas (SSN 800) to the U.S. Navy today. The delivery follows … mehr... The post HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) ",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/DCS_26_262_855_d2b7b265be-300x200.webp",
-   "source": "eurosd"
-  },
-  {
-   "title": "Is France Burning?",
-   "link": "https://euro-sd.com/2026/12/articles/exclusive/54963/france/",
-   "date": "2026-12-21T09:26:26Z",
-   "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
    "link": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
    "date": "2026-12-21T09:00:07Z",
@@ -1284,46 +1210,6 @@
    "source": "defenseone"
   },
   {
-   "title": "The Netherlands Becomes a New User of the M3 Bridge System",
-   "link": "https://euro-sd.com/2026/12/news/land/55020/m3-gdels/",
-   "date": "2026-12-20T07:57:36Z",
-   "desc": "The Dutch procurement agency COMMIT has signed a contract with General Dynamics European Land Systems (GDELS) for the delivery of … mehr... The post The Netherlands Becomes a New User of the M3 Bridge System appeared fir",
-   "img": "https://euro-sd.com/wp-content/uploads/2025/12/M3-GDELS-300x226.jpg",
-   "source": "eurosd"
-  },
-  {
-   "title": "A warning from tomorrow",
-   "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
-   "date": "2026-12-19T20:56:45Z",
-   "desc": "Cyber threats to our basic infrastructure have always advanced more quickly than legislation to mitigate them or, better yet, ward them off. But the gap between threat and action is widening with the swift integration of",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/19/Defense_One_UF_Warning_From_Tomorrow_Image_11_23_26/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
-   "date": "2026-12-19T07:57:59Z",
-   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
-   "source": "eurosd"
-  },
-  {
-   "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
-   "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
-   "date": "2026-12-19T01:48:54Z",
-   "desc": "Updated: Dec. 19. CULPEPER, Va. — Eighty miles away from the Capitol, where lawmakers were at risk of fumbling a decades-long streak of passing the annual defense bills, seven shovels tossed dirt into the air at L3Harris",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/large.png",
-   "source": "defenseone"
-  },
-  {
-   "title": "Army’s divers are putting underwater robots to work",
-   "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
-   "date": "2026-12-18T23:22:24Z",
-   "desc": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii —The Army specializes in land warfare, but it also has hundreds of vessels, and it's responsible for making sure harbors and ports are safe for those vessels to dock. To do that, th",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/9636991/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "2026 Closes with Summits, Ceasefires, and Risks",
    "link": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
    "date": "2026-12-18T20:15:51Z",
@@ -1348,14 +1234,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Enforce Tac 2027 combines growth with new momentum",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
-   "date": "2026-12-18T10:10:54Z",
-   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
-   "source": "eurosd"
-  },
-  {
    "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence",
    "link": "https://www.rusi.org/explore-our-research/publications/commentary/europes-siloed-approach-deterrence-risks-communicating-impotence",
    "date": "2026-12-18T00:00:00Z",
@@ -1370,14 +1248,6 @@
    "desc": "China plans to dominate the subsea domain. Learning from – and working with – Taiwan is critical to meeting the challenge.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
-   "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-   "date": "2026-12-17T20:32:11Z",
-   "desc": "A deceptive effort to recruit foreign fighters for Russia’s war on Ukraine used AI and other online tools to sow disinformation despite social-media companies’ efforts to shut them down. The recruiting campaign was run b",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/GettyImages_2309285222/large.jpg",
-   "source": "defenseone"
   },
   {
    "title": "Regulation Tightened and Gun Deaths Fell. Now Rules Are Looser. Will the Toll Grow Again?",
