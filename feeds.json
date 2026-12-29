@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:55:35Z",
+ "generated": "2026-12-29T22:32:31Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,25 +186,25 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T15:30:53Z",
+   "latest": "2026-12-29T20:32:48Z",
    "error": null,
-   "ms": 149
+   "ms": 204
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T14:00:00Z",
+   "latest": "2026-12-29T20:00:00Z",
    "error": null,
-   "ms": 90
+   "ms": 95
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T00:57:09Z",
+   "latest": "2026-12-29T11:00:00Z",
    "error": null,
-   "ms": 109
+   "ms": 319
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T15:43:13Z",
    "error": null,
-   "ms": 191
+   "ms": 239
   },
   {
    "id": "airforcetech",
@@ -220,23 +220,23 @@
    "count": 10,
    "latest": "2026-12-29T16:51:24Z",
    "error": null,
-   "ms": 154
+   "ms": 165
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-28T21:59:29Z",
+   "latest": "2026-12-29T22:10:29Z",
    "error": null,
-   "ms": 177
+   "ms": 195
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T09:00:28Z",
+   "latest": "2026-12-29T18:30:15Z",
    "error": null,
-   "ms": 137
+   "ms": 244
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 251
+   "ms": 246
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T14:00:19Z",
+   "latest": "2026-12-29T22:19:18Z",
    "error": null,
-   "ms": 542
+   "ms": 701
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-28T16:19:15Z",
    "error": null,
-   "ms": 233
+   "ms": 95
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 170
+   "ms": 585
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 389
+   "ms": 488
   },
   {
    "id": "savunmasanayist",
@@ -284,22 +284,22 @@
    "count": 10,
    "latest": "2026-12-29T13:49:13Z",
    "error": null,
-   "ms": 678
+   "ms": 737
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T13:32:38Z",
+   "latest": "2026-12-29T17:58:17Z",
    "error": null,
-   "ms": 1318
+   "ms": 1999
   }
  ],
  "trending": [
   {
    "term": "Cuba",
-   "n": 20,
-   "sources": 7
+   "n": 19,
+   "sources": 8
   },
   {
    "term": "Trump",
@@ -323,6 +323,102 @@
   }
  ],
  "items": [
+  {
+   "title": "U.S. Army takes delivery of first new powerful Abrams tank",
+   "link": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank/",
+   "date": "2026-12-29T22:19:18Z",
+   "desc": "The U.S. Army has accepted the first M1E3 Abrams prototype delivered by General Dynamics Land Systems (GDLS), an early asset that arrived roughly one year ahead of the full Prototype Vehicles and will be used to mature t",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+   "link": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+   "date": "2026-12-29T22:10:29Z",
+   "desc": "For months, YFQ-44A Fury Collaborative Combat Aircraft (CCA) have been flying sorties carrying AIM-120 Advanced Medium Range Air-to-Air Missiles (AMRAAM). Now one has been spotted for what appears to be the first time wi",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/fury-drone-flying-with-mystery-store.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Italian warship shoots down ballistic missile",
+   "link": "https://ukdefencejournal.org.uk/italian-warship-shoots-down-ballistic-missile/",
+   "date": "2026-12-29T22:00:43Z",
+   "desc": "The Italian Navy’s multi-purpose combat ship Giovanni delle Bande Nere has detected, tracked and intercepted a high-speed ballistic target during a complex live-fire exercise, firing two Aster 30 surface-to-air missiles ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Britain says it sees no legal case for American Cuba strike",
+   "link": "https://ukdefencejournal.org.uk/britain-says-it-sees-no-legal-case-for-american-cuba-strike/",
+   "date": "2026-12-29T21:58:31Z",
+   "desc": "The UK Government has said it cannot support the United States military strikes on Cuba on 28 December, stating that it has not seen evidence that would justify the action under international law and that Britain was nei",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "French warship downs drone off coast",
+   "link": "https://ukdefencejournal.org.uk/french-warship-downs-drone-off-coast/",
+   "date": "2026-12-29T21:42:50Z",
+   "desc": "The French Navy multi-mission frigate Languedoc has fired an Aster 15 surface-to-air missile against an aerial target off the Var coast on 1 December, according to the French Ministry of the Armed Forces . The training s",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+   "link": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+   "date": "2026-12-29T21:38:59Z",
+   "desc": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage infl",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Strike-Havana-Cuba.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+   "date": "2026-12-29T20:32:48Z",
+   "desc": "To detect nuclear bombs and other weapons of mass destruction, the Pentagon is turning to X-ray vision from the sky. No, not superheroes , but rather drones equipped with X-ray scanners to inspect suspicious devices. Cur",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "When the Army’s Next Generation C2 will go big: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+   "date": "2026-12-29T20:00:00Z",
+   "desc": "The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+   "link": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+   "date": "2026-12-29T18:30:15Z",
+   "desc": "In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to rev",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Defensehere, World Defense Show 2028’in medya partneri oldu",
+   "link": "https://defensehere.com/tr/defensehere-world-defense-show-2028in-medya-partneri-oldu/",
+   "date": "2026-12-29T17:58:17Z",
+   "desc": "Defensehere, Suudi Arabistan’ın başkenti Riyad’da düzenlenecek World Defense Show 2028’in medya partneroldu. 16-20 Ocak 2028 tarihlerinde gerçekleştirilecek fuar boyunca Defensehere, uluslararası savunma sanayi gündemini",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
+   "date": "2026-12-29T17:56:28Z",
+   "desc": "Cuba’s tattered military lacks the means to mount a retaliatory strike against the United States for the bombing of warehouses in the port of Havana, Cuban President Miguel Diaz-Canel said Monday. “Cuba has neither acqui",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T102957Z_1213372789_RC2YGPABV661_RTRMADP_3_CUBA-CRISIS-USA.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+   "date": "2026-12-29T17:00:00Z",
+   "desc": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement. This is expected to be formalize",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/260313_kraken_usvs_HANDOUT.png",
+   "source": "breakingdefense"
+  },
   {
    "title": "Bangladesh signs J-10CE fighter procurement agreement with China",
    "link": "https://www.airforce-technology.com/news/bangladesh-j-10ce-china-deal/",
@@ -378,14 +474,6 @@
    "desc": "ASELSAN ve Bangladeş Deniz Kuvvetleri arasında, BNS Khalid Bin Walid fırkateyninin kabiliyetlerinin geliştirilmesini kapsayan hükümetten hükümete anlaşma imzalandı. İki ülke arasındaki savunma sanayii iş birliği kapsamın",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Banglades-Khalid-Bin-Walid-Firkateyni.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Defensehere, World Defense Show 2028’in medya partneri oldu",
-   "link": "https://defensehere.com/tr/defensehere-world-defense-show-2028in-medya-partneri-oldu/",
-   "date": "2026-12-29T13:32:38Z",
-   "desc": "Defensehere, Suudi Arabistan’ın başkenti Riyad’da düzenlenecek World Defense Show 2028’in medya partneroldu. 16-20 Ocak 2028 tarihlerinde gerçekleştirilecek fuar boyunca Defensehere, uluslararası savunma sanayi gündemini",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "American warship downs twelve drones and four missiles",
@@ -460,20 +548,12 @@
    "source": "airforcetech"
   },
   {
-   "title": "American aircraft blows up Iranian drone boat in Hormuz",
-   "link": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz/",
-   "date": "2026-12-29T10:57:11Z",
-   "desc": "A U.S. military aircraft has destroyed an Iranian uncrewed surface vessel suspected of attempting to lay mines in the Strait of Hormuz on 28 December, striking it with precision munitions after the Islamic Revolutionary ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "American submarine fires Trident missiles off California",
-   "link": "https://ukdefencejournal.org.uk/american-submarine-fires-trident-missiles-off-california/",
-   "date": "2026-12-29T10:53:19Z",
-   "desc": "The U.S. Navy has conducted multiple scheduled test flights of unarmed Trident II D5 Life Extension missiles from an Ohio-class ballistic missile submarine off the coast of California, taking the weapon past 200 successf",
-   "img": null,
-   "source": "ukdj"
+   "title": "2026 in review: Air Force",
+   "link": "https://www.defenseone.com/policy/2026/12/2026-review-air-force/417993/",
+   "date": "2026-12-29T11:00:00Z",
+   "desc": "Here are some of the most compelling Air Force stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Army | Navy | Marine Corps | Space Force | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/29/9595932/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "TAYFUN TSK Envanterinde: Teslimat Hedefi 3 Kat Aşıldı",
@@ -492,14 +572,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Spanish submarine sinks patrol ship in Atlantic with torpedo",
-   "link": "https://ukdefencejournal.org.uk/spanish-submarine-sinks-patrol-ship-in-atlantic-with-torpedo/",
-   "date": "2026-12-29T10:35:05Z",
-   "desc": "The Spanish submarine Isaac Peral has sunk the decommissioned patrol vessel Infanta Elena with a single torpedo during Exercise SINKEX 26 in the Atlantic, the first of the new S-80 class showing it is ready for operation",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "TAYFUN Yunan ve İsrail Basınında: “Ege’de Dengeler Değişiyor”",
    "link": "https://www.savunmasanayist.com/tayfun-yunan-ve-israil-basininda-egede-dengeler-degisiyor/",
    "date": "2026-12-29T10:34:18Z",
@@ -514,14 +586,6 @@
    "desc": "FNSS tarafından geliştirilen yapay zeka destekli iş güvenliği uygulaması GÖZCÜ, İSG AI Challenge yarışmasında ödül aldı. FNSS’den yapılan açıklamaya göre, Çalışma ve Sosyal Güvenlik Bakanlığı İş Sağlığı ve Güvenliği Gene",
    "img": null,
    "source": "defensehere"
-  },
-  {
-   "title": "U.S. Navy passes milestone of two hundred Trident launches",
-   "link": "https://ukdefencejournal.org.uk/u-s-navy-passes-milestone-of-two-hundred-trident-launches/",
-   "date": "2026-12-29T10:00:53Z",
-   "desc": "The U.S. Navy has conducted multiple scheduled test flights of unarmed Trident II D5 Life Extension missiles from an Ohio-class ballistic missile submarine off the coast of California, taking the total number of successf",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Rolls-Royce uçuş saatlerini milyarlarca sterlinlik gelire dönüştürüyor",
@@ -700,28 +764,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Trump, Hegseth post about Cuba strikes",
-   "link": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
-   "date": "2026-12-28T14:49:02Z",
-   "desc": "U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.",
-   "img": "https://cdn.jwplayer.com/videos/8p5RXfYA-5ZsksG4j.mp4",
-   "source": "defensenews"
-  },
-  {
    "title": "From congressional investigations to a new drone command: 2027 preview",
    "link": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
    "date": "2026-12-28T14:00:00Z",
    "desc": "The Department of Defense will also weigh options for a new homeland base in 2027.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/261030_pentagon_birdseye_GettyImages-2299571686-e1793373399684.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Blasts heard in Havana as US strikes Cuba",
-   "link": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
-   "date": "2026-12-28T13:44:43Z",
-   "desc": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba.",
-   "img": "https://cdn.jwplayer.com/videos/YAcjlQou-5ZsksG4j.mp4",
-   "source": "defensenews"
   },
   {
    "title": "The Aviationist Turns 20: How Military Aviation News Changed (and What It Taught Us)",
@@ -1068,14 +1116,6 @@
    "source": "afmag"
   },
   {
-   "title": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
-   "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-   "date": "2026-12-23T20:42:43Z",
-   "desc": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/02/ukraine_starlink-scaled-e1675884833187-1024x575.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Belgium delays purchase of 11 more F-35 jets following coalition collapse",
    "link": "https://www.airforce-technology.com/news/belgium-f35-jets-delay/",
    "date": "2026-12-23T20:23:08Z",
@@ -1090,14 +1130,6 @@
    "desc": "The Indian Air Force (IAF) has formally inducted the Hindustan Aeronautics Limited (HAL)-developed HTT-40 basic trainer aircraft into its training fleet at Air Force Station Tambaram on 22 December 2026.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "A major weapons buildup and a blue wave: 2026 in review",
-   "link": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
-   "date": "2026-12-23T20:00:00Z",
-   "desc": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/9541366-scaled-e1796067482309-1024x577.jpg",
-   "source": "breakingdefense"
   },
   {
    "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
@@ -1220,14 +1252,6 @@
    "source": "twz"
   },
   {
-   "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
-   "link": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
-   "date": "2026-12-22T22:11:30Z",
-   "desc": "Shield AI’s initial prototype X-BAT ‘fighter’ drone recently completed its first round of engine test runs while positioned vertically on its launch and recovery trailer. While we have been expecting this test, what’s ne",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/x-bat-drone-auxilary-air-intake-copy.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "USAF Aims to Secure Tactical Comms for Operators, Drones Against Quantum Attack",
    "link": "https://www.airandspaceforces.com/usaf-aims-to-secure-tactical-comms-for-operators-drones-against-quantum-attack/",
    "date": "2026-12-22T22:01:38Z",
@@ -1236,28 +1260,12 @@
    "source": "afmag"
   },
   {
-   "title": "White House tells agencies to enforce existing laws on AI",
-   "link": "https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/",
-   "date": "2026-12-22T20:29:00Z",
-   "desc": "Amid calls for new regulations on artificial intelligence, the White House is instructing agencies to apply current laws to protect Americans from threats such as cyber hacks. “As SI models and SI-enabled applications ar",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2305151258/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "Key Challenges for U.S. Defense and Security Policy in 2027",
    "link": "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/",
    "date": "2026-12-22T19:08:45Z",
    "desc": "As 2027 approaches, we asked four experts to identify a major risk to U.S. national security or foreign policy in the year ahead. Strikingly, none chose an external threat. All four pointed instead to problems at home — ",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
-   "link": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-   "date": "2026-12-22T18:21:37Z",
-   "desc": "For the first time, Ukrainian authorities have released strike footage they say shows a Fire Point FP-7 short-range ballistic missile hitting Russian forces. Ukraine’s President Volodymyr Zelensky has said this was the “",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/ukraine-fp-7-ballistic-missile-first-strike-footage.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "Asylon Robotics secures over $30m for automated US military inspections",
@@ -1338,14 +1346,6 @@
    "desc": "If you have the remotest knowledge of France, you have probably noticed that if there is one thing that seems … mehr... The post Is France Burning? appeared first on European Security & Defence .",
    "img": "https://euro-sd.com/wp-content/uploads/2026/12/JL-Melenchon-300x200.jpg",
    "source": "eurosd"
-  },
-  {
-   "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
-   "link": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
-   "date": "2026-12-21T09:00:07Z",
-   "desc": "Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striv",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "Turkey-Azerbaijan Rift Puts ‘Two States, One Nation’ Under Strain",
