@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:32:31Z",
+ "generated": "2026-12-30T03:09:57Z",
  "sources": [
   {
    "id": "defensenews",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-29T20:00:00Z",
    "error": null,
-   "ms": 95
+   "ms": 122
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-29T11:00:00Z",
    "error": null,
-   "ms": 319
+   "ms": 314
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-29T15:43:13Z",
+   "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 239
+   "ms": 307
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-29T16:51:24Z",
    "error": null,
-   "ms": 165
+   "ms": 160
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T22:10:29Z",
+   "latest": "2026-12-30T00:35:11Z",
    "error": null,
-   "ms": 195
+   "ms": 189
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-29T18:30:15Z",
    "error": null,
-   "ms": 244
+   "ms": 199
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 246
+   "ms": 260
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T22:19:18Z",
+   "latest": "2026-12-29T23:10:21Z",
    "error": null,
-   "ms": 701
+   "ms": 1157
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-28T16:19:15Z",
    "error": null,
-   "ms": 95
+   "ms": 144
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 585
+   "ms": 420
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 488
+   "ms": 451
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-29T13:49:13Z",
    "error": null,
-   "ms": 737
+   "ms": 750
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-29T17:58:17Z",
    "error": null,
-   "ms": 1999
+   "ms": 2163
   }
  ],
  "trending": [
@@ -323,6 +323,38 @@
   }
  ],
  "items": [
+  {
+   "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
+   "link": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+   "date": "2026-12-30T00:35:11Z",
+   "desc": "The U.S. Army has received a new early prototype M1E3 main battle tank , which is the first to come directly from prime contractor General Dynamics Land Systems (GDLS). The next-generation M1E3’s design is clearly still ",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/new-army-m1e3-tank-prototype.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Two F-16s Collide on Ground at Arizona Training Base",
+   "link": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base/",
+   "date": "2026-12-29T23:17:48Z",
+   "desc": "Two F-16 Fighting Falcons collided on the ground in Tucson, Ariz., on Dec. 29. Photos posted on social media show firefighters putting out a blaze and significant damage to both aircraft. The jets were assigned to the Ar",
+   "img": "https://www.airandspaceforces.com/app/uploads/2024/05/8335324-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "Japanese warship fires new anti-ship missile off Iwo Jima",
+   "link": "https://ukdefencejournal.org.uk/japanese-warship-fires-new-anti-ship-missile-off-iwo-jima/",
+   "date": "2026-12-29T23:10:21Z",
+   "desc": "Japan’s Ministry of Defense has completed six launch tests of the ship-launched variant of its upgraded Type 12 surface-to-ship guided missile in waters near Iwo Jima, confirming the planned flight performance and bringi",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+   "link": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+   "date": "2026-12-29T22:36:41Z",
+   "desc": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage infl",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Strike-Havana-Cuba.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "U.S. Army takes delivery of first new powerful Abrams tank",
    "link": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank/",
@@ -362,14 +394,6 @@
    "desc": "The French Navy multi-mission frigate Languedoc has fired an Aster 15 surface-to-air missile against an aerial target off the Var coast on 1 December, according to the French Ministry of the Armed Forces . The training s",
    "img": null,
    "source": "ukdj"
-  },
-  {
-   "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
-   "link": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
-   "date": "2026-12-29T21:38:59Z",
-   "desc": "The day after the U.S. executed an unprecedented strike on Cuba that the White House says was aimed at taking out the country’s weaponized drone capabilities , we are seeing what was actually targeted and the damage infl",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/Strike-Havana-Cuba.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
@@ -428,10 +452,10 @@
    "source": "airforcetech"
   },
   {
-   "title": "Experts Divided on Risk of Escalation Following U.S. Cuba Strike",
+   "title": "Experts Divided on Risk of Escalation Following US Cuba Strike",
    "link": "https://www.airandspaceforces.com/experts-divided-on-risk-of-escalation-following-u-s-cuba-strike/",
    "date": "2026-12-29T15:43:13Z",
-   "desc": "Following the U.S. bombing of a Cuban naval base early Monday morning, what happens next largely depends on whether Havana retaliates. Cuba’s conventional offensive and defensive capabilities were limited before the stri",
+   "desc": "Following the U.S. bombing of a Cuban naval facility early Dec. 28, what happens next largely depends on whether Havana retaliates. Cuba’s conventional offensive and defensive capabilities were limited before the strike,",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/F35-in-flight-900x600.jpg",
    "source": "afmag"
   },
@@ -530,14 +554,6 @@
    "desc": "Russian President Vladimir Putin has acknowledged Moscow’s responsibility for a cruise missile that entered Finnish airspace, attributing the incident to a technical malfunction.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Germany restarts home production of artillery rockets",
-   "link": "https://ukdefencejournal.org.uk/germany-restarts-home-production-of-artillery-rockets/",
-   "date": "2026-12-29T11:00:51Z",
-   "desc": "Diehl Defence has signed a contract with Germany’s procurement agency BAAINBw to deliver rocket artillery ammunition for the Bundeswehr’s future EuroPULS rocket artillery system, re-establishing a German production base ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Kratos lands $84.6m contract modification for BQM-167A target drones",
@@ -1241,22 +1257,6 @@
    "date": "2026-12-22T23:21:57Z",
    "desc": "Christmas came early for Airmen this year—with the promise of an extra day or two off. In a holiday message to the force, Chief of Staff Gen. Kenneth S. Wilsbach announced he is authorizing a one-day pass for every Total",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/261217-F-QE874-1140-900x600.jpeg",
-   "source": "afmag"
-  },
-  {
-   "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
-   "link": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
-   "date": "2026-12-22T22:34:51Z",
-   "desc": "Bloomberg reports that Italy plans to give Ukraine a dozen Eurofighter EF2000 Typhoons as part of a multi-billion-dollar aid package. Italy has since flatly denied this claim. Our friends over at The Aviationist , which ",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/Italy-EF2000-Ukraine.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "USAF Aims to Secure Tactical Comms for Operators, Drones Against Quantum Attack",
-   "link": "https://www.airandspaceforces.com/usaf-aims-to-secure-tactical-comms-for-operators-drones-against-quantum-attack/",
-   "date": "2026-12-22T22:01:38Z",
-   "desc": "SAN ANTONIO —Racing to secure tactical communications against artificial intelligence-assisted quantum computing attacks, Air Force experts say they are developing cryptologic hardware and software solutions. Col. Nicole",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/8091388-900x600.jpg",
    "source": "afmag"
   },
   {
