@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:09:57Z",
+ "generated": "2026-12-30T11:00:13Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-29T20:32:48Z",
    "error": null,
-   "ms": 204
+   "ms": 280
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-29T20:00:00Z",
    "error": null,
-   "ms": 122
+   "ms": 138
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T11:00:00Z",
+   "latest": "2026-12-30T09:19:23Z",
    "error": null,
-   "ms": 314
+   "ms": 365
   },
   {
    "id": "afmag",
@@ -212,15 +212,15 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 307
+   "ms": 575
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T16:51:24Z",
+   "latest": "2026-12-30T09:40:18Z",
    "error": null,
-   "ms": 160
+   "ms": 175
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-30T00:35:11Z",
    "error": null,
-   "ms": 189
+   "ms": 238
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-29T18:30:15Z",
    "error": null,
-   "ms": 199
+   "ms": 273
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 8,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 260
+   "ms": 308
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T23:10:21Z",
+   "latest": "2026-12-30T10:48:44Z",
    "error": null,
-   "ms": 1157
+   "ms": 1230
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-28T16:19:15Z",
    "error": null,
-   "ms": 144
+   "ms": 180
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 420
+   "ms": 672
   },
   {
    "id": "eurosd",
@@ -276,23 +276,23 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 451
+   "ms": 516
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T13:49:13Z",
+   "latest": "2026-12-30T07:50:42Z",
    "error": null,
-   "ms": 750
+   "ms": 765
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-29T17:58:17Z",
+   "latest": "2026-12-30T07:05:20Z",
    "error": null,
-   "ms": 2163
+   "ms": 1818
   }
  ],
  "trending": [
@@ -307,11 +307,6 @@
    "sources": 4
   },
   {
-   "term": "Christmas",
-   "n": 5,
-   "sources": 2
-  },
-  {
    "term": "TAYFUN",
    "n": 4,
    "sources": 2
@@ -320,9 +315,94 @@
    "term": "Strike",
    "n": 4,
    "sources": 3
+  },
+  {
+   "term": "F-35",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Stunning photos show British forces from Arctic to Cyprus",
+   "link": "https://ukdefencejournal.org.uk/stunning-photos-show-british-forces-from-arctic-to-cyprus/",
+   "date": "2026-12-30T10:48:44Z",
+   "desc": "The Ministry of Defence has published more than 90 images capturing the work of the UK Armed Forces throughout 2026, bringing together some of the most powerful photographs taken by military photographers over the past 1",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "U.S. Navy destroyer completes voyage around Africa",
+   "link": "https://ukdefencejournal.org.uk/u-s-navy-destroyer-completes-voyage-around-africa/",
+   "date": "2026-12-30T10:37:31Z",
+   "desc": "The Arleigh Burke-class guided-missile destroyer USS Delbert D. Black has completed a circumnavigation of Africa while on a scheduled deployment, embarking junior officers from partner navies and conducting exercises wit",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Bangladesh signs deal with Türkiye to buy six T129 ATAK helicopters",
+   "link": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/",
+   "date": "2026-12-30T09:40:18Z",
+   "desc": "Bangladesh has agreed to buy six T129 ATAK tactical reconnaissance and attack helicopters from Türkiye under a government-to-government arrangement.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "Launch and funding uncertainty loom over new White House space security strategy",
+   "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+   "date": "2026-12-30T09:19:23Z",
+   "desc": "A new national security strategy released Tuesday calls for the U.S. to carve an ambitious path for government and commercial industry into space, to the moon, and beyond—by force, if necessary. The White House’s Nationa",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/30/10090188/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "UK weighs deal with ally to replace Army rifles",
+   "link": "https://ukdefencejournal.org.uk/uk-weighs-deal-with-ally-to-replace-army-rifles/",
+   "date": "2026-12-30T08:33:18Z",
+   "desc": "The Ministry of Defence is considering both a competition for a UK-based strategic supplier and a government-to-government arrangement with an allied nation as routes to replace the SA80 family of rifles under Project GR",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "MSB Açıkladı: S-400’ler Artık Türkiye’de Değil",
+   "link": "https://www.savunmasanayist.com/msb-acikladi-s-400ler-artik-turkiyede-degil/",
+   "date": "2026-12-30T07:50:42Z",
+   "desc": "Millî Savunma Bakanlığı (MSB), Rusya’dan tedarik edilen S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye’den ayrıldığını açıkladı. Bakanlık, konuya ilişkin mektubun Millî Savunma Bakanı Yaşar Güler tarafınd",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/G-20-Erdogan-Trump.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Avustralya’dan Uzun Menzil Hamlesi: 200’den Fazla Tomahawk Siparişi",
+   "link": "https://www.savunmasanayist.com/avustralyadan-uzun-menzil-hamlesi-200den-fazla-tomahawk-siparisi/",
+   "date": "2026-12-30T07:43:46Z",
+   "desc": "Avustralya, Kraliyet Donanması’nın uzun menzilli taarruz kabiliyetini geliştirmek amacıyla ABD’den 200’den fazla Tomahawk seyir füzesi tedarik edecek. ABD merkezli RTX Corporation’un ürettiği 2.500 kilometre menzilli Tom",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/01/Tomahawk-fuzelesi.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "İki F-16 Pistte Çarpıştı: Uçaklar Alev Aldı",
+   "link": "https://www.savunmasanayist.com/iki-f-16-pistte-carpisti-ucaklar-alev-aldi/",
+   "date": "2026-12-30T07:07:13Z",
+   "desc": "ABD’nin Arizona eyaletindeki Tucson Uluslararası Havalimanı’nda rutin eğitim uçuşu için taksi yapan Tayvan Hava Kuvvetleri’ne ait iki F-16 savaş uçağı çarpıştı. Çarpışmanın ardından alev alan uçaklardaki 2 Tayvanlı ve 1 ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/2-Tayvan-F-16si-carpisti.webp",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "ASELSAN ile SSB arasında 274,39 milyon dolarlık sözleşme imzalandı",
+   "link": "https://defensehere.com/tr/aselsan-ile-ssb-arasinda-27439-milyon-dolarlik-sozlesme-imzalandi/",
+   "date": "2026-12-30T07:05:20Z",
+   "desc": "ASELSAN ile Savunma Sanayii Başkanlığı (SSB) arasında farklı tiplerde güdümlü mühimmatların tedarikine yönelik sözleşme imzalandı. Sözleşmenin toplam tutarının 274 milyon 390 bin ABD doları olduğu bildirildi. ASELSAN’ın ",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Turkish warship destroys jet-powered drone at sea",
+   "link": "https://ukdefencejournal.org.uk/turkish-warship-destroys-jet-powered-drone-at-sea/",
+   "date": "2026-12-30T05:00:23Z",
+   "desc": "ASELSAN’s GÖKDENİZ close-in weapon system has detected, tracked, engaged and destroyed a moving aerial target during a live-fire demonstration off the northern coast of Turkey, using a representative high-speed jet-engin",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
    "link": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
@@ -500,38 +580,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "American warship downs twelve drones and four missiles",
-   "link": "https://ukdefencejournal.org.uk/american-warship-downs-twelve-drones-and-four-missiles/",
-   "date": "2026-12-29T13:25:23Z",
-   "desc": "The U.S. Navy destroyer USS Spruance destroyed 12 uncrewed aerial vehicles and four anti-ship cruise missiles during a 12-month deployment that included sustained combat in Operation Epic Fury, and launched dozens of Tom",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "British warship fires off new missile for first time",
-   "link": "https://ukdefencejournal.org.uk/british-warship-fires-off-new-missile-for-first-time/",
-   "date": "2026-12-29T13:05:08Z",
-   "desc": "HMS St Albans returned to Devonport in time for Christmas after a demanding year in the North Atlantic, Arctic and Northern Europe, during which the Type 23 frigate successfully fired a Sea Ceptor air defence missile for",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Space Command wargames commercial role in missile defence",
-   "link": "https://ukdefencejournal.org.uk/space-command-wargames-commercial-role-in-missile-defence/",
-   "date": "2026-12-29T13:00:35Z",
-   "desc": "U.S. Space Command has held the fourth and final APOLLO INSIGHT Commercial Integration Wargame of the year, bringing defence personnel and commercial partners together to test how orbital assets, space-based sensors and ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "RAF joins allies in vast virtual air war in New Mexico",
-   "link": "https://ukdefencejournal.org.uk/raf-joins-allies-in-vast-virtual-air-war-in-new-mexico/",
-   "date": "2026-12-29T12:00:55Z",
-   "desc": "Royal Air Force pilots, operators and battle managers have taken part in Virtual Flag: Coalition 27-1, a distributed wargame that linked nine sites in the United States, Canada and Australia into a single synthetic battl",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "KEYVAN Havacılık, 2026’da küresel büyümesini hızlandırdı",
    "link": "https://defensehere.com/tr/keyvan-havacilik-2026da-kuresel-buyumesini-hizlandirdi/",
    "date": "2026-12-29T11:25:05Z",
@@ -633,14 +681,6 @@
    "date": "2026-12-29T09:18:54Z",
    "desc": "Türkiye ile Bangladeş arasında 6 adet T129 ATAK taarruz helikopterinin tedarikine yönelik nihai sözleşme imzalandı. Anlaşmayla Bangladeş, T129 ATAK helikopterlerinin dördüncü ihracat müşterisi olacak. Türk Havacılık ve U",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/HasVZ5dWMAAtSYV.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "GÖKTÜRK-1, Türkiye’nin simge noktalarını uzaydan fotoğrafladı",
-   "link": "https://defensehere.com/tr/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/",
-   "date": "2026-12-29T09:10:23Z",
-   "desc": "Türk Silahlı Kuvvetlerinin (TSK) hedef istihbaratı ihtiyacını karşılayan GÖKTÜRK-1 uydusu, Türkiye’nin simge yapılarının yanı sıra tarihi ve doğal güzelliklerini uzaydan görüntüledi. Dünya’nın herhangi bir bölgesinden co",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261229-43481148-43481139-GOKTURK1_TURKIYENIN_SIMGE_NOKTALARINI_UZAYDAN_FOTOGRAFLADI.jpg",
    "source": "defensehere"
   },
   {
@@ -916,28 +956,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "AKINCI, ŞAHİN-SOM-B1 ile Tam İsabetle Vurdu",
-   "link": "https://www.savunmasanayist.com/akinci-sahin-som-b1-ile-tam-isabetle-vurdu/",
-   "date": "2026-12-26T12:01:45Z",
-   "desc": "Bayraktar AKINCI TİHA, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI, test kap",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/KTJ-3200.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "2026 in review: Tech",
    "link": "https://www.defenseone.com/technology/2026/12/2026-review-tech/417990/",
    "date": "2026-12-26T11:00:00Z",
    "desc": "Here are some of the most compelling technology stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ide",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/GettyImages_2270800491/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Alman Basını: Türkiye KIZILELMA ile Öncü Konumda",
-   "link": "https://www.savunmasanayist.com/alman-basini-turkiye-kizilelma-ile-oncu-konumda/",
-   "date": "2026-12-26T10:14:31Z",
-   "desc": "Alman havacılık ve savunma dergisi Flug Revue, Bayraktar KIZILELMA’yı dünyanın hizmete giren ilk tam teşekküllü insansız savaş uçağı olarak nitelendirdi. Türkiye’nin envanterindeki BayraktarKIZILELMA sayısını 5’e çıkardı",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/Bayraktar-KIZILELMA.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Defense Business Brief: MARTAC’s 2027 goals; AUKUS + fast attack sub delays; and happy holidays!",
@@ -978,14 +1002,6 @@
    "desc": "All the SR-71 enjoyers and aviation aficionados just got a big Christmas gift in the form of yet another cryptic but encouraging message from NASA administrator Jared Isaacman about the SR-71 potentially taking to the sk",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Sudan’da AKINCI Rüzgarı: FK-2000’i Vurdu",
-   "link": "https://www.savunmasanayist.com/sudanda-akinci-ruzgari-fk-2000i-vurdu/",
-   "date": "2026-12-25T12:27:15Z",
-   "desc": "Sudan Ordusu’nun AKINCI İHA’sı, RSF güçlerine ait Çin yapımı FK-2000 hava savunma sistemini imha etti. BAYKAR’ın yerli ve milli imkanlarla ürettiği Bayraktar AKINCI , Sudan’daki operasyonel faaliyetlerindeki başarılarına",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/03/AKINCI-TIHA.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "2026 in review: Business",
@@ -1180,14 +1196,6 @@
    "source": "defenseone"
   },
   {
-   "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
-   "link": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
-   "date": "2026-12-23T17:18:24Z",
-   "desc": "Nearly a year ago, Pete Hegseth issued a six-page strategy to infuse the Defense Department with artificial intelligence. His memo called for “unleashing experimentation” and “aggressively identifying and eliminating bur",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/23/hegseth_desk_250220_D_PM193_1192-1/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "Air Force, Navy, Marines Test Ways to Automate the Sharing of Targeting Data",
    "link": "https://www.airandspaceforces.com/air-force-navy-marines-test-automate-shared-targeting-data/",
    "date": "2026-12-23T14:41:19Z",
@@ -1320,14 +1328,6 @@
    "link": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
    "date": "2026-12-21T15:23:28Z",
    "desc": "Saab has signed a contract amendment with the Brazilian Federal Government to supply 16 additional Gripen E single-seat fighter aircraft in a deal worth approximately Skr22.6bn ($2.15bn).",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
-   "title": "Rocket Lab completes first launch under $266m US Space Force deal",
-   "link": "https://www.airforce-technology.com/news/rocket-lab-launch-us-space-force-deal/",
-   "date": "2026-12-21T15:22:15Z",
-   "desc": "Rocket Lab has carried out the opening flight in a $266m suborbital launch programme for the US Space Force, marking the start of what the company says is its biggest launch deal.",
    "img": null,
    "source": "airforcetech"
   },
