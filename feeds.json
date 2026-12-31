@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:34:49Z",
+ "generated": "2026-12-31T20:19:48Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,17 +186,17 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T01:47:56Z",
+   "latest": "2026-12-31T17:45:10Z",
    "error": null,
-   "ms": 232
+   "ms": 246
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-30T20:19:19Z",
+   "latest": "2026-12-31T20:00:00Z",
    "error": null,
-   "ms": 91
+   "ms": 161
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-30T22:30:00Z",
    "error": null,
-   "ms": 106
+   "ms": 371
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 267
+   "ms": 364
   },
   {
    "id": "airforcetech",
@@ -220,23 +220,23 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 84
+   "ms": 147
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-30T19:27:05Z",
+   "latest": "2026-12-31T18:00:53Z",
    "error": null,
-   "ms": 176
+   "ms": 240
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-29T18:30:15Z",
+   "latest": "2026-12-31T20:15:38Z",
    "error": null,
-   "ms": 117
+   "ms": 351
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 178
+   "ms": 399
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T12:18:14Z",
+   "latest": "2026-12-31T20:00:45Z",
    "error": null,
-   "ms": 591
+   "ms": 624
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-31T00:01:20Z",
    "error": null,
-   "ms": 101
+   "ms": 231
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 256
+   "ms": 391
   },
   {
    "id": "eurosd",
@@ -276,30 +276,30 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 363
+   "ms": 514
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T12:04:07Z",
+   "latest": "2026-12-31T14:47:54Z",
    "error": null,
-   "ms": 576
+   "ms": 828
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T12:33:42Z",
+   "latest": "2026-12-31T19:24:04Z",
    "error": null,
-   "ms": 1896
+   "ms": 2166
   }
  ],
  "trending": [
   {
    "term": "Cuba",
-   "n": 14,
-   "sources": 7
+   "n": 12,
+   "sources": 6
   },
   {
    "term": "China",
@@ -308,36 +308,252 @@
   },
   {
    "term": "Pentagon",
-   "n": 5,
-   "sources": 3
-  },
-  {
-   "term": "F-35",
-   "n": 5,
-   "sources": 3
+   "n": 6,
+   "sources": 4
   },
   {
    "term": "Trump",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Strike",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
   {
-   "title": "HAVELSAN, 2026 yılı çalışmalarını video ile paylaştı",
-   "link": "https://defensehere.com/tr/havelsan-2026-yili-calismalarini-video-ile-paylasti/",
-   "date": "2026-12-31T12:33:42Z",
-   "desc": "HAVELSAN, 2026 yılında gerçekleştirdiği çalışmaları ve hayata geçirdiği projeleri anlatan bir video yayımladı. Paylaşımda, 2026’nın şirket için teknolojide dev adımların atıldığı bir yıl olduğu belirtilerek, çalışmalarda",
+   "title": "Most Read War on the Rocks Articles of 2026",
+   "link": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
+   "date": "2026-12-31T20:15:38Z",
+   "desc": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Venezuelan President Nicolás Maduro, soon follo",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "American aircraft disables tanker running Iran blockade",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-disables-tanker-running-iran-blockade/",
+   "date": "2026-12-31T20:00:45Z",
+   "desc": "A U.S. military aircraft has disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman on 6 December with precision munitions, after the ship’s crew repeatedly disregarded directions from US forces while trying to",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Democrats take the defense budget reins: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+   "date": "2026-12-31T20:00:00Z",
+   "desc": "Democrats exceeded expectations in the 2026 midterms. Now they have to prove they can govern.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261215_jeffries_pointing_GettyImages-2307376248-e1797360161585.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Bosna Hersek, Türkiye’den aldığı 6 Bayraktar İHA’yı teslim aldı",
+   "link": "https://defensehere.com/tr/bosna-hersek-turkiyeden-aldigi-6-bayraktar-ihayi-teslim-aldi/",
+   "date": "2026-12-31T19:24:04Z",
+   "desc": "Bosna Hersek Savunma Bakanı Zukan Helez, Türkiye’den temin edilen 6 Bayraktar insansız hava aracının ülkeye ulaştığını açıkladı. İkisi büyük, dördü orta kategoride bulunan İHA’ların montaj çalışmaları Tuzla Havalimanı’nd",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/thumbs_b_c_6cc10c54f7005805b9f9a51e420b1d9c.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "ÇELİK KUBBE’ye SİPER takviyesi: Yeni batarya envantere girdi",
+   "link": "https://defensehere.com/tr/celik-kubbeye-siper-takviyesi-yeni-batarya-envantere-girdi/",
+   "date": "2026-12-31T19:13:26Z",
+   "desc": "Türkiye’nin uzun menzilli hava ve füze savunma sistemi SİPER 1, seri üretim kabul atışını başarıyla tamamladı. Hedefini imha eden sistemin yeni bataryası Türk Silahlı Kuvvetlerinin envanterine kazandırıldı. Savunma Sanay",
+   "img": "https://defensehere.com/wp-content/uploads/2022/05/SIPER-Hava-Savunma-Sistemi-e1653817828973.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "American destroyer downs twelve drones and four missiles",
+   "link": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles/",
+   "date": "2026-12-31T19:10:28Z",
+   "desc": "The U.S. Navy destroyer USS Spruance destroyed 12 uncrewed aerial vehicles and four anti-ship cruise missiles during a 12-month deployment that included sustained combat in Operation Epic Fury, and launched dozens of Tom",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Sweden receives first of new generation combat boats",
+   "link": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats/",
+   "date": "2026-12-31T19:00:32Z",
+   "desc": "Saab has handed over the first Combat Boat 90 Capability X to the Swedish Defence Materiel Administration, which has ordered 36 of the new boats, according to the company . The handover took place on 11 December at the b",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "US special forces call in air strike on British island",
+   "link": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-british-island/",
+   "date": "2026-12-31T18:47:04Z",
+   "desc": "US Army Green Berets and British soldiers have called in live air strikes on Garvie Island, off Cape Wrath in the far north-west of Scotland, during joint close air support training that included RAF Typhoons, the UK Def",
+   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10147944.jpg",
+   "source": "ukdj"
+  },
+  {
+   "title": "Submarine sinks American warship in Pacific",
+   "link": "https://ukdefencejournal.org.uk/submarine-sinks-american-warship-in-pacific/",
+   "date": "2026-12-31T18:44:31Z",
+   "desc": "The decommissioned US Navy guided-missile cruiser USS Mobile Bay was sunk during a live-fire exercise at RIMPAC 2026 in the Pacific, the US Navy stated. Ships and aircraft taking part in the Rim of the Pacific exercise c",
+   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/07/mobilebay.jpg",
+   "source": "ukdj"
+  },
+  {
+   "title": "Dutch marines order armed landing craft for the High North",
+   "link": "https://ukdefencejournal.org.uk/dutch-marines-order-armed-landing-craft-for-the-high-north/",
+   "date": "2026-12-31T18:30:37Z",
+   "desc": "The Netherlands Marine Corps is to receive new Littoral Craft Mobility (LCM) landing craft after Defence and the Dutch firm IHC Defence signed the contract on 17 December, according to the Netherlands Ministry of Defence",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+   "link": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+   "date": "2026-12-31T18:00:53Z",
+   "desc": "China has tripled the size of its nuclear stockpile since 2020 , but warhead production has slowed in recent years, according to the Pentagon. The U.S. military says it is not clear why, but has laid out several potentia",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/chinese-nuclear-stockpile-new-pentagon-assessment.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "American aircraft destroys second Iranian drone boat",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-second-iranian-drone-boat/",
+   "date": "2026-12-31T18:00:25Z",
+   "desc": "A U.S. military aircraft has destroyed another Iranian sea drone attempting to lay mines in the Strait of Hormuz on 3 December, after the Islamic Revolutionary Guard Corps launched the uncrewed vessel from Iran’s central",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "ASELSAN 2026’ya damga vurdu: Piyasa değeri 35 milyar doları aştı, siparişler 30 milyar dolara ulaştı",
+   "link": "https://defensehere.com/tr/aselsan-2026ya-damga-vurdu-piyasa-degeri-35-milyar-dolari-asti-siparisler-30-milyar-dolara-ulasti/",
+   "date": "2026-12-31T17:59:50Z",
+   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, şirketin 2026 yılında elde ettiği başarıları ve hayata geçirdiği teknolojik gelişmeleri açıkladı. Piyasa değeri 35 milyar doları aşan ASELSAN, bakiye siparişlerini 30 milyar doların üzer",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/aselsan-1.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+   "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+   "date": "2026-12-31T17:45:10Z",
+   "desc": "KYIV, Ukraine — Russia has begun using new electronic warfare systems that cut the satellite links Ukrainian drones rely on, Ukrainian officials said this week, adding another reason for Kyiv and its European partners to",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2300466871.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Balderton backs British start-up building defensive cyber AI",
+   "link": "https://ukdefencejournal.org.uk/balderton-backs-british-start-up-building-defensive-cyber-ai/",
+   "date": "2026-12-31T17:00:30Z",
+   "desc": "Sablefell, a British cyber security company developing artificial intelligence defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
+   "date": "2026-12-31T17:00:00Z",
+   "desc": "Like the US, European nations are gearing up for the great drone wingman race.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Airbus-1024x576.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "NATO agency orders Patriot interceptors for four Allies",
+   "link": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies/",
+   "date": "2026-12-31T16:45:30Z",
+   "desc": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2.42 billion contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sw",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "DARPA explores mining asteroids for rocket propellant",
+   "link": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+   "date": "2026-12-31T16:40:53Z",
+   "desc": "DARPA wants ideas for producing storable propellant from material mined from asteroids in near-Earth space, a process that could make space travel significantly more practical. According to the announcement , the ultimat",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "American aircraft blows up Iranian drone boat in Hormuz",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz-2/",
+   "date": "2026-12-31T16:24:32Z",
+   "desc": "A U.S. military aircraft has destroyed an Iranian uncrewed surface vessel suspected of attempting to lay mines in the Strait of Hormuz on 28 December, striking it with precision munitions after the Islamic Revolutionary ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "ROKETSAN Genel Müdür Yardımcısı Mert Gökduman oldu",
+   "link": "https://defensehere.com/tr/mert-gokduman-roketsan-genel-mudur-yardimciligi-gorevine-getirildi/",
+   "date": "2026-12-31T15:08:27Z",
+   "desc": "Savunma sanayii sektöründe üst düzey görev değişikliği yaşandı. STM Genel Müdür Yardımcısı olarak görev yapan Mert Gökduman’ın, ROKETSAN Genel Müdür Yardımcılığı görevine getirildi. ROKETSAN’da daha önce Strateji ve Tekn",
    "img": null,
    "source": "defensehere"
   },
   {
-   "title": "British shipbuilder rules out sabotage in HMS Glasgow flood",
-   "link": "https://ukdefencejournal.org.uk/british-shipbuilder-rules-out-sabotage-in-hms-glasgow-flood/",
-   "date": "2026-12-31T12:18:14Z",
-   "desc": "BAE Systems has completely ruled out the possibility of sabotage after HMS Glasgow, the first of the Royal Navy’s Type 26 anti-submarine warfare frigates, took on water at the company’s Scotstoun shipyard on the Clyde on",
+   "title": "Dr. Orhan Muratoğlu, ASELSAN Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcısı oldu",
+   "link": "https://defensehere.com/tr/aselsanda-dr-orhan-muratogluna-yeni-gorev/",
+   "date": "2026-12-31T14:54:20Z",
+   "desc": "ASELSAN’da yeni kurulan Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcılığı (DYSGMY) görevine, UGES Güvenlik Sistemleri Program Direktörü Dr. Orhan Muratoğlu atandı. Ağustos 2023’te ASELSAN Askeri",
    "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
+  },
+  {
+   "title": "ABC News: Türk Savunma Sanayii Dengeleri Değiştiriyor",
+   "link": "https://www.savunmasanayist.com/abc-news-turk-savunma-sanayii-dengeleri-degistiriyor/",
+   "date": "2026-12-31T14:47:54Z",
+   "desc": "Avustralya merkezli ABC News, TUSAŞ ve ASELSAN’a geniş yer ayırdığı dosyada Türk savunma sanayiinin hız ve maliyet avantajıyla küresel güç dengelerini değiştirdiğini vurguladı. Analizde, 20 yıl önce savunma ihtiyaçlarını",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/MEHMET-DEMIROGLU-ABC-NEWS-1.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+   "link": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+   "date": "2026-12-31T14:44:49Z",
+   "desc": "China may be pursuing a hair-trigger strategy for using nuclear weapons, the Pentagon warned in a new report to Congress. In the report, released this week, the Defense Department wrote there are indications that China i",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2232853511.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Turaç, 2026 yılında 4 kıtada 20’den fazla etkinliğe katıldı",
+   "link": "https://defensehere.com/tr/turac-2026-yilinda-4-kitada-20den-fazla-etkinlige-katildi/",
+   "date": "2026-12-31T14:40:19Z",
+   "desc": "Savunma ve avcılık sektörlerine yönelik faaliyet gösteren Turaç Dış Ticaret Ltd. Şti., 2026 yılı boyunca yeni ürünleri, hayata geçirdiği ilkleri ve uluslararası etkinliklerdeki faaliyetleriyle çalışmalarını sürdürdü. Şir",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+   "link": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+   "date": "2026-12-31T14:00:00Z",
+   "desc": "Space Force leaders would be wise to buckle up, as next year is going to be a bumpy ride.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "SARSILMAZ, 2026 yılına ilişkin başarılarını paylaştı",
+   "link": "https://defensehere.com/tr/sarsilmaz-2026-yilina-iliskin-basarilarini-paylasti/",
+   "date": "2026-12-31T13:14:42Z",
+   "desc": "SARSILMAZ, 2026 yılı boyunca gerçekleştirdiği çalışmaları, geliştirdiği teknolojileri ve ürünlerini içeren bir yıl sonu videosu yayımladı. Şirketin sosyal medya hesabından “Bir yılın ötesinde, geleceğe bırakılan güçlü bi",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "BAYKAR, 2026 yılı çalışmalarını video ile paylaştı",
+   "link": "https://defensehere.com/tr/baykar-2026-yili-calismalarini-video-ile-paylasti/",
+   "date": "2026-12-31T13:04:57Z",
+   "desc": "BAYKAR, 2026 yılı boyunca gerçekleştirdiği test, uçuş ve mühimmat atış faaliyetlerini içeren bir yıl sonu videosu yayımladı. “Bir gün olsun geri durmadık” mesajıyla paylaşılan videoda, şirketin insansız hava araçları ve ",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "DOR Logistics Group, savunma sanayisinin yükünü taşıyor",
+   "link": "https://defensehere.com/tr/dor-logistics-group-savunma-sanayisinin-yukunu-tasiyor/",
+   "date": "2026-12-31T13:03:56Z",
+   "desc": "Proje kargo, ağır tonajlı ve gabari dışı yük taşımacılığı ile gemi kiralama alanlarında faaliyet gösteren DOR Logistics Group, savunma sanayisine yönelik yurt içi ve uluslararası lojistik çözümleri de sunuyor. DOR Logist",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "ASELSAN: ÇELİKKUBBE’yi seri üretimin gücüyle örüyoruz",
+   "link": "https://defensehere.com/tr/aselsan-celikkubbeyi-seri-uretimin-gucuyle-oruyoruz/",
+   "date": "2026-12-31T12:50:16Z",
+   "desc": "ASELSAN, hava savunma sistemi ÇELİKKUBBE kapsamında yürütülen çalışmalara ilişkin sosyal medya hesabından paylaşımda bulundu. Şirketin paylaşımında, “Seri üretimin gücüyle ÇELİKKUBBE’yi ilmek ilmek örüyoruz” ifadelerine ",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "1 Haftada 2 Sorti: KAAN P1 Yıl Bitmeden İkinci Uçuşunu Yaptı",
@@ -348,92 +564,12 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Italian warship downs ballistic missile over Mediterranean",
-   "link": "https://ukdefencejournal.org.uk/italian-warship-downs-ballistic-missile-over-mediterranean/",
-   "date": "2026-12-31T11:55:53Z",
-   "desc": "The Italian Navy’s multi-purpose combat ship Giovanni delle Bande Nere has detected, tracked and intercepted a high-speed ballistic target during a complex live-fire exercise, firing two Aster 30 surface-to-air missiles ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Turaç, 2026 yılında 4 kıtada 20’den fazla etkinliğe katıldı",
-   "link": "https://defensehere.com/tr/turac-2026-yilinda-4-kitada-20den-fazla-etkinlige-katildi/",
-   "date": "2026-12-31T11:47:53Z",
-   "desc": "Savunma ve avcılık sektörlerine yönelik faaliyet gösteren Turaç Dış Ticaret Ltd. Şti., 2026 yılı boyunca yeni ürünleri, hayata geçirdiği ilkleri ve uluslararası etkinliklerdeki faaliyetleriyle çalışmalarını sürdürdü. Şir",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "ÇELİKKUBBE’ye yılın son haftasında yeni teslimatlar: SİPER, HİSAR ve KORKUT envantere girdi",
-   "link": "https://defensehere.com/tr/celikkubbeye-yilin-son-haftasinda-yeni-teslimatlar-siper-hisar-ve-korkut-envantere-girdi/",
-   "date": "2026-12-31T11:18:27Z",
-   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, yılın son haftasında ÇELİKKUBBE kapsamında Türk Silahlı Kuvvetlerine yeni hava savunma sistemleri ve radar teslimatları gerçekleştirildiğini açıkladı. Millî Savunma Bakanlığı da HİSAR, S",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/Ha2_nqNXgAA0F9S.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "Havacılık motorlarının üretiminde 2026’da eşikler aşıldı",
-   "link": "https://defensehere.com/tr/havacilik-motorlarinin-uretiminde-2026da-esikler-asildi/",
-   "date": "2026-12-31T11:05:11Z",
-   "desc": "Türkiye’nin havacılık motor sanayisindeki lider şirketi TUSAŞ Motor Sanayii AŞ (TEI), 2026’da milli motorlardan küresel havacılık sektörüne sunulan ürün ve hizmetlere, yeni yatırımlardan stratejik işbirliklerine kadar pe",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "TSK envanterine yeni yerli ve millî savunma sistemleri alındı",
-   "link": "https://defensehere.com/tr/tsk-envanterine-yeni-yerli-ve-milli-savunma-sistemleri-alindi/",
-   "date": "2026-12-31T09:55:56Z",
-   "desc": "Türk Silahlı Kuvvetlerinin (TSK) imkân ve kabiliyetlerini geliştirmek amacıyla yürütülen modernizasyon çalışmaları kapsamında, yerli ve millî savunma sanayisi tarafından geliştirilen çok sayıda sistemin muayene ve kabul ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "TSK’ya Dev Teslimat: Yıl Sonunda Gövde Gösterisi",
    "link": "https://www.savunmasanayist.com/tskya-dev-teslimat-yil-sonunda-govde-gosterisi/",
    "date": "2026-12-31T09:54:45Z",
    "desc": "Millî Savunma Bakanlığı (MSB), Türk Silahlı Kuvvetleri’nin envanterine giren yeni silah sistemleri ve unsurları açıkladı. Kara, Deniz ve Hava Kuvvetleri Komutanlıklarına yönelik çok sayıda kabul faaliyeti tamamlandı. MSB",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2025/01/HISAR-O.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "MSB 2026 yılında yapılan çalışmaları ve projeleri paylaştı",
-   "link": "https://defensehere.com/tr/msb-2026-yilinda-yapilan-calismalari-ve-projeleri-paylasti/",
-   "date": "2026-12-31T09:48:40Z",
-   "desc": "Millî Savunma Bakanlığı (MSB), 2026 yılında Türk Silahlı Kuvvetleri (TSK) tarafından 44’ü NATO, 32’si millî, 47’si davet ve 27’si özel olmak üzere toplam 150 tatbikat icra edildiğini bildirdi. Bakanlık Sözcüsü Tuğamiral ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "BMC Savunma 2026’yı üretim ve projelerle geride bıraktı",
-   "link": "https://defensehere.com/tr/bmc-savunma-2026yi-uretim-ve-projelerle-geride-birakti/",
-   "date": "2026-12-31T09:30:34Z",
-   "desc": "BMC Savunma , 2026 yılının son gününde yayımladığı yeni yıl mesajında üretim ve çalışmalarına vurgu yaptı. Şirketin ürün portföyünde Altay ana muharebe tankından Altuğ 8×8’e, Kirpi II’den Vuran’a, Pamir’den Zeybek ve Tul",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/altay-tanki.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "MSB: S-400 hava savunma sistemleri Türkiye’den ayrıldı, ABD’ye bildirim yapıldı",
-   "link": "https://defensehere.com/tr/msb-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi-abd-ye-bildirim-yapildi/",
-   "date": "2026-12-31T09:25:03Z",
-   "desc": "Milli Savunma Bakanlığı (MSB), Rusya’dan tedarik edilen S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye’den ayrıldığını açıkladı. Bakanlık, sürece ilişkin ABD tarafına da bilgilendirmede bulunulduğunu bild",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Otokar 110,6 milyon euroluk ARMA 6×6 ihracat siparişi aldı",
-   "link": "https://defensehere.com/tr/otokar-1106-milyon-euroluk-arma-6x6-ihracat-siparisi-aldi/",
-   "date": "2026-12-31T08:59:24Z",
-   "desc": "Türkiye’nin lider kara araçları ihracatçısı Otokar , ARMA 6×6 zırhlı araç tedariki ve entegre lojistik destek hizmetlerini kapsayan 110 milyon 555 bin 15,20 avro değerinde ihracat sözleşmesine imza attı. Teslimatların 20",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Rus savunma şirketi Rostec’in cirosunun 5 trilyon rubleyi aşması bekleniyor",
-   "link": "https://defensehere.com/tr/rus-savunma-sirketi-rostecin-cirosunun-5-trilyon-rubleyi-asmasi-bekleniyor/",
-   "date": "2026-12-31T08:48:45Z",
-   "desc": "Rus devlet savunma sanayi şirketi Rostec’in Genel Müdürü Sergey Çemezov, şirketin bu yılki cirosunun 5 trilyon rubleyi (yaklaşık 60,2 milyar dolar) aşarak rekor düzeye ulaşmasını beklediklerini bildirdi. Çemezov, yaptığı",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Bayraktar TB3, hedefini TOLUN-F ile Tam İsabetle Vurdu",
@@ -450,14 +586,6 @@
    "desc": "Turkish Aerospace’s KAAN-1 prototype has completed its first flight from Mürted Air Base, reaching 10,000ft and a speed of 230 knots during a 15-minute sortie.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "U.S. Navy fires SeaSparrow missile from new launcher",
-   "link": "https://ukdefencejournal.org.uk/u-s-navy-fires-seasparrow-missile-from-new-launcher/",
-   "date": "2026-12-31T05:00:13Z",
-   "desc": "The NATO SEASPARROW Program Office has completed a series of live-fire tests of the Adaptable Deck Launcher at Naval Air Weapons Station China Lake in California, successfully launching an Evolved SeaSparrow Missile and ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
@@ -484,14 +612,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Sweden and Finland turn joint planning into operations",
-   "link": "https://ukdefencejournal.org.uk/sweden-and-finland-turn-joint-planning-into-operations/",
-   "date": "2026-12-30T22:00:58Z",
-   "desc": "Swedish and Finnish forces have turned years of joint planning and training into live military operations this autumn, with Swedish fighters joining Finnish quick reaction alert and Swedish warships patrolling Finnish wa",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "USMC F-35B in Japan Seen Carrying Live AGM-158C LRASM",
    "link": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/",
    "date": "2026-12-30T20:57:40Z",
@@ -506,22 +626,6 @@
    "desc": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First”",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "NATO jets intercept Russian spy planes over Baltic Sea",
-   "link": "https://ukdefencejournal.org.uk/nato-jets-intercept-russian-spy-planes-over-baltic-sea/",
-   "date": "2026-12-30T20:00:13Z",
-   "desc": "NATO fighters flying the air policing mission over the Baltic states scrambled three times between 21 and 27 December to identify and escort Russian aircraft that were not following flight rules, according to the Lithuan",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "American aircraft strikes cargo ship fleeing Iran blockade",
-   "link": "https://ukdefencejournal.org.uk/american-aircraft-strikes-cargo-ship-fleeing-iran-blockade/",
-   "date": "2026-12-30T20:00:03Z",
-   "desc": "A U.S. military aircraft has disabled the Panama-flagged cargo vessel M/V Ken G in the Gulf of Oman after its crew ignored repeated warnings and attempted to violate the naval blockade against Iran on 22 December, striki",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Getting AI agents under control (hopefully): 2027 preview",
@@ -556,14 +660,6 @@
    "source": "twz"
   },
   {
-   "title": "American nuclear missile flies four thousand miles in test",
-   "link": "https://ukdefencejournal.org.uk/american-nuclear-missile-flies-four-thousand-miles-in-test/",
-   "date": "2026-12-30T19:00:23Z",
-   "desc": "The unarmed Minuteman III intercontinental ballistic missile launched from Vandenberg Space Force Base in California on 17 November was drawn from the 91st Missile Wing at Minot Air Force Base, North Dakota, and flew abo",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Ukrainian F-16 Spotted with Su-35 Kill Marking",
    "link": "https://theaviationist.com/2026/12/30/ukrainian-f-16-spotted-with-su-35-kill-marking/",
    "date": "2026-12-30T18:58:48Z",
@@ -586,30 +682,6 @@
    "desc": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261230_china_mil_parade_GettyImages-2233450937-e1798648143896.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Royal Navy tests hangar hospital ahead of move to sea",
-   "link": "https://ukdefencejournal.org.uk/royal-navy-tests-hangar-hospital-ahead-of-move-to-sea/",
-   "date": "2026-12-30T18:00:54Z",
-   "desc": "Royal Navy medics have converted a hangar at the Land Medical Training Centre in Strensall near York into a working hospital facility to test the concept of providing the same level of care at sea, in the largest exercis",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Turkish fighter’s bomb turns around to hit target behind it",
-   "link": "https://ukdefencejournal.org.uk/turkish-fighters-bomb-turns-around-to-hit-target-behind-it/",
-   "date": "2026-12-30T17:30:16Z",
-   "desc": "An ASELSAN TOLUN F guided munition released from a Turkish F-16 has turned back after launch and struck a target behind the aircraft during qualification firings at the Sinop range, according to ASELSAN . Two TOLUN F wea",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Belgium hands over Baltic air defence role to Italy",
-   "link": "https://ukdefencejournal.org.uk/belgium-hands-over-baltic-air-defence-role-to-italy/",
-   "date": "2026-12-30T17:00:41Z",
-   "desc": "Members of the Belgian Air Component have concluded their contribution to the NATO Air Defence Mission in the Baltic states, departing the Lithuanian Air Force Base at Šiauliai after reinforcing the Italian Air Force det",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview",
@@ -820,28 +892,12 @@
    "source": "afmag"
   },
   {
-   "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
-   "link": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
-   "date": "2026-12-29T15:30:53Z",
-   "desc": "NEW DELHI — Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation’s J-10 CE fighter jets, becoming the third country to procure the single-engine multirole aircraft after Pakistan and Uzbekist",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308120720.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "China Reportedly Orders Russian Il-78MK-90A Tankers",
    "link": "https://theaviationist.com/2026/12/29/china-reportedly-orders-russian-il-78mk-90a-tankers/",
    "date": "2026-12-29T14:30:16Z",
    "desc": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media ",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Il78-Russia-1inset.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "The South China Sea cauldron threatens to boil over",
-   "link": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
-   "date": "2026-12-29T14:08:08Z",
-   "desc": "Amid a fragile U.S.-China détente orchestrated by an unprecedented four presidential meetings during 2026, dangerous fractures in this relationship remain, extending well beyond the trade in microchips. Beijing has stepp",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2310555031.jpg",
-   "source": "defensenews"
   },
   {
    "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
@@ -884,28 +940,12 @@
    "source": "defenseone"
   },
   {
-   "title": "TAYFUN TSK Envanterinde: Teslimat Hedefi 3 Kat Aşıldı",
-   "link": "https://www.savunmasanayist.com/tayfun-tsk-envanterinde-teslimat-hedefi-3-kat-asildi/",
-   "date": "2026-12-29T10:51:52Z",
-   "desc": "ROKETSAN tarafından yerli ve millî imkanlarla geliştirilen TAYFUN füzesinin Türk Silahlı Kuvvetleri (TSK) envanterine katılması dolayısıyla teslim töreni düzenlendi. Savunma sanayiinde yerlileşme ve millileşme hamlelerin",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/TAYFUN-Milli-Savunma-Bakani-Yasar-Guler-SSB-Baskani-Haluk-Gorgun.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Most Read Cogs of War Articles of 2026",
    "link": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
    "date": "2026-12-29T09:00:28Z",
    "desc": "2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The d",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "US prepared for retaliation by Cuba that never came",
-   "link": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-   "date": "2026-12-29T01:11:29Z",
-   "desc": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday against military sites on the communist-run island, the U.S. mi",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T193038Z_1_LYNXMPEMBR1KD_RTROPTP_4_USA-TRUMP.jpg",
-   "source": "defensenews"
   },
   {
    "title": "Can Trump bomb away Cuba’s drone ambitions?",
@@ -932,36 +972,12 @@
    "source": "twz"
   },
   {
-   "title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
-   "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
-   "date": "2026-12-28T20:00:00Z",
-   "desc": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/9881860-e1793390509670.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Air Force F-35s Lead Bombing of Cuba Drone Site",
    "link": "https://www.airandspaceforces.com/us-strikes-cuba-drone-site/",
    "date": "2026-12-28T19:24:12Z",
    "desc": "The U.S. launched airstrikes against Cuba overnight, the first direct military confrontation between the two countries since the Cuban missile crisis. Four U.S. Air Force F-35s dropped Small Diameter Bombs on a Cuban nav",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/12/2508490-900x600.jpg",
    "source": "afmag"
-  },
-  {
-   "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
-   "link": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-   "date": "2026-12-28T18:01:18Z",
-   "desc": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/cuba-2-scaled-e1798464161411-1024x577.jpg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
-   "link": "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/",
-   "date": "2026-12-28T17:00:00Z",
-   "desc": "The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/260807_turkey_pak_saudi_pact_GettyImages-2288615486-e1786104491503.jpg",
-   "source": "breakingdefense"
   },
   {
    "title": "US intelligence flagged Cuba’s drone program before Havana strike, DNI says",
@@ -1156,14 +1172,6 @@
    "source": "afmag"
   },
   {
-   "title": "NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow (Updated)",
-   "link": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
-   "date": "2026-12-23T21:30:47Z",
-   "desc": "Shortly after the real possibility that NASA was attempting to bring an SR-71 back into service, in one form or another, became clear, we reached out to museums we knew had Blackbirds in good condition. All the responses",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Rotations to Puerto Rico Help USAF Refine New Deployment Model",
    "link": "https://www.airandspaceforces.com/usaf-rotations-puerto-rico-new-deployment-model/",
    "date": "2026-12-23T20:58:58Z",
@@ -1320,14 +1328,6 @@
    "link": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
    "date": "2026-12-21T19:15:18Z",
    "desc": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukr",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
-   "title": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
-   "link": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
-   "date": "2026-12-21T18:23:33Z",
-   "desc": "As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins R",
    "img": null,
    "source": "warontherocks"
   },
