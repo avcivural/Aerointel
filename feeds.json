@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:51:36Z",
+ "generated": "2026-12-31T04:21:45Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-30T19:36:07Z",
+   "latest": "2026-12-31T01:47:56Z",
    "error": null,
-   "ms": 356
+   "ms": 369
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-30T20:19:19Z",
    "error": null,
-   "ms": 153
+   "ms": 109
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-30T22:30:00Z",
    "error": null,
-   "ms": 530
+   "ms": 537
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 265
+   "ms": 460
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-30T09:40:18Z",
    "error": null,
-   "ms": 129
+   "ms": 134
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-30T19:27:05Z",
    "error": null,
-   "ms": 346
+   "ms": 354
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-29T18:30:15Z",
    "error": null,
-   "ms": 475
+   "ms": 333
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 154
+   "ms": 328
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-30T22:00:58Z",
    "error": null,
-   "ms": 1160
+   "ms": 1140
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-28T16:19:15Z",
    "error": null,
-   "ms": 119
+   "ms": 132
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 310
+   "ms": 354
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 542
+   "ms": 536
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-30T13:30:41Z",
    "error": null,
-   "ms": 449
+   "ms": 451
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-30T19:53:46Z",
    "error": null,
-   "ms": 2405
+   "ms": 2146
   }
  ],
  "trending": [
@@ -323,6 +323,14 @@
   }
  ],
  "items": [
+  {
+   "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+   "link": "https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/",
+   "date": "2026-12-31T01:47:56Z",
+   "desc": "KYIV, Ukraine — The U.S. strike on Cuba this week has handed Russia a fresh justification for its war in Ukraine, a former American ambassador told Military Times, even as Russian President Vladimir Putin publicly condem",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-30T192129Z_2_LYNXMPEMBS1FK_RTROPTP_4_USA-TRUMP.jpg",
+   "source": "defensenews"
+  },
   {
    "title": "Defense Business Brief: Pentagon investments + 2026 recap",
    "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
@@ -850,14 +858,6 @@
    "desc": "U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsen",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/cuba-drone-threat-assessment.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Polymarket bets placed before US strikes on Cuba, report says",
-   "link": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-   "date": "2026-12-28T21:12:53Z",
-   "desc": "Scores of newly created accounts on Polymarket’s offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba in the early hours of Monday, according to a re",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T193501Z_3_LYNXMPEMBR1EG_RTROPTP_4_USA-PREDICTION-MARKETS.jpg",
-   "source": "defensenews"
   },
   {
    "title": "Everything We Know About The U.S. Strikes On Cuba",
