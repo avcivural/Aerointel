@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:29:14Z",
+ "generated": "2027-01-01T08:47:05Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-31T17:45:10Z",
    "error": null,
-   "ms": 176
+   "ms": 124
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-31T20:00:00Z",
    "error": null,
-   "ms": 91
+   "ms": 139
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-30T22:30:00Z",
    "error": null,
-   "ms": 101
+   "ms": 158
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 188
+   "ms": 151
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 131
+   "ms": 124
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-31T20:38:29Z",
    "error": null,
-   "ms": 164
+   "ms": 135
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-31T20:15:38Z",
    "error": null,
-   "ms": 122
+   "ms": 90
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 181
+   "ms": 111
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T23:00:19Z",
+   "latest": "2027-01-01T06:00:24Z",
    "error": null,
-   "ms": 551
+   "ms": 733
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T00:01:20Z",
+   "latest": "2026-12-31T19:06:04Z",
    "error": null,
-   "ms": 97
+   "ms": 51
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 118
+   "ms": 157
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 172
+   "ms": 339
   },
   {
    "id": "savunmasanayist",
@@ -284,15 +284,14 @@
    "count": 10,
    "latest": "2026-12-31T14:47:54Z",
    "error": null,
-   "ms": 575
+   "ms": 299
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-31T20:39:17Z",
-   "error": null,
-   "ms": 1851
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
@@ -324,6 +323,14 @@
  ],
  "items": [
   {
+   "title": "American aircraft destroys Iranian mine-laying drone boat",
+   "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-iranian-mine-laying-drone-boat/",
+   "date": "2027-01-01T06:00:24Z",
+   "desc": "A U.S. military aircraft has destroyed an Iranian uncrewed surface vessel attempting to lay sea mines in the Strait of Hormuz on 29 November, firing a precision munition after American forces observed the Islamic Revolut",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
    "title": "Czech Republic buys new missiles for its Gripen fighters",
    "link": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters/",
    "date": "2026-12-31T23:00:19Z",
@@ -348,28 +355,12 @@
    "source": "ukdj"
   },
   {
-   "title": "HAVELSAN, 2026’da önemli başarılara imza attı: SANCAR’dan KAAN’a teknoloji hamlesi",
-   "link": "https://defensehere.com/tr/havelsan-2026da-onemli-basarilara-imza-atti-sancardan-kaana-teknoloji-hamlesi/",
-   "date": "2026-12-31T20:39:17Z",
-   "desc": "HAVELSAN , 2026 yılında deniz, hava, kara, simülasyon ve yazılım teknolojilerinde hayata geçirdiği 12 önemli gelişmeyi duyurdu. SANCAR Deniz Kuvvetlerinin hizmetine girerken KOVAN Azerbaycan Savunma Bakanlığına ulaştı. T",
-   "img": "https://defensehere.com/wp-content/uploads/2025/09/sancar-1-1-scaled.png",
-   "source": "defensehere"
-  },
-  {
    "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
    "link": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
    "date": "2026-12-31T20:38:29Z",
    "desc": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/U.S.-Eyeing-Two-Fronts.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Türkiye savunma sanayiinde 2026’ya damga vurdu: KAAN’dan KIZILELMA’ya, SİPER’den TAYFUN’a kritik başarılar",
-   "link": "https://defensehere.com/tr/turkiye-savunma-sanayiinde-2026ya-damga-vurdu-kaandan-kizilelmaya-siperden-tayfuna-kritik-basarilar/",
-   "date": "2026-12-31T20:26:22Z",
-   "desc": "Savunma Sanayii Başkanlığı , 2026 yılında Türk savunma sanayiinde gerçekleştirilen önemli projeleri ve teknolojik gelişmeleri paylaştı. İlk uçuşlardan seri üretime, yeni teslimatlardan uluslararası ihracat anlaşmalarına ",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_122779.png",
-   "source": "defensehere"
   },
   {
    "title": "Most Read War on the Rocks Articles of 2026",
@@ -396,28 +387,20 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Bosna Hersek, Türkiye’den aldığı 6 Bayraktar İHA’yı teslim aldı",
-   "link": "https://defensehere.com/tr/bosna-hersek-turkiyeden-aldigi-6-bayraktar-ihayi-teslim-aldi/",
-   "date": "2026-12-31T19:24:04Z",
-   "desc": "Bosna Hersek Savunma Bakanı Zukan Helez, Türkiye’den temin edilen 6 Bayraktar insansız hava aracının ülkeye ulaştığını açıkladı. İkisi büyük, dördü orta kategoride bulunan İHA’ların montaj çalışmaları Tuzla Havalimanı’nd",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/thumbs_b_c_6cc10c54f7005805b9f9a51e420b1d9c.jpg",
-   "source": "defensehere"
-  },
-  {
-   "title": "ÇELİK KUBBE’ye SİPER takviyesi: Yeni batarya envantere girdi",
-   "link": "https://defensehere.com/tr/celik-kubbeye-siper-takviyesi-yeni-batarya-envantere-girdi/",
-   "date": "2026-12-31T19:13:26Z",
-   "desc": "Türkiye’nin uzun menzilli hava ve füze savunma sistemi SİPER 1, seri üretim kabul atışını başarıyla tamamladı. Hedefini imha eden sistemin yeni bataryası Türk Silahlı Kuvvetlerinin envanterine kazandırıldı. Savunma Sanay",
-   "img": "https://defensehere.com/wp-content/uploads/2022/05/SIPER-Hava-Savunma-Sistemi-e1653817828973.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "American destroyer downs twelve drones and four missiles",
    "link": "https://ukdefencejournal.org.uk/american-destroyer-downs-twelve-drones-and-four-missiles/",
    "date": "2026-12-31T19:10:28Z",
    "desc": "The U.S. Navy destroyer USS Spruance destroyed 12 uncrewed aerial vehicles and four anti-ship cruise missiles during a 12-month deployment that included sustained combat in Operation Epic Fury, and launched dozens of Tom",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "2026’s Key Developments in Military Aviation",
+   "link": "https://theaviationist.com/2026/12/31/2026s-key-developments-in-military-aviation/",
+   "date": "2026-12-31T19:06:04Z",
+   "desc": "The developments in 2026 regarding conflicts, new aircraft and emerging technologies highlighted once again the growing complexity of the modern battlespace. If there was one defining characteristic of military aviation ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/07/F-15EX_MQ-28_1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Sweden receives first of new generation combat boats",
@@ -460,22 +443,6 @@
    "source": "twz"
   },
   {
-   "title": "American aircraft destroys second Iranian drone boat",
-   "link": "https://ukdefencejournal.org.uk/american-aircraft-destroys-second-iranian-drone-boat/",
-   "date": "2026-12-31T18:00:25Z",
-   "desc": "A U.S. military aircraft has destroyed another Iranian sea drone attempting to lay mines in the Strait of Hormuz on 3 December, after the Islamic Revolutionary Guard Corps launched the uncrewed vessel from Iran’s central",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "ASELSAN 2026’ya damga vurdu: Piyasa değeri 35 milyar doları aştı, siparişler 30 milyar dolara ulaştı",
-   "link": "https://defensehere.com/tr/aselsan-2026ya-damga-vurdu-piyasa-degeri-35-milyar-dolari-asti-siparisler-30-milyar-dolara-ulasti/",
-   "date": "2026-12-31T17:59:50Z",
-   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, şirketin 2026 yılında elde ettiği başarıları ve hayata geçirdiği teknolojik gelişmeleri açıkladı. Piyasa değeri 35 milyar doları aşan ASELSAN, bakiye siparişlerini 30 milyar doların üzer",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/aselsan-1.jpg",
-   "source": "defensehere"
-  },
-  {
    "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
    "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
    "date": "2026-12-31T17:45:10Z",
@@ -500,20 +467,12 @@
    "source": "defensenews"
   },
   {
-   "title": "ROKETSAN Genel Müdür Yardımcısı Mert Gökduman oldu",
-   "link": "https://defensehere.com/tr/mert-gokduman-roketsan-genel-mudur-yardimciligi-gorevine-getirildi/",
-   "date": "2026-12-31T15:08:27Z",
-   "desc": "Savunma sanayii sektöründe üst düzey görev değişikliği yaşandı. STM Genel Müdür Yardımcısı olarak görev yapan Mert Gökduman’ın, ROKETSAN Genel Müdür Yardımcılığı görevine getirildi. ROKETSAN’da daha önce Strateji ve Tekn",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Dr. Orhan Muratoğlu, ASELSAN Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcısı oldu",
-   "link": "https://defensehere.com/tr/aselsanda-dr-orhan-muratogluna-yeni-gorev/",
-   "date": "2026-12-31T14:54:20Z",
-   "desc": "ASELSAN’da yeni kurulan Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcılığı (DYSGMY) görevine, UGES Güvenlik Sistemleri Program Direktörü Dr. Orhan Muratoğlu atandı. Ağustos 2023’te ASELSAN Askeri",
-   "img": null,
-   "source": "defensehere"
+   "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer",
+   "link": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/",
+   "date": "2026-12-31T15:19:45Z",
+   "desc": "Turkey says its Russian-made S-400 systems have left the country, with U.S. officials acknowledging that the development could now pave the way for Ankara’s readmission into the F-35 program. Taking another step towards ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Turkey-S400-F35-1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "ABC News: Türk Savunma Sanayii Dengeleri Değiştiriyor",
@@ -532,36 +491,12 @@
    "source": "defensenews"
   },
   {
-   "title": "Turaç, 2026 yılında 4 kıtada 20’den fazla etkinliğe katıldı",
-   "link": "https://defensehere.com/tr/turac-2026-yilinda-4-kitada-20den-fazla-etkinlige-katildi/",
-   "date": "2026-12-31T14:40:19Z",
-   "desc": "Savunma ve avcılık sektörlerine yönelik faaliyet gösteren Turaç Dış Ticaret Ltd. Şti., 2026 yılı boyunca yeni ürünleri, hayata geçirdiği ilkleri ve uluslararası etkinliklerdeki faaliyetleriyle çalışmalarını sürdürdü. Şir",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
    "link": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
    "date": "2026-12-31T14:00:00Z",
    "desc": "Space Force leaders would be wise to buckle up, as next year is going to be a bumpy ride.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "SARSILMAZ, 2026 yılına ilişkin başarılarını paylaştı",
-   "link": "https://defensehere.com/tr/sarsilmaz-2026-yilina-iliskin-basarilarini-paylasti/",
-   "date": "2026-12-31T13:14:42Z",
-   "desc": "SARSILMAZ, 2026 yılı boyunca gerçekleştirdiği çalışmaları, geliştirdiği teknolojileri ve ürünlerini içeren bir yıl sonu videosu yayımladı. Şirketin sosyal medya hesabından “Bir yılın ötesinde, geleceğe bırakılan güçlü bi",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "BAYKAR, 2026 yılı çalışmalarını video ile paylaştı",
-   "link": "https://defensehere.com/tr/baykar-2026-yili-calismalarini-video-ile-paylasti/",
-   "date": "2026-12-31T13:04:57Z",
-   "desc": "BAYKAR, 2026 yılı boyunca gerçekleştirdiği test, uçuş ve mühimmat atış faaliyetlerini içeren bir yıl sonu videosu yayımladı. “Bir gün olsun geri durmadık” mesajıyla paylaşılan videoda, şirketin insansız hava araçları ve ",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "1 Haftada 2 Sorti: KAAN P1 Yıl Bitmeden İkinci Uçuşunu Yaptı",
@@ -1060,28 +995,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Bangladesh Signs Deal for Chinese J-10CE Fighters",
-   "link": "https://theaviationist.com/2026/12/27/bangladesh-signs-deal-for-chinese-j-10ce-fighters/",
-   "date": "2026-12-27T18:00:55Z",
-   "desc": "The government-to-government agreement formalizes Dhaka’s choice of the Chinese J-10CE fighter, although the number of aircraft, contract value and delivery schedule have not been officially disclosed. On Dec. 24, 2026, ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Bangladesh-J-10-Deal-1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "2026 in review: Army",
    "link": "https://www.defenseone.com/policy/2026/12/2026-review-army/417991/",
    "date": "2026-12-27T11:00:00Z",
    "desc": "Here are some of the most compelling Army stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/9584444/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training",
-   "link": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/",
-   "date": "2026-12-26T23:07:45Z",
-   "desc": "The historic unit will help establish the B-21 Raider Formal Training Unit at Ellsworth AFB, as the Air Force prepares the base for the arrival of its first operational aircraft in 2027. In anticipation of the arrival of",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/04/B-21-upper-side-view.jpeg",
-   "source": "aviationist"
   },
   {
    "title": "Ondas wins $60m Nato member contract for surveillance aircraft",
