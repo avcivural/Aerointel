@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:19:48Z",
+ "generated": "2027-01-01T01:29:14Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-31T17:45:10Z",
    "error": null,
-   "ms": 246
+   "ms": 176
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-31T20:00:00Z",
    "error": null,
-   "ms": 161
+   "ms": 91
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-30T22:30:00Z",
    "error": null,
-   "ms": 371
+   "ms": 101
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 364
+   "ms": 188
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 147
+   "ms": 131
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T18:00:53Z",
+   "latest": "2026-12-31T20:38:29Z",
    "error": null,
-   "ms": 240
+   "ms": 164
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-31T20:15:38Z",
    "error": null,
-   "ms": 351
+   "ms": 122
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 399
+   "ms": 181
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T20:00:45Z",
+   "latest": "2026-12-31T23:00:19Z",
    "error": null,
-   "ms": 624
+   "ms": 551
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-31T00:01:20Z",
    "error": null,
-   "ms": 231
+   "ms": 97
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 391
+   "ms": 118
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 514
+   "ms": 172
   },
   {
    "id": "savunmasanayist",
@@ -284,22 +284,27 @@
    "count": 10,
    "latest": "2026-12-31T14:47:54Z",
    "error": null,
-   "ms": 828
+   "ms": 575
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T19:24:04Z",
+   "latest": "2026-12-31T20:39:17Z",
    "error": null,
-   "ms": 2166
+   "ms": 1851
   }
  ],
  "trending": [
   {
    "term": "Cuba",
-   "n": 12,
+   "n": 13,
    "sources": 6
+  },
+  {
+   "term": "Pentagon",
+   "n": 7,
+   "sources": 4
   },
   {
    "term": "China",
@@ -307,14 +312,9 @@
    "sources": 5
   },
   {
-   "term": "Pentagon",
-   "n": 6,
-   "sources": 4
-  },
-  {
    "term": "Trump",
-   "n": 4,
-   "sources": 4
+   "n": 5,
+   "sources": 5
   },
   {
    "term": "Strike",
@@ -324,10 +324,58 @@
  ],
  "items": [
   {
+   "title": "Czech Republic buys new missiles for its Gripen fighters",
+   "link": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters/",
+   "date": "2026-12-31T23:00:19Z",
+   "desc": "The Czech Republic has signed a contract with Diehl Defence to procure the IRIS-T air-to-air missile for the Czech Air Force’s JAS 39 Gripen fighters, according to the company . The agreement was signed in Prague in Dece",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Brazil orders more Gripen fighters to expand fleet",
+   "link": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet/",
+   "date": "2026-12-31T22:00:58Z",
+   "desc": "Saab has signed a contract amendment with the Brazilian Federal Government for 16 additional Gripen E fighters, with an order value of approximately SEK 22.6 billion, raising Brazil’s total planned fleet to 52 aircraft w",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Babcock turns to Isembard software to free factory space",
+   "link": "https://ukdefencejournal.org.uk/babcock-turns-to-isembard-software-to-free-factory-space/",
+   "date": "2026-12-31T21:00:29Z",
+   "desc": "Babcock International Group has signed a memorandum of understanding with British manufacturing SME Isembard to explore unlocking manufacturing capacity across Babcock’s UK facilities through real-time visibility of how ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "HAVELSAN, 2026’da önemli başarılara imza attı: SANCAR’dan KAAN’a teknoloji hamlesi",
+   "link": "https://defensehere.com/tr/havelsan-2026da-onemli-basarilara-imza-atti-sancardan-kaana-teknoloji-hamlesi/",
+   "date": "2026-12-31T20:39:17Z",
+   "desc": "HAVELSAN , 2026 yılında deniz, hava, kara, simülasyon ve yazılım teknolojilerinde hayata geçirdiği 12 önemli gelişmeyi duyurdu. SANCAR Deniz Kuvvetlerinin hizmetine girerken KOVAN Azerbaycan Savunma Bakanlığına ulaştı. T",
+   "img": "https://defensehere.com/wp-content/uploads/2025/09/sancar-1-1-scaled.png",
+   "source": "defensehere"
+  },
+  {
+   "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
+   "link": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+   "date": "2026-12-31T20:38:29Z",
+   "desc": "As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran , and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/U.S.-Eyeing-Two-Fronts.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Türkiye savunma sanayiinde 2026’ya damga vurdu: KAAN’dan KIZILELMA’ya, SİPER’den TAYFUN’a kritik başarılar",
+   "link": "https://defensehere.com/tr/turkiye-savunma-sanayiinde-2026ya-damga-vurdu-kaandan-kizilelmaya-siperden-tayfuna-kritik-basarilar/",
+   "date": "2026-12-31T20:26:22Z",
+   "desc": "Savunma Sanayii Başkanlığı , 2026 yılında Türk savunma sanayiinde gerçekleştirilen önemli projeleri ve teknolojik gelişmeleri paylaştı. İlk uçuşlardan seri üretime, yeni teslimatlardan uluslararası ihracat anlaşmalarına ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_122779.png",
+   "source": "defensehere"
+  },
+  {
    "title": "Most Read War on the Rocks Articles of 2026",
    "link": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
    "date": "2026-12-31T20:15:38Z",
-   "desc": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Venezuelan President Nicolás Maduro, soon follo",
+   "desc": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Nicolás Maduro in Venezuela, soon followed by w",
    "img": null,
    "source": "warontherocks"
   },
@@ -436,14 +484,6 @@
    "source": "defensenews"
   },
   {
-   "title": "Balderton backs British start-up building defensive cyber AI",
-   "link": "https://ukdefencejournal.org.uk/balderton-backs-british-start-up-building-defensive-cyber-ai/",
-   "date": "2026-12-31T17:00:30Z",
-   "desc": "Sablefell, a British cyber security company developing artificial intelligence defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Will Europe’s CCA push instill industry confidence? 2027 preview",
    "link": "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview/",
    "date": "2026-12-31T17:00:00Z",
@@ -452,28 +492,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "NATO agency orders Patriot interceptors for four Allies",
-   "link": "https://ukdefencejournal.org.uk/nato-agency-orders-patriot-interceptors-for-four-allies/",
-   "date": "2026-12-31T16:45:30Z",
-   "desc": "The NATO Support and Procurement Agency has awarded COMLOG, a joint venture between Raytheon and MBDA Deutschland, a €2.42 billion contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sw",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "DARPA explores mining asteroids for rocket propellant",
    "link": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
    "date": "2026-12-31T16:40:53Z",
    "desc": "DARPA wants ideas for producing storable propellant from material mined from asteroids in near-Earth space, a process that could make space travel significantly more practical. According to the announcement , the ultimat",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "American aircraft blows up Iranian drone boat in Hormuz",
-   "link": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz-2/",
-   "date": "2026-12-31T16:24:32Z",
-   "desc": "A U.S. military aircraft has destroyed an Iranian uncrewed surface vessel suspected of attempting to lay mines in the Strait of Hormuz on 28 December, striking it with precision munitions after the Islamic Revolutionary ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "ROKETSAN Genel Müdür Yardımcısı Mert Gökduman oldu",
@@ -536,22 +560,6 @@
    "link": "https://defensehere.com/tr/baykar-2026-yili-calismalarini-video-ile-paylasti/",
    "date": "2026-12-31T13:04:57Z",
    "desc": "BAYKAR, 2026 yılı boyunca gerçekleştirdiği test, uçuş ve mühimmat atış faaliyetlerini içeren bir yıl sonu videosu yayımladı. “Bir gün olsun geri durmadık” mesajıyla paylaşılan videoda, şirketin insansız hava araçları ve ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "DOR Logistics Group, savunma sanayisinin yükünü taşıyor",
-   "link": "https://defensehere.com/tr/dor-logistics-group-savunma-sanayisinin-yukunu-tasiyor/",
-   "date": "2026-12-31T13:03:56Z",
-   "desc": "Proje kargo, ağır tonajlı ve gabari dışı yük taşımacılığı ile gemi kiralama alanlarında faaliyet gösteren DOR Logistics Group, savunma sanayisine yönelik yurt içi ve uluslararası lojistik çözümleri de sunuyor. DOR Logist",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "ASELSAN: ÇELİKKUBBE’yi seri üretimin gücüyle örüyoruz",
-   "link": "https://defensehere.com/tr/aselsan-celikkubbeyi-seri-uretimin-gucuyle-oruyoruz/",
-   "date": "2026-12-31T12:50:16Z",
-   "desc": "ASELSAN, hava savunma sistemi ÇELİKKUBBE kapsamında yürütülen çalışmalara ilişkin sosyal medya hesabından paylaşımda bulundu. Şirketin paylaşımında, “Seri üretimin gücüyle ÇELİKKUBBE’yi ilmek ilmek örüyoruz” ifadelerine ",
    "img": null,
    "source": "defensehere"
   },
@@ -1129,14 +1137,6 @@
    "date": "2026-12-24T18:02:23Z",
    "desc": "Ho! Ho! Ho! Welcome to Bunker Talk! I want to wish all our readers Merry Christmas and happy holidays! Thank you all for supporting what we do here by reading, commenting, sharing links and grabbing a shirt or two. We li",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/F16-Santa.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
-   "link": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
-   "date": "2026-12-24T17:10:56Z",
-   "desc": "Work has started to remove the four arrays for the AN/SPY-1D radar on the U.S. Navy’s Arleigh Burke class destroyer USS Pinckney . A quartet of distinctly different arrays will take their place as part of the integration",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/USS-Pinckney-radar-refit-underway.jpg?quality=85",
    "source": "twz"
   },
   {
