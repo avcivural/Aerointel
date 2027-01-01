@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:59:47Z",
+ "generated": "2027-01-01T22:36:30Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-31T17:45:10Z",
    "error": null,
-   "ms": 227
+   "ms": 135
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-31T20:00:00Z",
    "error": null,
-   "ms": 100
+   "ms": 104
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-30T22:30:00Z",
    "error": null,
-   "ms": 110
+   "ms": 118
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-29T23:17:48Z",
    "error": null,
-   "ms": 345
+   "ms": 231
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 116
+   "ms": 100
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-31T20:38:29Z",
    "error": null,
-   "ms": 78
+   "ms": 94
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2027-01-01T09:00:09Z",
    "error": null,
-   "ms": 188
+   "ms": 151
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 189
+   "ms": 187
   },
   {
    "id": "ukdj",
@@ -252,15 +252,15 @@
    "count": 10,
    "latest": "2027-01-01T12:17:22Z",
    "error": null,
-   "ms": 589
+   "ms": 769
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T00:01:20Z",
+   "latest": "2026-12-31T19:06:04Z",
    "error": null,
-   "ms": 83
+   "ms": 86
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 343
+   "ms": 433
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 424
+   "ms": 184
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-31T14:47:54Z",
    "error": null,
-   "ms": 629
+   "ms": 340
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2027-01-01T12:59:45Z",
    "error": null,
-   "ms": 1418
+   "ms": 2400
   }
  ],
  "trending": [
@@ -476,6 +476,14 @@
    "source": "ukdj"
   },
   {
+   "title": "2026’s Key Developments in Military Aviation",
+   "link": "https://theaviationist.com/2026/12/31/2026s-key-developments-in-military-aviation/",
+   "date": "2026-12-31T19:06:04Z",
+   "desc": "The developments in 2026 regarding conflicts, new aircraft and emerging technologies highlighted once again the growing complexity of the modern battlespace. If there was one defining characteristic of military aviation ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/07/F-15EX_MQ-28_1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Sweden receives first of new generation combat boats",
    "link": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats/",
    "date": "2026-12-31T19:00:32Z",
@@ -522,6 +530,14 @@
    "desc": "DARPA wants ideas for producing storable propellant from material mined from asteroids in near-Earth space, a process that could make space travel significantly more practical. According to the announcement , the ultimat",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/NASA-Bennu-Asteroid-cover.jpg",
    "source": "defensenews"
+  },
+  {
+   "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer",
+   "link": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/",
+   "date": "2026-12-31T15:19:45Z",
+   "desc": "Turkey says its Russian-made S-400 systems have left the country, with U.S. officials acknowledging that the development could now pave the way for Ankara’s readmission into the F-35 program. Taking another step towards ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Turkey-S400-F35-1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "ROKETSAN Genel Müdür Yardımcısı Mert Gökduman oldu",
@@ -1068,28 +1084,12 @@
    "source": "aviationist"
   },
   {
-   "title": "Bangladesh Signs Deal for Chinese J-10CE Fighters",
-   "link": "https://theaviationist.com/2026/12/27/bangladesh-signs-deal-for-chinese-j-10ce-fighters/",
-   "date": "2026-12-27T18:00:55Z",
-   "desc": "The government-to-government agreement formalizes Dhaka’s choice of the Chinese J-10CE fighter, although the number of aircraft, contract value and delivery schedule have not been officially disclosed. On Dec. 24, 2026, ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Bangladesh-J-10-Deal-1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "2026 in review: Army",
    "link": "https://www.defenseone.com/policy/2026/12/2026-review-army/417991/",
    "date": "2026-12-27T11:00:00Z",
    "desc": "Here are some of the most compelling Army stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/9584444/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training",
-   "link": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/",
-   "date": "2026-12-26T23:07:45Z",
-   "desc": "The historic unit will help establish the B-21 Raider Formal Training Unit at Ellsworth AFB, as the Air Force prepares the base for the arrival of its first operational aircraft in 2027. In anticipation of the arrival of",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/04/B-21-upper-side-view.jpeg",
-   "source": "aviationist"
   },
   {
    "title": "Ondas wins $60m Nato member contract for surveillance aircraft",
