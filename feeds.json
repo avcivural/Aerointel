@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:36:30Z",
+ "generated": "2027-01-02T02:59:39Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,33 +186,33 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T17:45:10Z",
+   "latest": "2027-01-02T01:05:47Z",
    "error": null,
-   "ms": 135
+   "ms": 310
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T20:00:00Z",
+   "latest": "2027-01-02T00:43:33Z",
    "error": null,
-   "ms": 104
+   "ms": 74
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-30T22:30:00Z",
+   "latest": "2027-01-01T11:00:00Z",
    "error": null,
-   "ms": 118
+   "ms": 122
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-29T23:17:48Z",
+   "latest": "2027-01-02T01:27:02Z",
    "error": null,
-   "ms": 231
+   "ms": 211
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 100
+   "ms": 123
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T20:38:29Z",
+   "latest": "2027-01-02T01:49:52Z",
    "error": null,
-   "ms": 94
+   "ms": 258
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2027-01-01T09:00:09Z",
    "error": null,
-   "ms": 151
+   "ms": 111
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 187
+   "ms": 193
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2027-01-01T12:17:22Z",
+   "latest": "2027-01-01T23:22:40Z",
    "error": null,
-   "ms": 769
+   "ms": 909
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-31T19:06:04Z",
    "error": null,
-   "ms": 86
+   "ms": 104
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 433
+   "ms": 165
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 184
+   "ms": 186
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-31T14:47:54Z",
    "error": null,
-   "ms": 340
+   "ms": 592
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2027-01-01T12:59:45Z",
    "error": null,
-   "ms": 2400
+   "ms": 2003
   }
  ],
  "trending": [
@@ -307,22 +307,70 @@
    "sources": 4
   },
   {
+   "term": "Iran",
+   "n": 7,
+   "sources": 5
+  },
+  {
    "term": "China",
    "n": 7,
    "sources": 5
   },
   {
-   "term": "Trump",
+   "term": "Israel",
    "n": 5,
    "sources": 5
-  },
-  {
-   "term": "Strike",
-   "n": 4,
-   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
+   "date": "2027-01-02T01:49:52Z",
+   "desc": "Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stu",
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/GettyImages-50610853.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "US, Israel Launch Large-Scale Airstrikes Against Iran; Massive ‘Mother of All Bombs’ Dropped",
+   "link": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/",
+   "date": "2027-01-02T01:27:02Z",
+   "desc": "The U.S. and Israel launched large-scale airstrikes across Iran on Jan. 1, resuming major combat operations that had been paused since a shaky ceasefire took hold in April, U.S. officials said. President Donald Trump ann",
+   "img": "https://www.airandspaceforces.com/app/uploads/2027/01/IDFIran-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "link": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+   "date": "2027-01-02T01:05:47Z",
+   "desc": "Editor’s note: This is a developing story. U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear pr",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2027/01/2027-01-02T002533Z_1_LYNXMPEN0100K_RTROPTP_4_IRAN-CRISIS-USA.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+   "link": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
+   "date": "2027-01-02T00:43:33Z",
+   "desc": "The strikes reportedly targeted Iran’s top leader.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2027/01/iran-tehran-scaled-e1798849712545-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+   "link": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+   "date": "2027-01-01T23:29:26Z",
+   "desc": "The U.S. has launched a new wave of airstrikes against multiple targets in Iran, U.S. President Donald Trump announced Friday evening on his Truth Social site. Axios stated that the attack was launched along with Israel ",
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/US-Attack-Iran.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "US and Israel launch fresh strikes across Iran",
+   "link": "https://ukdefencejournal.org.uk/us-and-israel-launch-fresh-strikes-across-iran/",
+   "date": "2027-01-01T23:22:40Z",
+   "desc": "The United States and Israel have carried out strikes on multiple targets across Iran, with explosions reported in Tehran, Mashhad, Isfahan, Tabriz and other cities late on 1 January, according to Iranian state media and",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "OSSA’da Ceren Asalım koordinatörlük görevine getirildi",
    "link": "https://defensehere.com/tr/ossada-ceren-asalim-koordinatorluk-gorevine-getirildi/",
@@ -346,6 +394,14 @@
    "desc": "Canadian Prime Minister Mark Carney has welcomed the passage into law of the Strengthening Canada’s Defence Sector Act, which received Royal Assent on 16 December and enables the Defence Investment Agency to be establish",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "2026 in review: Defense Systems",
+   "link": "https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/",
+   "date": "2027-01-01T11:00:00Z",
+   "desc": "Here are some of the most compelling defense systems stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2027/01/01/860x394_1/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "BMT rapid engineering service wins early MOD uptake",
@@ -484,14 +540,6 @@
    "source": "aviationist"
   },
   {
-   "title": "Sweden receives first of new generation combat boats",
-   "link": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats/",
-   "date": "2026-12-31T19:00:32Z",
-   "desc": "Saab has handed over the first Combat Boat 90 Capability X to the Swedish Defence Materiel Administration, which has ordered 36 of the new boats, according to the company . The handover took place on 11 December at the b",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
    "link": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
    "date": "2026-12-31T18:00:53Z",
@@ -594,6 +642,14 @@
    "desc": "Türkiye’nin milli muharip uçağı KAAN’ın seri üretime esas ilk prototipi olan KAAN P1, ilk uçuşunun ardından ikinci test uçuşunu da başarıyla tamamladı. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen KAAN ",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/2afa5573-6320-4459-9caa-38bb4d90ee6c.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "2026 in review: Space Force",
+   "link": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
+   "date": "2026-12-31T11:00:00Z",
+   "desc": "Here are some of the most compelling Space Force stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Army | Navy | Air Force | Marine Corps | Defense Systems | Ideas | T",
+   "img": "https://cdn.defenseone.com/media/img/cd/2027/01/01/GettyImages_2275249249/large.jpg",
+   "source": "defenseone"
   },
   {
    "title": "TSK’ya Dev Teslimat: Yıl Sonunda Gövde Gösterisi",
@@ -732,7 +788,7 @@
    "source": "aviationist"
   },
   {
-   "title": "Turkey says Russian S-400s have left the country, paving the way for F-35?",
+   "title": "Turkey says Russian S-400s have left the country. Does it pave the way for F-35?",
    "link": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
    "date": "2026-12-30T15:19:01Z",
    "desc": "US President Donald Trump previously told reporters that Ankara had “agreed to do what is necessary to get [the F-35], which is the S-400.”",
@@ -892,14 +948,6 @@
    "source": "aviationist"
   },
   {
-   "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
-   "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
-   "date": "2026-12-29T17:56:28Z",
-   "desc": "Cuba’s tattered military lacks the means to mount a retaliatory strike against the United States for the bombing of warehouses in the port of Havana, Cuban President Miguel Diaz-Canel said Monday. “Cuba has neither acqui",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-28T102957Z_1213372789_RC2YGPABV661_RTRMADP_3_CUBA-CRISIS-USA.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "European navies expand drone fleets and autonomous units: 2027 preview",
    "link": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
    "date": "2026-12-29T17:00:00Z",
@@ -930,14 +978,6 @@
    "desc": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media ",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Il78-Russia-1inset.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
-   "link": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
-   "date": "2026-12-29T14:00:00Z",
-   "desc": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/SeahawkMUSV-scaled-e1780512841630-1024x577.jpg",
-   "source": "breakingdefense"
   },
   {
    "title": "Bangladeş’in Kritik Fırkateynine ASELSAN Modernizasyonu",
@@ -1116,44 +1156,12 @@
    "source": "defenseone"
   },
   {
-   "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
-   "link": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
-   "date": "2026-12-25T20:19:31Z",
-   "desc": "All the SR-71 enjoyers and aviation aficionados just got a big Christmas gift in the form of yet another cryptic but encouraging message from NASA administrator Jared Isaacman about the SR-71 potentially taking to the sk",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/SR71-NASA-ISAACMAN-Star-Wars.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "2026 in review: Business",
-   "link": "https://www.defenseone.com/business/2026/12/2026-review-business/417989/",
-   "date": "2026-12-25T11:00:00Z",
-   "desc": "Here are some of the most compelling business stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/GettyImages_2297619001/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms",
    "link": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
    "date": "2026-12-25T08:30:44Z",
    "desc": "Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most imp",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Bunker Talk: Keep An Eye On The Chimney Edition",
-   "link": "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
-   "date": "2026-12-24T18:02:23Z",
-   "desc": "Ho! Ho! Ho! Welcome to Bunker Talk! I want to wish all our readers Merry Christmas and happy holidays! Thank you all for supporting what we do here by reading, commenting, sharing links and grabbing a shirt or two. We li",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/F16-Santa.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-   "link": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
-   "date": "2026-12-24T15:00:00Z",
-   "desc": "The Pentagon’s new cybersecurity strategy calls for tying cyber operations more closely to other military functions, hiring companies to help confront U.S. adversaries in cyberspace, and building the Defense Department’s",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/large.jpg",
-   "source": "defenseone"
   },
   {
    "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
@@ -1282,14 +1290,6 @@
    "desc": "This joint episode with Radio Davos, the World Economic Forum's podcast, explores how governments and the private sector can collaborate to strengthen global security.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "Happy Holidays, Airmen: Wilsbach Authorizes Extra Day Off to Start 2027",
-   "link": "https://www.airandspaceforces.com/happy-holidays-airmen-extra-day-off-2027/",
-   "date": "2026-12-22T23:21:57Z",
-   "desc": "Christmas came early for Airmen this year—with the promise of an extra day or two off. In a holiday message to the force, Chief of Staff Gen. Kenneth S. Wilsbach announced he is authorizing a one-day pass for every Total",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/261217-F-QE874-1140-900x600.jpeg",
-   "source": "afmag"
   },
   {
    "title": "Key Challenges for U.S. Defense and Security Policy in 2027",
