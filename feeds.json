@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:59:39Z",
+ "generated": "2027-01-02T09:59:05Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2027-01-02T01:05:47Z",
    "error": null,
-   "ms": 310
+   "ms": 214
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2027-01-02T00:43:33Z",
    "error": null,
-   "ms": 74
+   "ms": 82
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2027-01-01T11:00:00Z",
    "error": null,
-   "ms": 122
+   "ms": 265
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2027-01-02T01:27:02Z",
    "error": null,
-   "ms": 211
+   "ms": 284
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-31T07:30:38Z",
    "error": null,
-   "ms": 123
+   "ms": 154
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2027-01-02T01:49:52Z",
+   "latest": "2027-01-02T04:26:23Z",
    "error": null,
-   "ms": 258
+   "ms": 407
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2027-01-01T09:00:09Z",
    "error": null,
-   "ms": 111
+   "ms": 178
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 7,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 193
+   "ms": 392
   },
   {
    "id": "ukdj",
@@ -252,15 +252,15 @@
    "count": 10,
    "latest": "2027-01-01T23:22:40Z",
    "error": null,
-   "ms": 909
+   "ms": 2171
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-31T19:06:04Z",
+   "latest": "2026-12-31T00:01:20Z",
    "error": null,
-   "ms": 104
+   "ms": 90
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-23T00:00:00Z",
    "error": null,
-   "ms": 165
+   "ms": 609
   },
   {
    "id": "eurosd",
@@ -276,29 +276,29 @@
    "count": 6,
    "latest": "2026-12-28T10:08:34Z",
    "error": null,
-   "ms": 186
+   "ms": 470
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-31T14:47:54Z",
+   "latest": "2027-01-02T09:47:23Z",
    "error": null,
-   "ms": 592
+   "ms": 706
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2027-01-01T12:59:45Z",
+   "latest": "2027-01-02T08:24:37Z",
    "error": null,
-   "ms": 2003
+   "ms": 1583
   }
  ],
  "trending": [
   {
    "term": "Cuba",
-   "n": 13,
+   "n": 12,
    "sources": 6
   },
   {
@@ -323,6 +323,38 @@
   }
  ],
  "items": [
+  {
+   "title": "ASELSAN’dan Rekor: MORFOZ XR Hedefi 113 Kilometreden Vurdu",
+   "link": "https://www.savunmasanayist.com/aselsandan-rekor-morfoz-xr-hedefi-113-kilometreden-vurdu/",
+   "date": "2027-01-02T09:47:23Z",
+   "desc": "Türk savunma sanayii, uzun menzilli ve hassas güdümlü mühimmat teknolojilerinde yeni bir kabiliyeti daha ortaya koydu. ASELSAN’ın Modüler Güdüm Kiti Ürün Ailesi’nin yeni üyesi MORFOZ XR, Bayraktar AKINCI TİHA üzerinden g",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2027/01/ASELSAN-MORFOZ-XR.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "AKINCI’dan MORFOZ XR ile 113 kilometreden tam isabet!",
+   "link": "https://defensehere.com/tr/akincidan-morfoz-xr-ile-113-kilometreden-tam-isabet/",
+   "date": "2027-01-02T08:24:37Z",
+   "desc": "Baykar tarafından geliştirilen AKINCI TİHA, ASELSAN’ın jet motorlu yeni nesil güdüm kiti MORFOZ XR ile gerçekleştirdiği ilk atışlı testte hedefi 113 kilometre mesafeden tam isabetle vurdu. Test, Türkiye’nin uzun menzilli",
+   "img": "https://defensehere.com/wp-content/uploads/2027/01/bayraktar-akinci-hedefini-morfoz-ile-vurdu.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "ROKETSAN 2026’yı 1 Milyar Dolar İhracatla Kapattı",
+   "link": "https://www.savunmasanayist.com/roketsan-2026yi-1-milyar-dolar-ihracatla-kapatti/",
+   "date": "2027-01-02T08:14:47Z",
+   "desc": "ROKETSAN, 2026’da 1 milyar doların üzerinde ihracat gerçekleştirerek tarihi bir eşiği geride bıraktı. Yılın son günlerinde TAYFUN Blok-3’ün atışlı kafile kabul testleri tamamlandı ve füze Türk Silahlı Kuvvetleri envanter",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/ROKETSAN-ATMACA-Gemisavar.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+   "link": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
+   "date": "2027-01-02T04:26:23Z",
+   "desc": "The air campaign against Iran has restarted on New Year’s Day after President Trump ordered the operation, which is being executed alongside Israeli forces. It has so far targeted sites across Iran, as well as the countr",
+   "img": "https://www.twz.com/wp-content/uploads/2027/01/MC130-MOAB-IRAN.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
    "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
@@ -351,7 +383,7 @@
    "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
    "link": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
    "date": "2027-01-02T00:43:33Z",
-   "desc": "The strikes reportedly targeted Iran’s top leader.",
+   "desc": "US Central Command released videos of a MOAB being released over Iran.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2027/01/iran-tehran-scaled-e1798849712545-1024x577.jpg",
    "source": "breakingdefense"
   },
@@ -532,14 +564,6 @@
    "source": "ukdj"
   },
   {
-   "title": "2026’s Key Developments in Military Aviation",
-   "link": "https://theaviationist.com/2026/12/31/2026s-key-developments-in-military-aviation/",
-   "date": "2026-12-31T19:06:04Z",
-   "desc": "The developments in 2026 regarding conflicts, new aircraft and emerging technologies highlighted once again the growing complexity of the modern battlespace. If there was one defining characteristic of military aviation ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/07/F-15EX_MQ-28_1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
    "link": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
    "date": "2026-12-31T18:00:53Z",
@@ -580,14 +604,6 @@
    "source": "defensenews"
   },
   {
-   "title": "U.S. Signals ‘Renewed Cooperation’ On Turkish F-35s After S-400 Transfer",
-   "link": "https://theaviationist.com/2026/12/31/turkish-s-400-transfer/",
-   "date": "2026-12-31T15:19:45Z",
-   "desc": "Turkey says its Russian-made S-400 systems have left the country, with U.S. officials acknowledging that the development could now pave the way for Ankara’s readmission into the F-35 program. Taking another step towards ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Turkey-S400-F35-1.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "ROKETSAN Genel Müdür Yardımcısı Mert Gökduman oldu",
    "link": "https://defensehere.com/tr/mert-gokduman-roketsan-genel-mudur-yardimciligi-gorevine-getirildi/",
    "date": "2026-12-31T15:08:27Z",
@@ -618,14 +634,6 @@
    "desc": "China may be pursuing a hair-trigger strategy for using nuclear weapons, the Pentagon warned in a new report to Congress. In the report, released this week, the Defense Department wrote there are indications that China i",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2232853511.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "Turaç, 2026 yılında 4 kıtada 20’den fazla etkinliğe katıldı",
-   "link": "https://defensehere.com/tr/turac-2026-yilinda-4-kitada-20den-fazla-etkinlige-katildi/",
-   "date": "2026-12-31T14:40:19Z",
-   "desc": "Savunma ve avcılık sektörlerine yönelik faaliyet gösteren Turaç Dış Ticaret Ltd. Şti., 2026 yılı boyunca yeni ürünleri, hayata geçirdiği ilkleri ve uluslararası etkinliklerdeki faaliyetleriyle çalışmalarını sürdürdü. Şir",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
@@ -876,14 +884,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "İki F-16 Pistte Çarpıştı: Uçaklar Alev Aldı",
-   "link": "https://www.savunmasanayist.com/iki-f-16-pistte-carpisti-ucaklar-alev-aldi/",
-   "date": "2026-12-30T07:07:13Z",
-   "desc": "ABD’nin Arizona eyaletindeki Tucson Uluslararası Havalimanı’nda rutin eğitim uçuşu için taksi yapan Tayvan Hava Kuvvetleri’ne ait iki F-16 savaş uçağı çarpıştı. Çarpışmanın ardından alev alan uçaklardaki 2 Tayvanlı ve 1 ",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/2-Tayvan-F-16si-carpisti.webp",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
    "link": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
    "date": "2026-12-30T00:35:11Z",
@@ -978,14 +978,6 @@
    "desc": "An image apparently showing two Ilyushin Il-78MK-90A tankers prepared for a handover ceremony has added to reports that China has ordered the Russian aircraft for the PLAAF. An image that emerged on Russian social media ",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Il78-Russia-1inset.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Bangladeş’in Kritik Fırkateynine ASELSAN Modernizasyonu",
-   "link": "https://www.savunmasanayist.com/bangladesin-kritik-firkateynine-aselsan-dokunusu/",
-   "date": "2026-12-29T13:49:13Z",
-   "desc": "ASELSAN ve Bangladeş Deniz Kuvvetleri arasında, BNS Khalid Bin Walid fırkateyninin kabiliyetlerinin geliştirilmesini kapsayan hükümetten hükümete anlaşma imzalandı. İki ülke arasındaki savunma sanayii iş birliği kapsamın",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Banglades-Khalid-Bin-Walid-Firkateyni.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Putin acknowledges responsibility for Finnish airspace missile incursion",
@@ -1092,14 +1084,6 @@
    "source": "eurosd"
   },
   {
-   "title": "U.S. Executes Unprecedented Strikes On Cuba (Updated)",
-   "link": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba",
-   "date": "2026-12-28T09:30:54Z",
-   "desc": "The United States has launched a limited set of strikes on Cuba, ostensibly targeting uncrewed aerial and maritime capabilities. This follows a recent build-up of U.S. military air and other forces in the region, and wee",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/F35-Cuba.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
    "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
    "date": "2026-12-28T08:30:11Z",
@@ -1124,12 +1108,28 @@
    "source": "aviationist"
   },
   {
+   "title": "Bangladesh Signs Deal for Chinese J-10CE Fighters",
+   "link": "https://theaviationist.com/2026/12/27/bangladesh-signs-deal-for-chinese-j-10ce-fighters/",
+   "date": "2026-12-27T18:00:55Z",
+   "desc": "The government-to-government agreement formalizes Dhaka’s choice of the Chinese J-10CE fighter, although the number of aircraft, contract value and delivery schedule have not been officially disclosed. On Dec. 24, 2026, ",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Bangladesh-J-10-Deal-1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "2026 in review: Army",
    "link": "https://www.defenseone.com/policy/2026/12/2026-review-army/417991/",
    "date": "2026-12-27T11:00:00Z",
    "desc": "Here are some of the most compelling Army stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Business | Tech | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | T",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/28/9584444/large.jpg",
    "source": "defenseone"
+  },
+  {
+   "title": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training",
+   "link": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/",
+   "date": "2026-12-26T23:07:45Z",
+   "desc": "The historic unit will help establish the B-21 Raider Formal Training Unit at Ellsworth AFB, as the Air Force prepares the base for the arrival of its first operational aircraft in 2027. In anticipation of the arrival of",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/04/B-21-upper-side-view.jpeg",
+   "source": "aviationist"
   },
   {
    "title": "Ondas wins $60m Nato member contract for surveillance aircraft",
